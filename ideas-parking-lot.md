@@ -43,6 +43,10 @@ Every item in this section is labelled **Idea**.
 - Physical postcards mailed to subscribers.
 - Theme that follows daylight at the aircraft's position (bright while flying over LA, even when it's night at home). Build it, ship it, ask users.
 
+### Look and feel
+
+- A softer visual overhaul of the main dashboard, in the direction first tried on the briefing page: cards that lift off the page with soft shadows, frosted panels laid over a large picture of the flight's own aircraft type, 3D-style illustrations such as cargo containers, and the figures a pilot acts on visible at a glance with everything else a click away. It breaks the Flat Surface Rule and "nothing decorative between the reader and the number" in the [design rules](product/brand/design-rules.md), so those need a decision first.
+
 ### Platform
 
 - Virtual-airline integration (phpVMS, vAMSYS), both ways, e.g. combining VA PIREPs with MyPreflight.
