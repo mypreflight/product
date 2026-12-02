@@ -26,6 +26,7 @@ Every item in this section is labelled **Idea**.
 - Keep historic airlines such as Alitalia; some simmers want to fly them.
 - Airline-specific loadsheet and flight-plan layouts, given format input.
 - Oceanic clearance in the Oceanic briefing: request a track, level and Mach before the entry point and keep the clearance with the flight. The flight has nowhere to store a clearance yet.
+- Deadload split at the top of the briefing: one deadload figure with a thin bar split between the forward hold, the aft hold and bulk, so the pilot sees how the load is balanced without adding up each compartment. Came out of a visual refresh experiment for the briefing page.
 
 ### Tracking and events
 
