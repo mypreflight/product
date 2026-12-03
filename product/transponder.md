@@ -2,7 +2,7 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-11-03
+Last reviewed: 2026-12-03
 
 ## Name and idea
 
@@ -67,7 +67,7 @@ Direction:
 
 ## Integrations
 
-- GSX Pro API for live boarding and deboarding passenger counts (not fully wired).
+- GSX Pro: the automatic boarding and deboarding steps, and the turnaround's progress (planned). Both are below.
 
 ### GSX switches
 
@@ -86,6 +86,30 @@ With the switches on, the Transponder starts boarding when the pilot requests it
 Pilots change the switches on their account page. The integration starts off, so nobody gets the automatic steps without asking for them. Only the flying role sees these switches.
 
 - **Open:** whether the integration starts on or off for a new pilot. It starts off for now, because not every pilot flies with GSX.
+
+### Turnaround progress
+
+Planned, not built yet.
+
+While GSX runs boarding or deboarding, the Transponder shares its progress with MyPreflight, and the briefing shows it live: boarding on the Preflight tab, deboarding on the Arrival tab. The flight progress card shows the estimate too, while either runs. On a cargo flight they read as loading and unloading cargo, without a passenger count, because GSX doesn't board passengers then.
+
+What's shown, exactly as GSX counts it:
+
+- passengers boarded, or off, out of the total;
+- checked bags, as a percentage;
+- cargo per hold (front, rear and so on): units loaded or unloaded out of the total, in the unit GSX counts, such as ULDs, with the trip of the cargo train serving the hold, such as trip 3 of 5;
+- when it finished, or an estimate of when it will.
+
+The rules:
+
+- Only with the GSX integration on. With it off, nothing is shared, and the Transponder still shows the turnaround on its own screen.
+- The figures are GSX's own, and they can disagree with ours. GSX takes the passenger count from SimBrief, so it usually matches the manifest, but not always. GSX simulates cargo on its own, ULDs included, so its holds and counts won't match the cargo manifest. The difference is accepted: the figures are for display only and never change the manifest, the loadsheet or the NOTOC.
+- Boarding or deboarding is finished when GSX says so, not when a counter is full. All the passengers can be aboard while a hold is still loading.
+- GSX gives no time remaining, so MyPreflight estimates it from how fast the passengers and each hold have moved so far. The finish is the latest of those estimates. Until there's progress to measure, it reads as estimating.
+- A change, such as GSX starting or completing the service, is shared straight away, and the counts every few seconds. As with positions, nothing missed is sent later.
+- When updates stop, because GSX or the Transponder was closed, the figures stay with the time they were last seen, without an estimate.
+- Only the Transponder can share progress, and only for the pilot's own flight.
+- **Open:** whether GSX reports cargo while deboarding. GSX's release notes say it reports cargo progress per hold, and its cargo trains do unload, but no recording has shown cargo during deboarding yet. Until one does, deboarding may show passengers and bags only.
 
 ## Planned
 

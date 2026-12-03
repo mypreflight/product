@@ -2,7 +2,7 @@
 
 Undecided ideas and Claude's unconfirmed suggestions. **Nothing in this file is decided.**
 
-Last reviewed: 2026-10-20
+Last reviewed: 2026-12-03
 
 Add ideas from chats, GitHub issues and notes here. Move an item into `product/` only when Oskar decides it.
 
@@ -48,6 +48,7 @@ Every item in this section is labelled **Idea**.
 - Facebook login.
 - Marketing emails, e.g. win-back for lapsed subscribers with a discount; a newsletter.
 - An installer for the Transponder, with extra features.
+- A small server that gathers Transponder logs, to debug live what goes where. Not now (December 2026).
 - In-app feedback system.
 - Funnel and Hotjar-style UX analytics.
 - Native mobile apps. Far future at most.
@@ -92,6 +93,10 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
   - checksum and signing info;
   - FAQ: Windows SmartScreen warning, VATSIM, MSFS 2020 vs 2024, uninstalling = deleting the file;
   - footer with release notes, Discord support and the sim-only disclaimer.
+
+### Turnaround progress
+
+- Compare the boarding estimate with the estimated off-block, and say when boarding will run past it.
 
 ### Accounts, privacy and moderation
 
