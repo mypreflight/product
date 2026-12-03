@@ -91,7 +91,7 @@ Pilots change the switches on their account page. The integration starts off, so
 
 Planned, not built yet.
 
-While GSX runs boarding or deboarding, the Transponder shares its progress with MyPreflight, and the briefing shows it live: boarding on the Preflight tab, deboarding on the Arrival tab. On a cargo flight they read as loading and unloading cargo.
+While GSX runs boarding or deboarding, the Transponder shares its progress with MyPreflight, and the briefing shows it live: boarding on the Preflight tab, deboarding on the Arrival tab. The flight progress card shows the estimate too, while either runs. On a cargo flight they read as loading and unloading cargo, without a passenger count, because GSX doesn't board passengers then.
 
 What's shown, exactly as GSX counts it:
 

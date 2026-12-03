@@ -48,6 +48,7 @@ Every item in this section is labelled **Idea**.
 - Facebook login.
 - Marketing emails, e.g. win-back for lapsed subscribers with a discount; a newsletter.
 - An installer for the Transponder, with extra features.
+- A small server that gathers Transponder logs, to debug live what goes where. Not now (December 2026).
 - In-app feedback system.
 - Funnel and Hotjar-style UX analytics.
 - Native mobile apps. Far future at most.
@@ -96,7 +97,6 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 ### Turnaround progress
 
 - Compare the boarding estimate with the estimated off-block, and say when boarding will run past it.
-- Show the boarding or deboarding estimate in the flight progress card too, not only in the briefing.
 
 ### Accounts, privacy and moderation
 
