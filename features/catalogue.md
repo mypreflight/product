@@ -27,7 +27,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Loadsheets | Preliminary revisions and a final loadsheet, never overwritten | Live | Passengers and cargo |
 | Fuel ladder | Fuel build-up from taxi to total, with tank gauge | Live | SimBrief import |
 | Passenger manifest | Named passengers seated in the real cabin, with no-shows | Live | Passengers and cargo |
-| Special assistance | Infants, wheelchairs (battery-powered ones too), unaccompanied minors, stretchers, medical cases, deportees and inadmissible passengers, by real IATA codes; the PIL marks them among every passenger and filters to one code, and the NOTOC notifies the captain | Live | Passengers and cargo |
+| Special assistance | Infants, wheelchairs (battery-powered ones too), unaccompanied minors, stretchers, medical cases, deportees and inadmissible passengers, by real IATA codes; the PIL marks them among every passenger, as a list or on the seat map, and filters to one code, and the NOTOC notifies the captain | Live | Passengers and cargo |
 | Seat maps | The airline's real seat map, seat by seat | Partial | Passengers and cargo |
 | Cabin layout assignment | Operations pick the layout each aircraft flies | Live | Passengers and cargo |
 | Cargo manifest | Shipments with waybills, origins and onward connections | Live | Passengers and cargo |
