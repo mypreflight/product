@@ -148,13 +148,14 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - **Rich presence** shows the current flight as the pilot's Discord activity through the Transponder. It's off by default, because it publishes what the pilot is doing.
 - DMs only reach pilots who share the server with the bot. Linking can join the server in the same step. The account page shows membership, or "unknown" when it can't be established.
 - We keep no ongoing access to a pilot's Discord account.
+- Discord is for pilots only. Operations and admin accounts can't link Discord, sign in with it or change its switches.
 
 ## Accounts and sign-in
 
 - Admins create accounts. There is no public sign-up today.
-- Sign-in: email and password, or Google or Discord **once linked** to an existing account. Third-party sign-in never creates an account and matches users by their Google or Discord account only, never by email.
+- Sign-in: email and password, or Google or Discord **once linked** to an existing account. Only a pilot account can be linked to Discord. Third-party sign-in never creates an account and matches users by their Google or Discord account only, never by email.
 - Linking and unlinking Google or Discord never leaves an account without a way in.
-- The Transponder signs in only through the browser, approved by the pilot. See `transponder.md`.
+- The Transponder signs in only through the browser, approved by the pilot, and only to a pilot account. See `transponder.md`.
 - Pilots see where they're signed in, every browser and every Transponder, on their account page and can sign any of them out. A browser stays signed in for 7 days from its last use, a Transponder for 90.
 - Passwords: changing proves the current one and signs out every other session. A reset link is single-use, expires in one hour and is never re-sent within five minutes. The reset form never reveals whether an address has an account.
 - Email change: the new address must be confirmed within 24 hours; the old address is told; confirming signs out every session.

@@ -7,7 +7,7 @@ Last reviewed: 2026-10-20
 ## Sign-up
 
 - Email and password, Google, or Discord. Discord sign-up offers to join the MyPreflight Discord (optional).
-- Google and Discord can be linked to an account later.
+- Google can be linked to an account later, and Discord to a pilot account.
 - Maybe Facebook later; not needed at the start.
 - No SimBrief or Navigraph login; it might need an official agreement.
 
