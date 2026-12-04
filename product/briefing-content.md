@@ -38,7 +38,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - Seated against the cabin layout revision **pinned** at that moment, so a later redraw of the cabin doesn't move anyone.
 - Passengers are spread across cabins in proportion to each cabin's share of the seats.
 - About 85% of passengers carry no special service request. The rest carry real IATA SSR codes: infant, the three wheelchair categories (ramp, steps, cabin), unaccompanied minor, blind, deaf and others. An infant occupies a seat.
-- The passenger information list (PIL) shows every passenger, by seat, as a list or on the cabin drawing. A special service request is spelled out next to its code, no-shows are marked, and both views filter to one code.
+- The passenger information list (PIL) shows every passenger by seat, with their class and PNR, and the cabin drawing beside the list when the panel is wide enough (a switch picks one when it isn't). A special service request shows as its code and is spelled out on hover, no-shows are marked, and both views filter to one code.
 - At finish-boarding the manifest is reconciled against the final loadsheet, per cabin class:
   - surplus passengers become **no-shows** who keep their seat and stay on the list;
   - a shortfall is seated in free seats;
