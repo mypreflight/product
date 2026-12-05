@@ -138,8 +138,12 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
 ## Crew
 
-- The first officer, purser and cabin crew come from the SimBrief roster as operator-owned background characters. They never sign in. Importing a roster again creates no duplicates.
-- Operations can also assign crew from the operator's pool.
+- The pilot is the captain in command. The first officer, purser and cabin crew come from the SimBrief roster as operator-owned background characters. They never sign in. Importing a roster again creates no duplicates.
+- Operations can also assign crew from the operator's pool. A pool can hold captains as well as first officers, so a long-haul flight can carry a second captain.
+- The Crew card shows the crew at a glance: the captain in command as a portrait, then the flight deck and the cabin as stacks of faces with their headcounts, and the purser by name. A stack shows up to four faces; past that, three and a count of the rest. It is the first briefing card with a soft tinted background, on purpose, and its side panel shares the tint.
+- Beside the captain sits a small flat illustration of the crew on board: the captain in front, a first officer behind if the flight has one, and a flight attendant if the cabin has crew. It is decoration only, it drops out where the column is too narrow for it, and it waits until the captain checks in. A long name wraps beside it rather than being cut short.
+- The whole card opens the crew list in a side panel, the same drawer as the nav log, on every flight, short haul or long haul. The panel counts the crew as flight deck plus cabin, and souls on board as that crew plus the passengers on the latest loadsheet, the final once issued; before any loadsheet it says there is none yet. Then it lists everyone by name and position. Two pilots operate, the pilot in command and one first officer, and they come first; any other captain or first officer is marked a relief pilot and listed after them, the same split the loadsheet makes between pilots and relief pilots. On the briefing the panel has its own address, so Back closes it and a shared link opens it. On the Operations loadsheet and in flight history the card opens it in place.
+- The captain on the card is always the flight's pilot. Until someone checks in, Operations see an empty portrait marked not checked in, with any rostered crew already in the stacks. A cargo flight has no cabin, so the card leaves the cabin and the purser out.
 
 ## OFP and runway analysis
 
