@@ -47,8 +47,9 @@ The website's changelog uses the captures behind the before and after graphics, 
 
 | Feature | View | State to set up | Device | Theme |
 | --- | --- | --- | --- | --- |
-| Passenger manifest | Flight page, Cabin and manifest | Seated wide-body, a few SSR passengers (infant, wheelchair, unaccompanied minor), a couple of no-shows after finish-boarding | Tablet | Light |
-| Seat maps | Flight page, Cabin and manifest (cabin drawing) | Layout whose geometry matches; premium cabins visible | Tablet | Dark |
+| Passengers card | Flight page, Briefing, Preflight | Wide-body after finish-boarding, with a few no-shows and a late joiner, so the final shows both kinds of change | Desktop | Light |
+| Passenger manifest | Flight page, PIL | Seated wide-body, a few SSR passengers (infant, wheelchair, unaccompanied minor), a couple of no-shows after finish-boarding | Tablet | Light |
+| Seat maps | Flight page, PIL (cabin drawing beside the list) | Layout whose geometry matches; premium cabins visible | Tablet | Dark |
 | Cargo manifest | Flight page, Cargo | Belly cargo with a perishable shipment (salmon out of Keflavik, or tulips out of Amsterdam in season), containers in positions | Tablet | Light |
 | Cold chain | Flight page, Briefing, Preflight loadsheet | A temperature-controlled shipment with a connection, so the risk reason reads in full | Phone | Dark |
 | Cargo in the hold | Flight page, Cargo (hold drawing) | Containerised wide-body, some positions empty | Desktop | Light |
