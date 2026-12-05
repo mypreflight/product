@@ -27,6 +27,7 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 
 - The Transponder never asks for a password. It shows a short code and opens MyPreflight in the browser, where the pilot signs in the usual way (password, Google or Discord), checks that the code matches and approves. A pilot who didn't start the sign-in declines it instead.
 - The code can be typed on any device, so the browser doesn't have to run on the sim PC.
+- Only a pilot account can sign the Transponder in. A browser signed in to an Operations or admin account can't approve or decline the code; it offers to sign out, and signing back in as the pilot returns to the same code.
 - A code lasts 10 minutes and works once.
 - A Transponder sign-in lasts 90 days from its last use, so a pilot who flies regularly approves it once.
 - The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, and report boarding and deboarding. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
@@ -83,7 +84,7 @@ The two automatic switches apply only while the integration is on. Turning the i
 
 With the switches on, the Transponder starts boarding when the pilot requests it through GSX on a checked-in flight, and starts offboarding when they request deboarding on a flight that's on block. If deboarding is requested before on-block is reported, the Transponder waits, and starts offboarding once on-block is reported if GSX is still running it. When GSX completes deboarding, the Transponder finishes offboarding, however it was started. A bypassed deboarding doesn't count, because passengers weren't seen off. Finishing boarding stays with the pilot, because it needs the final loadsheet, and nothing is ever sent to GSX.
 
-Pilots change the switches on their account page. The integration starts off, so nobody gets the automatic steps without asking for them. Only the flying role sees these switches.
+Pilots change the switches on their account page. The integration starts off, so nobody gets the automatic steps without asking for them. Only pilots see and change these switches.
 
 - **Open:** whether the integration starts on or off for a new pilot. It starts off for now, because not every pilot flies with GSX.
 

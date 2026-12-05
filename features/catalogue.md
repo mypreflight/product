@@ -27,7 +27,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Loadsheets | Preliminary revisions and a final loadsheet, never overwritten | Live | Passengers and cargo |
 | Fuel ladder | Fuel build-up from taxi to total, with tank gauge | Live | SimBrief import |
 | Passenger manifest | Named passengers seated in the real cabin, with no-shows | Live | Passengers and cargo |
-| Special assistance | Infants, wheelchairs (battery-powered ones too), unaccompanied minors, stretchers, medical cases, deportees and inadmissible passengers, by real IATA codes; the PIL lists them, filtered by code, and the NOTOC notifies the captain | Live | Passengers and cargo |
+| Special assistance | Infants, wheelchairs (battery-powered ones too), unaccompanied minors, stretchers, medical cases, deportees and inadmissible passengers, by real IATA codes; the PIL marks them among every passenger, in the list and on the seat map beside it, and filters to one code, and the NOTOC notifies the captain | Live | Passengers and cargo |
 | Seat maps | The airline's real seat map, seat by seat | Partial | Passengers and cargo |
 | Cabin layout assignment | Operations pick the layout each aircraft flies | Live | Passengers and cargo |
 | Cargo manifest | Shipments with waybills, origins and onward connections | Live | Passengers and cargo |
@@ -57,7 +57,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Automatic takeoff | Detected when you leave the departure airport's boundary | Live | Flight lifecycle |
 | Automatic landing | Detected inside the destination boundary below 50 kt | Live | Flight lifecycle |
 | Actual fuel burn | Type the fuel you burned when you close the flight | Live | Flight lifecycle |
-| Actual fuel at fixes | While in cruise, report the fuel on board at any fix from the fix card, the nav log or the briefing's Oceanic or En route tab, with the time it was read, and read it against the plan, with a warning below the minimum. The fuel card lists every report | Live | Flight lifecycle |
+| Actual fuel at fixes | While in cruise, report the fuel on board at any fix from the fix card, the nav log's AFOB field or the briefing's Oceanic or En route tab, with the time it was read, and read it against the plan, with a warning below the minimum. The fuel card lists every report | Live | Flight lifecycle |
 | Transponder | One portable .exe that feeds your position from MSFS 2024 | Live | Transponder |
 | Auto standby | The Transponder switches on at boarding and off at on-block | Live | Transponder |
 | Turnaround progress from GSX | With the GSX integration on, watch boarding and deboarding in the briefing as GSX counts them: passengers, bags and cargo per hold, with an estimate of when each finishes | Planned | Passengers and cargo |
@@ -116,11 +116,11 @@ Before advertising anything, check its status here. Only **Live** features go in
 | --- | --- | --- | --- |
 | Email and password sign-in | Sign in with your email and password | Live | — |
 | Google sign-in | Sign in with Google once linked | Live | — |
-| Discord sign-in and link | Sign in with Discord once linked; join the server while linking | Live | — |
+| Discord sign-in and link | Pilots sign in with Discord once linked; join the server while linking | Live | — |
 | Password reset and change | Reset by email link; change from your account page | Live | Notifications and comms |
 | Email change | Move your account to a new address, confirmed by email | Live | Notifications and comms |
 | Discord message switches | Turn each Discord DM on or off | Live | Notifications and comms |
-| Transponder sign-in in the browser | Sign in to the Transponder by approving it in the browser, without typing a password | Live | Transponder |
+| Transponder sign-in in the browser | Sign in to the Transponder by approving it in the browser with your pilot account, without typing a password | Live | Transponder |
 | Signed-in sessions | See every browser and Transponder you're signed in on, and sign any of them out | Live | — |
 | GSX switches | Turn the GSX integration on or off, and choose whether boarding and deboarding start by themselves when you request them through GSX | Live | Transponder |
 
