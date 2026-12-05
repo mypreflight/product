@@ -138,8 +138,10 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
 ## Crew
 
-- The first officer, purser and cabin crew come from the SimBrief roster as operator-owned background characters. They never sign in. Importing a roster again creates no duplicates.
-- Operations can also assign crew from the operator's pool.
+- The pilot is the captain in command. The first officer, purser and cabin crew come from the SimBrief roster as operator-owned background characters. They never sign in. Importing a roster again creates no duplicates.
+- Operations can also assign crew from the operator's pool. A pool can hold captains as well as first officers, so a long-haul flight can carry a second captain.
+- The Crew card reads like a crew list: the flight deck, then the cabin, each person under their position code (CPT, FO, PU, FA), with the pilot first and marked In command. The header counts the flight deck and the cabin. A long cabin shows six flight attendants until the pilot opens the rest.
+- The captain on the card is always the flight's pilot. Until someone checks in, Operations see the captain's line as not checked in. A cargo flight has no cabin, so the card leaves it out.
 
 ## OFP and runway analysis
 
