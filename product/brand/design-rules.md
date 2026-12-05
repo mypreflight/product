@@ -56,8 +56,8 @@ Badges are pills: uppercase, bold, 12 px, a tint background with saturated text,
 ## Typography
 
 - **Tabular Figures Rule.** Any number a user compares or sums is set in the mono font with tabular figures, right-aligned in columns, unit suffix smaller and muted.
-- **Micro-Caps Rule.** Uppercase tracked labels (at least 0.06em) for section headings and table column keys; never for reading-length text.
-- **Figure labels.** A label above a figure is sentence case, small and muted ("Leg burn", "Report time"), with the unit beside the figure ("0.49 t"), never in the label. One panel uses one label style throughout, and the same figure has the same name on every surface (MFOB, ISA dev, AFOB, ΔEFOB).
+- **Micro-Caps Rule.** Uppercase tracked labels (at least 0.06em) for field labels and column keys; never for reading-length text.
+- **One label style per panel.** A panel never mixes label styles. Figure panels (the fix card, the nav log's unfolded row, the fuel reports list) label each figure in small, muted sentence case ("Leg burn", "Report time") with the unit beside the figure ("0.49 t"), never in the label. The same figure has the same name on every surface (MFOB, ISA dev, AFOB, ΔEFOB).
 - **Wordmark Rule.** In prose the name is **MyPreflight**. As a logotype it is **mypreflight**, lowercase, `my` regular and `preflight` bold.
 - A fixed type scale, never fluid:
 
