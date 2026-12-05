@@ -2,7 +2,7 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-12-03
+Last reviewed: 2026-12-05
 
 ## Name and idea
 
@@ -30,7 +30,7 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 - Only a pilot account can sign the Transponder in. A browser signed in to an Operations or admin account can't approve or decline the code; it offers to sign out, and signing back in as the pilot returns to the same code.
 - A code lasts 10 minutes and works once.
 - A Transponder sign-in lasts 90 days from its last use, so a pilot who flies regularly approves it once.
-- The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, and report boarding and deboarding. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
+- The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, report boarding and deboarding, and report its own status. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
 - Pilots see each signed-in Transponder, named after its computer, on their account page and can sign it out there.
 
 ## Offline behaviour
@@ -65,6 +65,25 @@ Direction:
 - **Short drop:** a grace period, no panic, because the connection may recover.
 - **Can't recover:** tell the pilot as soon as possible.
 - **Open:** grace period length, somewhere between 2 and 5 minutes, decided after testing on Oskar's PC. It may depend on the phase of flight.
+
+## Status on the flight page
+
+While a flight is the pilot's current flight, the Transponder tells MyPreflight that it's running, whether it's connected to the simulator and whether it has found GSX. It does so every 15 seconds, and straight away when the simulator or GSX connects or drops.
+
+A pilot with the GSX integration on sees this on their flight page, as a second line of readings under MyPreflight's own AOC and ADS-B:
+
+| Reading | Green | Amber | Red | Gray |
+| --- | --- | --- | --- | --- |
+| XPNDR | The Transponder reported in the last 45 seconds | It has stopped reporting | — | Nothing heard from it yet, or AOC is down, so MyPreflight can't tell |
+| SIM | The Transponder is connected to the simulator | It isn't | — | Unknown, because XPNDR isn't green |
+| GSX | The Transponder is reading GSX | GSX isn't running, or hasn't been found yet | GSX runs without the ground service feed the Transponder reads | The Transponder is set not to read GSX, or unknown because XPNDR isn't green |
+
+The rules:
+
+- Each reading is its name in the colour of its state, with no word beside it; pointing at it names the state. See `brand/design-rules.md`.
+- The Transponder reports its status whatever the GSX switches say. Only the second line waits for the integration to be on.
+- Nothing is kept. A Transponder that stops reporting, because it was closed or the internet dropped, reads amber after 45 seconds. A Transponder too old to report reads gray.
+- Only the Transponder can report its status, and only for the pilot's own flight.
 
 ## Integrations
 
