@@ -23,7 +23,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - The planned passenger mass comes from the flight plan itself: SimBrief configures it per airframe. A new revision inherits it.
 - Weights imported from a flight plan keep kilogram precision; rounding to tenths of a tonne manufactured shortfalls of up to 100 kg.
 - An imported plan with more passengers than the cabin layout has seats is capped at the seat count. The mass of the passengers left behind, at the planned passenger mass, comes off the payload and the zero fuel weight; cargo and fuel stay as planned. A loadsheet typed by operations is refused instead.
-- An optional passenger split per cabin class must add up to the total.
+- An optional passenger split per cabin class must add up to the total. A loadsheet issued without one records the split its passengers were seated to: a preliminary once its manifest is seated, the final at finish-boarding. A split the loadsheet states is kept as stated, and a flight with no cabin layout records none.
 - The form is an operational weight build-up: dry operating → zero fuel → take-off → landing, with structural limits. A passenger count above capacity gets a warning in the app before it's refused.
 
 ## Fuel
@@ -43,6 +43,10 @@ This file describes what is built. The decisions behind it live in `decisions.md
   - surplus passengers become **no-shows** who keep their seat and stay on the list;
   - a shortfall is seated in free seats;
   - everyone else is left exactly as they were.
+- The Passengers card on the Preflight briefing leads with the total on the loadsheet and gives each cabin class a tile with its count, its share and a seat drawn for the class: economy upright, premium economy reclined with a calf rest, business lying flat in a shell, first a suite with a bed. The tiles stay two to a row at any width. Beside the total sit up to three seated travellers, as decoration. Special requests are not on the card; the PIL carries them.
+- A switch reads the preliminary or the final loadsheet, and the card opens on the final once boarding has finished. On the final each figure says how far it moved since the preliminary: a small green +4 or red −3 beside it, or a light gray equals sign where it held. A final issued without a split takes the one its boarded passengers sit in. A preliminary from before splits were recorded shows the flight's seats faded and says it has no cabin split.
+- The whole card opens the PIL, which takes the card's tint.
+- On a cargo flight the card is called Supernumeraries. It counts them from the loadsheet alone, with the same switch and marks, and draws a fold-down jump seat for each, up to three. It has no classes to split and no list to open, and it waits for a loadsheet.
 - An aircraft with no cabin layout gets no manifest and no capacity check. The app says which kind of absence it is: not released yet, or no layout.
 - Readable by operations and by the flight's captain.
 
@@ -143,7 +147,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - The Crew card shows the crew at a glance: the captain in command as a portrait, then the flight deck and the cabin as stacks of faces with their headcounts, and the purser by name. A stack shows up to four faces; past that, three and a count of the rest. It is the first briefing card with a soft tinted background, on purpose, and its side panel shares the tint.
 - Beside the captain sits a small flat illustration of the crew on board: the captain in front, a first officer behind if the flight has one, and a flight attendant if the cabin has crew. It is decoration only, it drops out where the column is too narrow for it, and it waits until the captain checks in. A long name wraps beside it rather than being cut short.
 - The whole card opens the crew list in a side panel, the same drawer as the nav log, on every flight, short haul or long haul. The panel counts the crew as flight deck plus cabin, and souls on board as that crew plus the passengers on the latest loadsheet, the final once issued; before any loadsheet it says there is none yet. Then it lists everyone by name and position. Two pilots operate, the pilot in command and one first officer, and they come first; any other captain or first officer is marked a relief pilot and listed after them, the same split the loadsheet makes between pilots and relief pilots. On the briefing the panel has its own address, so Back closes it and a shared link opens it. On the Operations loadsheet and in flight history the card opens it in place.
-- The captain on the card is always the flight's pilot. Until someone checks in, Operations see an empty portrait marked not checked in, with any rostered crew already in the stacks. A cargo flight has no cabin, so the card leaves the cabin and the purser out.
+- The captain on the card is always the flight's pilot. Until someone checks in, Operations see an empty portrait marked not checked in, with any rostered crew already in the stacks. A cargo flight has no cabin, so the card leaves the cabin and the purser out, and the crew list counts supernumeraries where a passenger flight counts passengers.
 
 ## OFP and runway analysis
 
