@@ -30,7 +30,12 @@ This file describes what is built. The decisions behind it live in `decisions.md
 ## Fuel
 
 - The structured fuel breakdown (trip, contingency, alternate, reserve, taxi, extra, MEL/ATC/weather/ETOPS additions, tankering, planned take-off and landing fuel, average fuel flow, tank capacity) comes from the SimBrief OFP, or is typed by operations (preliminary) and the pilot (final).
-- It's shown as an OFP-style ladder: taxi, trip, contingency, reserves → subtotal → additions → total, with a tank-capacity gauge. Preliminary and final are switched independently.
+- It's shown as an OFP-style ladder headed "Fuel breakdown", in the flight plan's order: trip, contingency, alternate and final reserve (and ETOPS or MEL fuel) → minimum takeoff fuel → additional fuel → takeoff fuel → taxi → block fuel, then the planned fuel at destination and at the alternate. Each step shows how long that fuel lasts at the plan's average flow. Preliminary and final are switched independently. There is no tank gauge: pilots don't read fuel as a share of the tanks.
+- Above the ladder, the fuel plan leads with block fuel, takeoff fuel, planned landing fuel, the fuel endurance (block fuel over the average flow) and how far takeoff fuel sits above the minimum.
+- From the flight plan it adds: fuel on board along the route as a chart (the planned and minimum fuel, the top of climb and descent, the equal-time points, and in flight the reports, the current moment and the landing fuel they project); fuel per flight phase (climb, cruise, descent); on an ETOPS crossing, the ETP sector fuel plan, from the ETOPS entry point to the exit point, with the fuel at each end, the burn, time and distance across, and at each equal-time point its diversion airports, the assumed condition and the planned fuel against the critical fuel for that diversion; the alternate airport fuel plan; and what if, the fuel and time a lower level, another cost index or a different zero fuel weight would cost. A section the plan has no data for is left out.
+- The route figures keep the flight plan's own fuel. When the shown loadsheet loads more or less than the plan's takeoff fuel, a line under the chart says by how much.
+- The panel has one order before and during the flight. In flight, a fuel check joins it: the latest fuel report against the plan, the trend across the reports, the landing fuel that trend projects and its margin over alternate and final reserve, and on an oceanic crossing the next 10° check. It raises no warning; the figures speak for themselves.
+- A footnote gives the trip's CO₂: about 3.16 kg for every kilogram of fuel burned.
 - On close, the pilot types the actual fuel burned, with the planned trip fuel beside it for reference.
 
 ## Passenger manifest
