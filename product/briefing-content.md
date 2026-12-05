@@ -10,6 +10,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 
 - A flight carries an ordered **history of preliminary loadsheets** (revision 1, 2, 3…) issued while the load is planned, and **at most one final loadsheet**, written once when boarding finishes.
 - A loadsheet is never overwritten or deleted. Each records who issued it and when.
+- When boarding finishes, the pilot either fills in the final loadsheet or accepts the last preliminary loadsheet as it stands, which then becomes the final one figure for figure. With no preliminary loadsheet to accept, the pilot has to fill in the final one.
 - A flight can't be marked ready (released to the crew) without a preliminary loadsheet, because a flight is released against the load it's planned to carry.
 - Limits enforced on every loadsheet:
 

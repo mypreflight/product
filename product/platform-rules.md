@@ -12,7 +12,7 @@ Each account has exactly one role.
 
 | Role | Does |
 | --- | --- |
-| Pilot | Imports their own SimBrief plans, checks in, boards, reports off-block, takeoff, arrival and on-block, fills the final loadsheet, closes the flight, declares emergencies and diversions, files delay reports, proposes data corrections. |
+| Pilot | Imports their own SimBrief plans, checks in, boards, reports off-block, takeoff, arrival and on-block, fills in the final loadsheet or accepts the last preliminary one, closes the flight, declares emergencies and diversions, files delay reports, proposes data corrections. |
 | Operations | Dispatch. Creates and imports flights (including from SimBrief), writes preliminary loadsheets, manages operators, fleet, rotations, airports and cabin layouts, confirms aircraft that imports added, decides delays, reviews data proposals. |
 | Admin | Creates and edits users, reviews data proposals. |
 
@@ -24,7 +24,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 | --- | --- | --- |
 | Mark ready | Operations, or automatically when a pilot imports their own plan | Needs a preliminary loadsheet |
 | Check in | Pilot, or automatically when they import their own plan | Records the pilot's estimated off-block, takeoff, arrival and on-block times; acknowledges the preliminary NOTOC; starts weather monitoring; sends the Discord briefing. An import takes the estimated times from the plan. The departure stand can be set or changed until boarding starts; the arrival stand until on-block. |
-| Start / finish boarding | Pilot, or GSX for the start | Finish-boarding writes the final loadsheet and reconciles manifests |
+| Start / finish boarding | Pilot, or GSX for the start | Finish-boarding writes the final loadsheet, filled in by the pilot or the last preliminary one accepted as it stands, and reconciles manifests |
 | Off-block | Pilot or automatic | Automatic: first stored position above 3 kt while boarding is finished |
 | Takeoff | Pilot or automatic | Automatic: first stored position outside the departure airport's boundary |
 | Arrival | Pilot or automatic | Automatic: inside the destination boundary below 50 kt |
