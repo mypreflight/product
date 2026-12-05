@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-03
+Last reviewed: 2026-12-05
 
 ## SimBrief import and briefing
 
@@ -124,6 +124,7 @@ Last reviewed: 2026-12-03
 - No dedicated colour-blind mode: the cost to build and maintain it isn't worth it now, and the current UI has been checked.
 - Warnings and errors are never colour-only: bold text, icons, modals. Few components rely on red versus green.
 - Light and dark themes follow the operating system automatically.
+- Cards are moving to a new design, the tinted card: a faint indigo tint for depth, people as faces, a small flat illustration where there's room, and a side panel for the full list. It rolls out card by card, starting with the Crew card in December 2026, and every card moves as it is reworked. Its rules are in the design rules, under Tinted cards.
 
 ## Licence
 

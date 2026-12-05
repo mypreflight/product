@@ -2,7 +2,7 @@
 
 Rules that make dozens of views, modals and components look like one app.
 
-Last reviewed: 2026-11-18
+Last reviewed: 2026-12-05
 
 Colours, fonts and the logo live in `identity.md`.
 
@@ -22,6 +22,8 @@ The interface reads like the paperwork of a real operation: a flight plan, a loa
 - **Minimal but rich.** Every screen should feel thought-through, never empty.
 
 Rejected: the flashy gamer or sci-fi HUD (neon, glows, aggressive dark mode, fake-cockpit skeuomorphism), and playful consumer-SaaS softness.
+
+**Rolling out: tinted cards.** The cards are moving to a new design, one at a time, starting with the Crew card. A tinted card keeps everything above and adds depth and a human touch: a faint indigo tint across the card, people shown as faces, a small flat illustration where there is room, and a side panel that holds the full list behind the glance. See Tinted cards below.
 
 ## Components
 
@@ -52,6 +54,7 @@ Badges are pills: uppercase, bold, 12 px, a tint background with saturated text,
 - **Signal, not decoration.** Colour always means state, status or action. Gray does the structural work.
 - **Never colour-only.** Every status colour is paired with a word or icon; warnings and errors use bold text, icons or modals. A red border with no label is not a message.
 - **Integration brand exception.** A third-party integration may use its own hue on its own marks only (glyph, avatar ring), never on actions, text or surfaces. Discord is the only one today.
+- **Depth tint exception.** The faint indigo tint on a tinted card and its side panel is atmosphere, not signal: it marks no state, action or selection, so it doesn't count toward the 10%. It stays faint enough that the card's real indigo, its opener and the flight deck's faces, still reads as the accent. A card is never tinted to say something or to stand out from its neighbours.
 
 ## Typography
 
@@ -74,7 +77,7 @@ Badges are pills: uppercase, bold, 12 px, a tint background with saturated text,
 
 ## Surfaces and spacing
 
-- **Flat Surface Rule.** Panels are separated by a 1 px border and a one-step tonal change, never a drop shadow. The only sanctioned shadow is a modal lifting off its backdrop. The faint card shadow still in the app is legacy.
+- **Flat Surface Rule.** Panels are separated by a 1 px border and a one-step tonal change, never a drop shadow. The only sanctioned shadow is a modal lifting off its backdrop. The faint card shadow still in the app is legacy. A tinted card's gradient is a fill, not a lift: it stays flat and takes no shadow.
 - **Page in a panel.** From tablet width up, the sidebar and a thin frame around the window are one surface, white in light mode and the cards' dark gray in dark mode, and the page sits in a rounded panel inside it, on the gray the cards always sat on. The frame is 8 px wide, and the panel has a 1 px edge. A map that fills the page, on the Tracking view or expanded, fills the panel and follows its corners. Phones have no frame: the page fills the screen.
 - **Bars around the page.** From tablet width up, a top bar above the page panel holds the page's own context on the left and the account button, with the pilot's initials, on the right. On a flight page the context is the flight on one line: fin, flight number, airports, cities with block time, registration and aircraft, and the Briefing and Tracking switch. On a finished flight it is the way back to Flight history, the same line without the block time, the date it was flown, the Closed badge and the History and Documents switch; the cities give way first when the line runs short. On the dashboard it is the greeting. On every other page it is the page's title, or its path when the page sits inside another (see Path), with the page's own buttons at the right end beside the account button. Everything in the top bar is set at 14 px, the title and the last step of a path semibold, and its buttons are the small size. The account menu holds Settings, the Discord community, a Light, Dark and Auto switch and Sign out. A bottom bar under the panel holds the page's actions and takes no room when the page has none. The sidebar ends in the page's readings (on a flight page, AOC and ADS-B), the app version and What's new. Phones keep their bottom navigation; a page keeps its own header at its top, its title at display size or its path, and its bottom bar contents sit at its end.
 - Radii: cards and the page panel 16 px; modals and inner data panels 12 px; buttons and inputs 8 px; pills full.
@@ -86,8 +89,9 @@ Badges are pills: uppercase, bold, 12 px, a tint background with saturated text,
 
 - WCAG 2.1 AA in both themes. Body text at 4.5:1; never Gray 400 or lighter for body text on near-white tints.
 - Every control ships default, hover, focus, active and disabled states. Focus is a visible indigo ring.
-- Motion only conveys state: 150–250 ms transitions, and the system's reduced-motion setting is honoured. The one exception is the GSX drawing, which loops while its switch takes effect.
+- Motion only conveys state: 150–250 ms transitions, a little longer for a panel entering the screen, and the system's reduced-motion setting is honoured. The one exception is the GSX drawing, which loops while its switch takes effect.
 - Floating panels (the fix card, Map options) grow from the point nearest what opened them and retreat to it when they close, as modals do. With reduced motion on, they only fade.
+- Side panels slide in from the right edge and back out when they close, the exit quicker than the entrance. Back closes one at once. With reduced motion on, they only fade.
 - Inputs use floating labels. Errors appear as a message below the field, never as a red border alone.
 - **Confirm before a step that can't be undone.** The dialog names what happens next ("AA4912 moves to Taxiing in"), its confirm button repeats the action by name rather than "OK", focus doesn't start on the confirm button, and a failed request keeps the dialog open with the error. A step that already opens its own form gets no second confirmation.
 - **Icon-only buttons say what they do.** A visible tooltip on hover and focus, not the browser's delayed hint; a copy action confirms in the same tooltip ("Tracking link copied"). On touch screens every icon button is 44 px, including a link styled as a button.
@@ -133,6 +137,20 @@ Badges are pills: uppercase, bold, 12 px, a tint background with saturated text,
 - **Picking on the airport map.** Stands and runways are picked from a list beside the airport map, and a pick on either side selects. A picked runway shows the departure path from its far end, or the approach to it. Picking a stand from the list glides the map to it, and a stand with no position says "Not on map". On a phone the stand search sits above the map, and the map hides while a search is typed, so the matches sit right under the field.
 - **Documents.** The NOTOC is read digitally and downloads as a PDF laid out like the IATA-style paper form: numbered columns, ruled boxes, black on white, no hazard marks or colour. A NOTOC longer than one sheet continues on numbered sheets: each names the flight at its top, a table carried over repeats its headings, no row or short table is cut between sheets, and the signatures come last. The digital NOTOC keeps its rows dense: the class, the name and code, the quantity line in mono, the position and ULD on the right, and the emergency response code as a small button that opens the drill.
 - **Load on the loadsheet.** The loadsheet's figures sit in one compact row; below them the load in each compartment adds up to the deadload with a ruled total, and the cold chain follows, marked advisory.
+
+## Tinted cards (rolling out)
+
+The new card design, rolled out across the app card by card. A card takes it when it sums something up and has a fuller view behind it, above all a group of people. Each card moves when it is reworked and stays flat until then; one card never mixes the two.
+
+Moved so far: the Crew card, on the Preflight briefing, the Operations loadsheet and flight history.
+
+- **Surface.** A faint indigo tint runs across the card from its top-left corner, in both themes, on the usual rounded corners and thin border. Inner tiles are white at 80%, so the tint carries through them. Pointing at the card darkens its border a step.
+- **Anatomy, top to bottom.** A header with the card's name in small caps and its headline figure at the right ("22 on board"). The lead row: the one in charge as a portrait, with their name and a role line ("Captain · In command"), and the illustration at the row's end. The detail, as tiles side by side, stacked when the card is narrow. A footer under a thin rule, with one named secondary fact on the left ("Purser Sabine Wolf") and the opener on the right.
+- **The whole card opens.** The opener names what it opens ("Crew list") in small indigo caps with a chevron, and the whole card is its target. Nothing else on the card is a control. Its focus ring follows the card's own corners.
+- **Faces.** People are shown by their initials in round tiles, never as photos or generic person icons. The flight deck is in pale indigo and the cabin in gray. The one in charge is a large portrait with a thin ring. The rest stack in groups of at most four overlapping faces; past four, three faces and "+N". An empty seat is a dashed circle with what's missing in words ("Not checked in", "Captain only", "None assigned"). The names are always written out beside the faces.
+- **Illustration.** At most one small, flat illustration of what the card holds, drawn from the app's own grays with no photos, 3D renders, fades or shadows. The figures stand in a rounded, pale indigo plate and rise out of its top edge, so they end cleanly instead of fading into the card. It shows only what is true: the Crew card draws the captain, a first officer only when one is rostered and a flight attendant only when the cabin has crew, and nothing before the captain checks in. It is decoration, never the only place a fact appears. It keeps at least 16 px clear of the rows around it, leaves when the card is too narrow, and never cuts the text beside it short: a long name wraps instead.
+- **Side panel.** The card opens its full list in the same side panel as the briefing's long documents, tinted like the card. It slides in from the right edge and slides back out when Escape, the backdrop or its close button closes it; Back closes it at once, and with reduced motion it only fades. It leads with summary tiles ("Crew 4 + 16", "Souls on board 355"), then sections in small caps, then each person as a face with their name and role line.
+- **Loading and failure.** While loading, the card shows its own shape in gray, pulsing unless motion is reduced. A failed load is one line with a warning sign that says how to recover.
 
 ## Drawings: seat maps and cargo holds
 
