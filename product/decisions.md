@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-03
+Last reviewed: 2026-12-05
 
 ## SimBrief import and briefing
 
@@ -122,7 +122,7 @@ Last reviewed: 2026-12-03
 ## Accessibility and theming
 
 - No dedicated colour-blind mode: the cost to build and maintain it isn't worth it now, and the current UI has been checked.
-- Warnings and errors are never colour-only: bold text, icons, modals. Few components rely on red versus green.
+- Warnings and errors are never colour-only: bold text, icons, modals. Few components rely on red versus green. The one exception is the system readings on a flight page (AOC, ADS-B, XPNDR, SIM and GSX): each shows only its name, coloured by its state, so they fit on two short lines. The state shows on hover and is read out to screen readers.
 - Light and dark themes follow the operating system automatically.
 
 ## Licence
