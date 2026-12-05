@@ -9,7 +9,7 @@ Last reviewed: 2026-10-20
 - **Calm and professional, like a good airline dispatcher.** A monitoring alert reads "Hey, what's going on?", not "⚠️ ERROR".
 - **Plain English and short sentences.** Aviation terms used correctly.
 - **Say only what the reader needs in the product.** No text the interface can do without: no reminders of the obvious such as "keep the Transponder running", and no warning that repeats what the pilot just clicked through.
-- **Terse, exact and unit-aware in the product.** Tonnes, UTC times written with a lowercase `z`, muted like a unit where it can be styled (`06:20z`), IATA and ICAO codes. Never chatty or gamified.
+- **Terse, exact and unit-aware in the product.** Tonnes, UTC times written with a lowercase `z`, muted like a unit where it can be styled (`06:20z`), altitudes as flight levels from 18,000 ft up (`FL330`) and in feet below with no space before the unit (`11,000ft`), the `FL` and `ft` smaller and muted where they can be styled, IATA and ICAO codes. Never chatty or gamified.
 - **A little flight-geek humour is welcome**, such as a connector called Transponder. Memes and hype are not.
 - **Never AI slop.** If a post could be about any product, rewrite it.
 - **Specific beats generic.** "3 tonnes of salmon from Keflavik, chilled all the way to New York" beats "realistic cargo".
