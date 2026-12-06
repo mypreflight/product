@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-05
+Last reviewed: 2026-12-06
 
 ## How to read this
 
@@ -25,7 +25,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | OFP viewer | Read the full SimBrief OFP in the app across the briefing panel, with its release and issue time, and download SimBrief's own PDF | Live | SimBrief import |
 | Runway analysis | SimBrief's takeoff and landing report, one click from the briefing, with its issue time and SimBrief's PDF | Live | SimBrief import |
 | Loadsheets | Preliminary revisions and a final loadsheet, never overwritten | Live | Passengers and cargo |
-| Fuel ladder | Fuel build-up from taxi to total, with tank gauge | Live | SimBrief import |
+| Fuel plan | Block, takeoff and landing fuel, endurance and how far takeoff fuel sits above the minimum; the fuel breakdown in the flight plan's order; fuel on board along the route as a chart; fuel per flight phase; on an ETOPS crossing the ETP sector fuel plan with the critical fuel at each equal-time point; the alternate airport fuel plan; and what if at other levels, cost indexes and weights | Live | SimBrief import |
 | Passenger manifest | Named passengers seated in the real cabin, with no-shows | Live | Passengers and cargo |
 | Passengers by class | Your passengers class by class on the briefing, preliminary or final, with what moved at the gate; supernumeraries on a freighter | Live | Passengers and cargo |
 | Special assistance | Infants, wheelchairs (battery-powered ones too), unaccompanied minors, stretchers, medical cases, deportees and inadmissible passengers, by real IATA codes; the PIL marks them among every passenger, in the list and on the seat map beside it, and filters to one code, and the NOTOC notifies the captain | Live | Passengers and cargo |
@@ -58,6 +58,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Automatic takeoff | Detected when you leave the departure airport's boundary | Live | Flight lifecycle |
 | Automatic landing | Detected inside the destination boundary below 50 kt | Live | Flight lifecycle |
 | Actual fuel burn | Type the fuel you burned when you close the flight | Live | Flight lifecycle |
+| Fuel check | In cruise, the latest fuel report against the plan, the trend across reports, the landing fuel it projects and its margin over alternate and final reserve, and the next 10° check on an oceanic crossing | Live | Flight lifecycle |
 | Actual fuel at fixes | While in cruise, report the fuel on board at any fix from the fix card, the nav log's AFOB field or the briefing's Oceanic or En route tab, with the time it was read, and read it against the plan, with a warning below the minimum. The fuel card lists every report | Live | Flight lifecycle |
 | Transponder | One portable .exe that feeds your position from MSFS 2024 | Live | Transponder |
 | Auto standby | The Transponder switches on at boarding and off at on-block | Live | Transponder |

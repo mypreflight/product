@@ -109,7 +109,9 @@ Badges are pills: uppercase, bold, 12 px, a tint background with saturated text,
 
 ## Signature patterns
 
-- **Fuel build-up.** A vertical ladder of mono figures: taxi, trip, contingency, reserves → subtotal → additions → total, with ruled subtotals, a running total and a slim tank-capacity gauge. It's the good example of high-value information shown well: fuel in tonnes and minutes.
+- **Fuel build-up.** A vertical ladder of mono figures in the flight plan's order: trip, contingency, alternate, final reserve → minimum takeoff fuel → additions marked "+" → takeoff fuel → "+ Taxi" → block fuel. Each step is one ruled line with the same spacing, and every figure has its time beside it. No tank gauge. It's the good example of high-value information shown well: fuel in tonnes and minutes.
+- **Fuel on board chart.** One axis in tonnes against time since takeoff. Planned fuel is a solid indigo line, minimum fuel a dashed orange line, reports teal dots, and the projection a dotted teal line ending in a hollow dot, so measured and projected never look alike. The top of climb, equal-time points and top of descent are dashed marks; in flight the past is greyed behind a "Now" line. Labels sit on a halo of the background so lines never cut them. Pointing at the chart shows a crosshair with the fix, its time and its fuel.
+- **ETP sector.** The ETP sector fuel plan is the one section with a tinted wash, a pale sky-to-indigo gradient, and the chart shades the same stretch. It marks a stretch of the flight, not a state, so it carries nothing a pilot must read, and nothing else takes it.
 - **Flight list row.** Four columns, at most two lines each:
 
   | Column | Primary line | Secondary line |
