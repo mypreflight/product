@@ -117,7 +117,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 
 ## Airport data
 
-- Airports a SimBrief import mentions but we don't hold are created automatically, at the lowest data-quality grade.
+- Airports a SimBrief import mentions but we don't hold are created automatically, at the lowest data-quality grade. Their runways, terminals, stands, gates and boundary are then filled in from OpenStreetMap in the background, unreviewed and without changing the grade; nothing is removed this way. Once the departure or destination has its runways, the flight gets the runway its plan names, unless boarding has finished or someone already picked one.
 - Operations upgrade an airport from OpenStreetMap: they pull a proposal, review one change per record, and apply only what they select. A removed record is deleted only when selected.
 - What enrichment never overwrites:
   - A runway's magnetic heading and lighting.
