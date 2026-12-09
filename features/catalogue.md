@@ -67,6 +67,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Transponder status on the flight page | With the GSX integration on, see under AOC and ADS-B whether your Transponder is running and whether it's connected to the simulator and to GSX | Live | Transponder |
 | Turnaround progress from GSX | With the GSX integration on, watch boarding and deboarding in the briefing as GSX counts them: passengers, bags and cargo per hold, with an estimate of when each finishes | Planned | Passengers and cargo |
 | Transponder updates | One key saves the new version to Downloads, checksum verified | Live | Transponder |
+| Transponder simple view | One key cuts the Transponder's window down to callsign, squawk, mode and tail, and it opens that way next time | Live | Transponder |
 | Live map tracking | Your aircraft moving on the map with live telemetry | Live | Tracking, maps and flight pages |
 | Vertical profile | Your altitude and ground speed over time against the planned altitude, under the Tracking view's map as you fly and on every finished flight. Point at a moment to put the aircraft there on the map, and zoom in on any part of the flight, down to five minutes | Live | Tracking, maps and flight pages |
 | Globe maps | Every route map on a round earth or flat, your choice per map | Live | Tracking, maps and flight pages |
