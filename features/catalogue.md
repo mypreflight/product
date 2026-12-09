@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-06
+Last reviewed: 2026-12-09
 
 ## How to read this
 
@@ -58,6 +58,8 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Automatic takeoff | Detected when you leave the departure airport's boundary | Live | Flight lifecycle |
 | Automatic landing | Detected inside the destination boundary below 50 kt | Live | Flight lifecycle |
 | Actual fuel burn | Type the fuel you burned when you close the flight | Live | Flight lifecycle |
+| Cancel a flight | From check-in until landing, cancel your flight with a reason only you and Operations see. A flight Operations planned can be flown again or dropped, and a rotation follows | Live | Flight lifecycle |
+| Tidying up | A flight not boarded within a day, or left unfinished, is cancelled for you; one never closed is closed for you | Live | Flight lifecycle |
 | Fuel check | In cruise, the latest fuel report against the plan, the trend across reports, the landing fuel it projects and its margin over alternate and final reserve, and the next 10° check on an oceanic crossing | Live | Flight lifecycle |
 | Actual fuel at fixes | While in cruise, report the fuel on board at any fix from the fix card, the nav log's AFOB field or the briefing's Oceanic or En route tab, with the time it was read, and read it against the plan, with a warning below the minimum. The fuel card lists every report | Live | Flight lifecycle |
 | Transponder | One portable .exe that feeds your position from MSFS 2024 | Live | Transponder |
@@ -72,12 +74,12 @@ Before advertising anything, check its status here. Only **Live** features go in
 | North Atlantic tracks | The North Atlantic tracks in force now, eastbound from Gander and westbound from Shanwick, on the same maps as the Pacific tracks, flat or globe. Each shows its name, its direction and its fixes. Turn them on in Map options, separately from the Pacific tracks | Partial | Tracking, maps and flight pages |
 | Pacific tracks | The Pacific tracks in force now, westbound from Oakland and eastbound from Fukuoka, on the Tracking, flight history, public flight and Operations maps, flat or globe. Each shows its name, its direction and its fixes. Turn them on in Map options | Partial | Tracking, maps and flight pages |
 | Fix card | Click a fix on the Tracking or flight history map to read its plan: position, FIR, fuel and the wind at each level. Arrows step along the route and centre the map on each fix | Live | Tracking, maps and flight pages |
-| Briefing and Tracking views | Your briefing at the gate and a full-page live map from off-block on, each with its own link. A bar under both holds the cabin, cargo and records documents and the emergency and diversion buttons | Live | Tracking, maps and flight pages |
+| Briefing and Tracking views | Your briefing at the gate and a full-page live map from off-block on, each with its own link. A bar under both holds the cabin, cargo and records documents and the emergency, diversion and cancel buttons | Live | Tracking, maps and flight pages |
 | Predicted times | Type in the times your FMC shows or ATC gave you; they replace your estimates across the flight and on the public map | Live | — |
 | Pilots in the air now | Public map of ongoing flights | Live | Tracking, maps and flight pages |
 | Public flight page | Share a flight by link; map with a data panel, the live position while it flies and the whole path once it has landed | Live | Tracking, maps and flight pages |
 | Flight visibility | Public, link-only or hidden | Live | Tracking, maps and flight pages |
-| Flight history | Every flight you finished, on its map: the track flown over the filed route, a vertical profile against the planned altitude, each block time against schedule and the fuel burned against the planned trip, with the briefing it was flown on one click away. The list sits beside a globe of all your flights in grey, loads ten at a time and lights the flight you point at in indigo; opening one flies the globe to it | Live | Tracking, maps and flight pages |
+| Flight history | Every flight you finished or cancelled, on its map: the track flown over the filed route, a vertical profile against the planned altitude, each block time against schedule and the fuel burned against the planned trip, with the briefing it was flown on one click away. The list sits beside a globe of all your flights in grey, loads ten at a time and lights the flight you point at in indigo; opening one flies the globe to it | Live | Tracking, maps and flight pages |
 | Live updates | Lifecycle events pushed to open screens | Live | Tracking, maps and flight pages |
 | Emergencies | Declare, update and resolve an emergency | Live | Emergencies |
 | Diversions | Divert, ending the flight at the diversion airport | Live | Emergencies |
