@@ -2,13 +2,15 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-12-05
+Last reviewed: 2026-12-09
 
 ## Name and idea
 
 Developed as **Transponder**. The public name isn't final.
 
 Like a real transponder, it reports the aircraft's state. Our design is "ADS-B over HTTP": flight-tracking networks collect ADS-B from receivers; in our system the receiver is a server, so the program on the pilot's PC that transmits is the transponder. Slightly silly, deliberately so: flight geeks enjoy having their own transponder running at home.
+
+Its icon carries the same idea: the MyPreflight wing in white on an indigo tile, inside fading rings, like a transponder answering a radar. At the smallest sizes it drops to the wing and one ring, so it stays legible.
 
 ## What it sends
 
@@ -18,6 +20,7 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 
 - Windows only. Linux users can try Wine; no macOS or Linux builds, since they aren't worth the complexity now.
 - One portable .exe. No installer, by choice.
+- The one thing it puts outside its folder is a shortcut on the pilot's desktop. See Desktop shortcut below.
 - Console app running beside the sim, about 20 MB of RAM. Deliberately lightweight, so the sim isn't affected. This is a major selling point.
 - Runs on the sim PC.
 - Everything it's built from is checked every day for known security issues, and an update to any of it is reviewed before it ships. Nothing it relies on can change without that review.
@@ -41,9 +44,19 @@ No buffering, by design. If the internet drops, streaming resumes when it's back
 
 - A built-in updater downloads the new version into the browser's default download folder, usually Downloads.
 - It can't replace itself while running, so it tells the user a new version has been downloaded and to run it.
+- Starting the new version moves the desktop shortcut to it.
+- The sign-in is kept beside the program. A new version moved into the old one's folder stays signed in; one started from Downloads asks the pilot to sign in once more.
 - Files carry the version in the name, so users can tell which is newer.
 - Skipping an update is allowed for now. Some future releases with breaking changes may require it.
 - We work carefully to avoid breaking changes in the first place.
+
+## Desktop shortcut
+
+- The first time it starts, the Transponder puts a **MyPreflight Transponder** shortcut on the pilot's desktop. It needs no admin rights.
+- From then on the shortcut opens the newest version the pilot has started. A newer version takes it over wherever it was started from. An older one started by hand leaves it alone, unless the file it opens is gone.
+- A shortcut the pilot deleted stays deleted.
+- It only ever changes the shortcut it made. One of the same name that the pilot made is left alone.
+- Pilots who don't want it can switch it off.
 
 ## When to start it
 
