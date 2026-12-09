@@ -79,6 +79,17 @@ Direction:
 - **Can't recover:** tell the pilot as soon as possible.
 - **Open:** grace period length, somewhere between 2 and 5 minutes, decided after testing on Oskar's PC. It may depend on the phase of flight.
 
+## Debug mode
+
+When something goes wrong, the pilot can record everything the Transponder does and send it with a bug report.
+
+- One key turns debug mode on or off. It's off at every start.
+- While it's on, every line the Transponder logs, down to the finest detail, goes into a text file beside it, named after the day and the flight's callsign. The Transponder's screen names the file while it's on.
+- The file starts with what the Transponder logged earlier in the same run, so a problem that began before the pilot switched it on is still in it.
+- A new flight, or midnight, starts a new file.
+- For GSX it records what GSX offered when the Transponder connected, everything GSX sent, and why the Transponder did or didn't start boarding or deboarding.
+- Sign-in secrets never go into it. The everyday log stays as short as before.
+
 ## Status on the flight page
 
 While a flight is the pilot's current flight, the Transponder tells MyPreflight that it's running, whether it's connected to the simulator and whether it has found GSX. It does so every 15 seconds, and straight away when the simulator or GSX connects or drops.
@@ -95,6 +106,7 @@ The rules:
 
 - Each reading is its name in the colour of its state, with no word beside it; pointing at it names the state. See `brand/design-rules.md`.
 - The Transponder reports its status whatever the GSX switches say. Only the second line waits for the integration to be on.
+- The Transponder looks for GSX every 20 seconds. A GSX that runs without the ground service feed is asked again on the same interval, so one that's still loading turns green once it offers the feed.
 - Nothing is kept. A Transponder that stops reporting, because it was closed or the internet dropped, reads amber after 45 seconds. A Transponder too old to report reads gray.
 - Only the Transponder can report its status, and only for the pilot's own flight.
 
