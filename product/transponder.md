@@ -62,6 +62,15 @@ No buffering, by design. If the internet drops, streaming resumes when it's back
 
 After the doors close and boarding is finished, before pushback. See `flight-lifecycle.md`.
 
+## Its screen
+
+The Transponder runs in a console window, with two views of the same thing. One key switches between them, and the Transponder remembers the choice for the next start.
+
+- **Full view**, the default. At the top, who is signed in and the version, then one line on everything it talks to: the simulator, MyPreflight, the ADS-B receiver and Discord. Each link's state reads from its shape as well as its colour. Below that, the transponder itself, laid out like the face of a real one: callsign, squawk, mode, tail, ground speed and the time of the last accepted report. Then the current flight with what Discord shows, and the turnaround while GSX works the aircraft. When the log is open, it fills the space left over.
+- **Simple view.** The MyPreflight wordmark and the four readings a transponder shows: callsign, squawk, mode and tail. It still shows whatever the pilot has to act on: a sign-in code, a fault, an update or debug mode.
+
+In both views the keys sit on the bottom row of the window.
+
 ## Connection problems
 
 Today the app shows one generic message, roughly "the ADS-B server can't find the Transponder". It's a solid sign that something is off, but it covers very different causes:
