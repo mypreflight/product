@@ -2,7 +2,7 @@
 
 What happens from SimBrief import to a finished flight, step by step.
 
-Last reviewed: 2026-12-03
+Last reviewed: 2026-12-09
 
 | # | Step | How it works |
 | --- | --- | --- |
@@ -18,7 +18,8 @@ Last reviewed: 2026-12-03
 | 10 | On-block | The pilot reports it (chocks on) and confirms it in a dialog. It isn't reliably detectable, and a real tablet wouldn't know either. |
 | 11 | Disembark | The pilot is prompted to disembark. With the GSX integration on, requesting deboarding through GSX starts it, and it finishes when GSX completes it. Planned: with the integration on, the Arrival briefing shows deboarding live as GSX counts it, like crew counting passengers off, with an estimate of when it finishes. See `transponder.md`. |
 | 12 | Finish | The pilot enters the actual fuel burn by hand. This is deliberate realism: a real EFB has no link to aircraft systems, even though the sim could provide the number. |
-| 13 | Not finished | Unfinished flights are penalised (laziness, skipping the post-flight steps). A flight checked in but not boarded within 24 hours is removed, so the pilot can import the next one. Planned: auto-finish a flight left unfinished after boarding about 24 hours after the scheduled time, so stale flights don't show as live. |
+| 13 | Cancelled | From check-in until landing, the captain or Operations can cancel the flight, saying why. It ends as Cancelled and stays in the pilot's history with its reason. A flight Operations planned can be flown again instead of dropped. See "Cancelling a flight" in `platform-rules.md`. |
+| 14 | Not finished | The platform tidies up flights left behind, so stale flights don't show as live and the pilot can import the next one. A flight checked in but not boarded within 24 hours is cancelled as "Not boarded within 24 hours". A flight left between boarding and landing is cancelled as "Left unfinished" about 24 hours after its scheduled on-block. A flight that landed but never reached the stand is closed 24 hours after the last thing anyone did on it: the aircraft and the pilot are at the airport it landed at, but it has no block time and counts towards no statistics, passport stamp or postcard. A flight that reached the stand but was never closed is closed once 24 hours have passed since both its scheduled and its actual on-block, without the fuel burn. When the platform closes a flight, an open emergency is resolved with it, and an unsettled delay stays for Operations to allocate. A cancellation costs no points; if points ever penalise unfinished flights, only the platform's cancellations count, because a stated reason can't be checked. |
 
 ## Why 3 knots
 

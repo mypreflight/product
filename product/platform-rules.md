@@ -2,7 +2,7 @@
 
 The rules the built platform follows outside the briefing: roles, the flight's states, automatic detection, delays, data review, Discord, accounts and collectibles.
 
-Last reviewed: 2026-11-18
+Last reviewed: 2026-12-09
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -45,9 +45,22 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 
 - A pilot imports the latest plan in their own SimBrief account from the dashboard, while they have no flight in progress and nothing is scheduled for them. Before importing they see that plan line by line: the callsign, the airports as IATA codes with their cities, the scheduled off-block and on-block with the block time between them, and the aircraft with its picture, so they can tell it's the one they just made.
 - The import builds the flight and its briefing the same way an Operations import does, marks it ready and checks the pilot in with the plan's estimated times. The flight is theirs from the start, so it never shows up as another pilot's next flight.
-- A pilot with a flight in progress can't import another; they close it first.
-- A flight checked in but not boarded within 24 hours of check-in is removed, together with what check-in started for it (the pilot's current flight, the pending travel, the aircraft's checked-in state). Any repositioning to the departure airport stays, since that move happened. This applies to every check-in, imported or dispatched.
+- A pilot with a flight in progress can't import another; they close or cancel it first.
 - An Operations import is unchanged: the flight waits as created until Operations mark it ready, and any pilot can then check in.
+
+## Cancelling a flight
+
+- The captain or Operations can cancel a flight from check-in until landing. After landing the flight is closed instead. Admins can read why a flight was cancelled but can't cancel one.
+- A reason is required: Simulator crashed or froze, Wrong plan imported, Plan needs changes, Change of plans, Weather, Aircraft problem, Problem with MyPreflight or the Transponder, Just trying MyPreflight out, or Other. A note is optional, up to 280 characters, and required for Other.
+- The reason and the note are private: only the captain, Operations and admins see them. Neither appears in Discord messages or on public pages; the public flight page shows only Cancelled.
+- In the air, the dialog offers Report diversion instead, for a flight that will land somewhere else.
+- A flight Operations planned, such as a rotation leg, asks what happens to it:
+  - Fly it again: a copy of the flight goes back to Ready with the same plan and preliminary loadsheet, so the same pilot or another can check in to it. The cancelled attempt stays in the history with its reason, and a rotation stays at that leg.
+  - Drop it: the flight ends as Cancelled, and a rotation moves on to its next leg. Flying that leg from somewhere else means repositioning as usual.
+- A pilot's own import has no such choice. They import the plan again instead.
+- Cancelling undoes what the flight held: the pilot's current flight, the aircraft's state, the Discord presence, an unsettled delay and any open emergency. A flight that had left the stand keeps its path. Any repositioning to the departure airport stays, since that move happened.
+- Cancelled flights show in the flight history and in Operations' finished flights, marked Cancelled, with the reason for those who may see it. Recent flights on the dashboard and the activity figures count only closed flights.
+- The platform cancels and closes flights left behind, as `flight-lifecycle.md` describes. Its reasons, "Not boarded within 24 hours" and "Left unfinished", show like any other but are never offered to a pilot or to Operations. A planned flight it cancels before boarding is flown again, so it can still be flown.
 
 ## Tracking
 
@@ -105,13 +118,13 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 
 - Operations plan a pilot's chain of sectors ahead of the flights: Draft → Ready → In progress → Finished, or Canceled from Ready.
 - Legs are ordered by off-block time and must connect when the rotation is marked ready.
-- A rotation starts on the first check-in and finishes when its last flight closes. Pilots see their released rotations read-only.
+- A rotation starts on the first check-in and finishes when its last leg is closed or cancelled. A leg flown again after a cancellation puts the rotation back to Ready while no leg is done yet. Pilots see their released rotations read-only.
 
 ## Pilot dashboard
 
 - **Current flight:** a map strip across the top shows the route. While the aircraft is taxiing or airborne it adds the flown track and the aircraft's position, and opening the map goes to the flight's Tracking view. Below it, the flight number, the route and the reference time share one row. Between the airports, a gauge fills for the great-circle distance flown, up to the live position, with the distance flown and to go and the block time against schedule beneath it. Before departure it shows the total distance, after arrival the distance flown; in flight without a position it shows the total and never guesses where the aircraft is. Then come the flight's phase and the pilot's next step. The card shows off-block until off-block, then on-block. A time that isn't actual is marked Est. or Sched., and carries a date when it isn't today in UTC. A missed event says how late it is ("Off-block overdue: 41m", or "overdue since 01JAN 2025" after a day).
 - **Next scheduled flight:** the pilot's earliest ready flight by scheduled off-block in a rotation Operations released to them, leaving out the current flight. With none, and no flight in progress, the card offers the SimBrief import, or asks for a SimBrief ID first. Ready flights outside the pilot's rotations don't show.
-- **Recent flights:** the last three flights the pilot finished, latest actual on-block first, each with its airline, flight number, airports and the day it was flown, and each opening its flight history. Until the first one closes, the card is left out and the next flight card takes its place across both columns.
+- **Recent flights:** the last three flights the pilot closed, latest actual on-block first, each with its airline, flight number, airports and the day it was flown, and each opening its flight history. Until the first one closes, the card is left out and the next flight card takes its place across both columns.
 - **Your activity:** lifetime block time to the minute, fuel burned and distance flown, and one bar per day for the last 7 days, scaled to the busiest day.
 - A card that fails to load says so and asks for a reload. It never falls back to an empty state.
 
