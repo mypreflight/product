@@ -58,7 +58,7 @@ The website's changelog uses the captures behind the before and after graphics, 
 | Loadsheet | Flight page, Briefing, Preflight | Preliminary and final both present | Tablet | Dark |
 | OFP viewer | Flight page, Briefing, OFP | SimBrief OFP, first page visible | Tablet | Light |
 | Runway analysis | Flight page, Briefing, Runway analysis | SimBrief flight | Tablet | Dark |
-| Briefing by phase | Flight page, Briefing, Preflight | A long-haul flight over a North Atlantic track, checked in, with both airports' weather loaded | Desktop | Light |
+| Briefing by phase | Flight page, Briefing, Preflight | A long-haul flight over a North Atlantic track, checked in, with the departure airport's weather loaded | Desktop | Light |
 | Flight progress | Flight page, Briefing (phase card: lifecycle track and next-step panel) | Boarding finished or taxiing out, automatic detection available | Phone | Dark |
 | GSX switches | Account page, GSX section | Integration on, both drawings mid-loop | Phone | Dark |
 | Automatic detection | Flight page, Activity log | After takeoff, with automatic off-block and takeoff shown in the timeline | Tablet | Light |
