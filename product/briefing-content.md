@@ -2,7 +2,7 @@
 
 What the briefing contains today and the rules it follows.
 
-Last reviewed: 2026-11-16
+Last reviewed: 2026-12-10
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -135,7 +135,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 ## Airport, stand and runway
 
 - Preflight opens with the departure airport and Arrival with the arrival airport: its weather on one side, the stand and runway on the other. The weather is the METAR and TAF from the source the pilot picks and the ATIS from the ATIS source they pick, for that end: the departure ATIS at departure, the arrival ATIS at arrival, or the airport's single ATIS.
-- The stand shows its terminal and the airlines that use it, whether it's at a gate or remote, how passengers board, the parking guidance, the services, de-icing, noise sensitivity with its hours, and its position in degrees and decimal minutes, for aligning the IRS.
+- The stand shows its terminal and the airlines that use it, whether it's at a gate or remote, the largest wingspan it takes when we know it, how passengers board, the parking guidance, the services, de-icing, noise sensitivity with its hours, and its position in degrees and decimal minutes, for aligning the IRS.
 - The runway shows its surface and lighting, magnetic heading, length with any displaced threshold, width, and elevation in feet.
 - Each is drawn from its own data: the stand from above with the flight's aircraft parked on it, the runway as its threshold is painted. The drawings repeat what the text says and add nothing it doesn't.
 - Chips sit next to the runway. The ATIS chip carries the information letter: green with ARR, DEP or both when the ATIS has the runway in use for this end, amber naming the runways it uses instead when it doesn't (such as DEP 09). It's left out when the ATIS names no runway for this end.
