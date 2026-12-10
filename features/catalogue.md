@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-09
+Last reviewed: 2026-12-10
 
 ## How to read this
 
@@ -65,7 +65,9 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Transponder | One portable .exe that feeds your position from MSFS 2024 | Live | Transponder |
 | Auto standby | The Transponder switches on at boarding and off at on-block | Live | Transponder |
 | Transponder status on the flight page | With the GSX integration on, see under AOC and ADS-B whether your Transponder is running and whether it's connected to the simulator and to GSX | Live | Transponder |
-| Turnaround progress from GSX | With the GSX integration on, watch boarding and deboarding in the briefing as GSX counts them: passengers, bags and cargo per hold, with an estimate of when each finishes | Planned | Passengers and cargo |
+| Turnaround progress from GSX | With the GSX integration on, watch boarding and deboarding in the briefing as GSX counts them: passengers, bags and cargo per hold, with an estimate of when each finishes, read live from the Transponder when the browser runs on the same computer | Live | Passengers and cargo |
+| GSX services in the activity log | With the GSX integration on, refuelling, catering, the jetway, stairs, ground power, de-icing, water, toilet service, cleaning and pushback show in the activity log as GSX requests, starts, finishes or skips them | Live | Transponder |
+| Stand from GSX | With the GSX integration on, an empty stand fills itself from the one GSX has you parked at | Live | Transponder |
 | Transponder updates | One key saves the new version to Downloads, checksum verified | Live | Transponder |
 | Transponder simple view | One key cuts the Transponder's window down to callsign, squawk, mode and tail, and it opens that way next time | Live | Transponder |
 | Live map tracking | Your aircraft moving on the map with live telemetry | Live | Tracking, maps and flight pages |
@@ -111,6 +113,8 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Data quality grades | Find the airports that still need work | Live | Airports |
 | Suggest a correction | Propose a fix to an airport, stand, gate, terminal or runway | Live | Airports |
 | Review queue | Operations and admins accept or reject proposals | Live | Airports |
+| Stand data from GSX | What GSX says about the stand you're parked at, its wingspan limit, jetway, hydrant fuel and position, reaches the review queue marked as coming from GSX | Live | Airports |
+| Stand wingspan | Each stand can record the largest wingspan it takes, shown in the briefing and when picking a stand | Live | Airports |
 | Fleet and operators | Manage airlines, aircraft, hold variants | Live | Aircraft and airframe continuity |
 | Aircraft from imports | A registration in your plan that isn't in the fleet is added automatically, unconfirmed until operations confirm it | Live | Aircraft and airframe continuity |
 | Technical logbook | Report and triage aircraft defects | Planned | Emergencies (MEL) |

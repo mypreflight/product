@@ -2,7 +2,7 @@
 
 The rules the built platform follows outside the briefing: roles, the flight's states, automatic detection, delays, data review, Discord, accounts and collectibles.
 
-Last reviewed: 2026-12-09
+Last reviewed: 2026-12-10
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -23,7 +23,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 | Transition | Who | Notes |
 | --- | --- | --- |
 | Mark ready | Operations, or automatically when a pilot imports their own plan | Needs a preliminary loadsheet |
-| Check in | Pilot, or automatically when they import their own plan | Records the pilot's estimated off-block, takeoff, arrival and on-block times; acknowledges the preliminary NOTOC; starts weather monitoring; sends the Discord briefing. An import takes the estimated times from the plan. The departure stand can be set or changed until boarding starts; the arrival stand until on-block. |
+| Check in | Pilot, or automatically when they import their own plan | Records the pilot's estimated off-block, takeoff, arrival and on-block times; acknowledges the preliminary NOTOC; starts weather monitoring; sends the Discord briefing. An import takes the estimated times from the plan. The departure stand can be set or changed until boarding starts; the arrival stand until on-block. With the GSX integration on, an empty stand is filled from the one GSX has the aircraft parked at; see `transponder.md`. |
 | Start / finish boarding | Pilot, or GSX for the start | Finish-boarding writes the final loadsheet, filled in by the pilot or the last preliminary one accepted as it stands, and reconciles manifests |
 | Off-block | Pilot or automatic | Automatic: first stored position above 3 kt while boarding is finished |
 | Takeoff | Pilot or automatic | Automatic: first stored position outside the departure airport's boundary |
@@ -143,6 +143,11 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - Pilots propose corrections to airports, parking stands, gates, terminals and runways. Operations and admins review every kind in **one queue**, seeing current and proposed values side by side.
 - A decision covers the whole proposal. The last write wins, and accepting keeps the overwritten values.
 - Pilots follow and withdraw their own proposals. Several may be pending for the same record.
+- Proposals also come from GSX, through the pilot's Transponder, while the aircraft stands parked: at the departure stand until off-block, at the destination from on-block until the flight is closed, never at a diverted flight's destination. Each is marked as coming from GSX. It covers the stand GSX names, even when the flight has another.
+- From GSX come the largest wingspan the stand takes, whether it has a jetway, whether it has hydrant fuel, and the aircraft's position when the stand has none or it's more than 100 m away. Only what GSX states is read. A note that a stand lacks something, such as no stairs, says nothing.
+- A GSX wingspan comes from the scenery or a GSX profile, not the real stand, and the position is the aircraft's, tens of metres from the stop mark on a heavy. That's why GSX only ever proposes.
+- GSX proposes each value of a stand at most once, whatever was decided, so a rejected value doesn't come back. A value equal to the stand's own is left out, and nothing is filed when nothing is left.
+- A GSX proposal has no requester. Nobody can withdraw it, and it never counts for or against a pilot.
 
 ## Discord
 

@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-05
+Last reviewed: 2026-12-10
 
 ## SimBrief import and briefing
 
@@ -21,6 +21,10 @@ Last reviewed: 2026-12-05
   - Fallback order: parent or similar airline layout (e.g. Lufthansa City uses the Lufthansa A321), then a generic type layout, with a notice that it's a close match, not exact.
   - Capacity follows the airline's real configuration: a Ryanair 737 MAX 8 carries more passengers than a LOT one.
 - GSX's boarding, deboarding and cargo figures are shown as GSX counts them, even when they disagree with our manifests. GSX takes passengers from SimBrief and simulates its own cargo and ULDs. The disagreement is accepted: the figures are only for display, and pilots are expected to understand it.
+- On the pilot's own computer the flight page reads GSX's counts from the Transponder directly; anywhere else it shows what reached MyPreflight.
+- GSX fills a flight's stand only while it's empty, and only when exactly one stand matches the name GSX gives. A stand a person entered always wins.
+- What GSX says about a stand is only ever a proposal for Operations, marked as coming from GSX, never written straight in. GSX's stand data comes from the scenery and GSX profiles, not the real airport.
+- No warnings for now when what GSX reports disagrees with the flight. GSX is too unreliable for a warning to help.
 - Loadsheets are loosely modelled on Lufthansa's. There's no industry standard; Lufthansa itself uses about five formats across its systems. Airline-specific layouts (the way SimBrief offers LIDO-style per-airline flight plans) would need format input and are low value for now.
 - **Open:** confirm AeroLOPA's licence terms for our use, and get access to seat positions. As of November 2026 AeroLOPA no longer publishes them openly, so a layout we haven't stored yet can't be shown.
 

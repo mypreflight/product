@@ -2,7 +2,7 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-12-09
+Last reviewed: 2026-12-10
 
 ## Name and idea
 
@@ -33,7 +33,7 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 - Only a pilot account can sign the Transponder in. A browser signed in to an Operations or admin account can't approve or decline the code; it offers to sign out, and signing back in as the pilot returns to the same code.
 - A code lasts 10 minutes and works once.
 - A Transponder sign-in lasts 90 days from its last use, so a pilot who flies regularly approves it once.
-- The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, report boarding and deboarding, and report its own status. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
+- The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, report boarding and deboarding, the other turnaround services and the stand GSX has the aircraft parked at, and report its own status. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
 - Pilots see each signed-in Transponder, named after its computer, on their account page and can sign it out there.
 
 ## Offline behaviour
@@ -69,7 +69,7 @@ The Transponder runs in a console window, with two views of the same thing. One 
 - **Full view**, the default. At the top, who is signed in and the version, then one line on everything it talks to: the simulator, MyPreflight, the ADS-B receiver and Discord. Each link's state reads from its shape as well as its colour. Below that, the transponder itself, laid out like the face of a real one: callsign, squawk, mode, tail, ground speed and the time of the last accepted report. Then the current flight with what Discord shows, and the turnaround while GSX works the aircraft. When the log is open, it fills the space left over.
 - **Simple view.** The MyPreflight wordmark and the four readings a transponder shows: callsign, squawk, mode and tail. It still shows whatever the pilot has to act on: a sign-in code, a fault, an update or debug mode.
 
-In both views the keys sit on the bottom row of the window.
+In both views the keys sit on the bottom row of the window. A key held down counts as one press, so a hand resting on the keyboard doesn't switch a view or debug mode back and forth.
 
 ## Connection problems
 
@@ -96,12 +96,12 @@ When something goes wrong, the pilot can record everything the Transponder does 
 - While it's on, every line the Transponder logs, down to the finest detail, goes into a text file beside it, named after the day and the flight's callsign. The Transponder's screen names the file while it's on.
 - The file starts with what the Transponder logged earlier in the same run, so a problem that began before the pilot switched it on is still in it.
 - A new flight, or midnight, starts a new file.
-- For GSX it records what GSX offered when the Transponder connected, everything GSX sent, and why the Transponder did or didn't start boarding or deboarding.
+- For GSX it records what GSX offered when the Transponder connected, everything GSX sent apart from the drawing of its own menu, and why the Transponder did or didn't start boarding or deboarding.
 - Sign-in secrets never go into it. The everyday log stays as short as before.
 
 ## Status on the flight page
 
-While a flight is the pilot's current flight, the Transponder tells MyPreflight that it's running, whether it's connected to the simulator and whether it has found GSX. It does so every 15 seconds, and straight away when the simulator or GSX connects or drops.
+While a flight is the pilot's current flight, the Transponder tells MyPreflight that it's running, whether it's connected to the simulator, whether it has found GSX and whether it serves the turnaround's counts to the browser on its computer. It does so every 15 seconds, and straight away when the simulator or GSX connects or drops.
 
 A pilot with the GSX integration on sees this on their flight page, as a second line of readings under MyPreflight's own AOC and ADS-B:
 
@@ -121,7 +121,7 @@ The rules:
 
 ## Integrations
 
-- GSX Pro: the automatic boarding and deboarding steps, and the turnaround's progress (planned). Both are below.
+- GSX Pro: the automatic boarding and deboarding steps, the turnaround's progress, the other turnaround services and the stand the aircraft is parked at. All are below.
 
 ### GSX switches
 
@@ -143,8 +143,6 @@ Pilots change the switches on their account page. The integration starts off, so
 
 ### Turnaround progress
 
-Planned, not built yet.
-
 While GSX runs boarding or deboarding, the Transponder shares its progress with MyPreflight, and the briefing shows it live: boarding on the Preflight tab, deboarding on the Arrival tab. The flight progress card shows the estimate too, while either runs. On a cargo flight they read as loading and unloading cargo, without a passenger count, because GSX doesn't board passengers then.
 
 What's shown, exactly as GSX counts it:
@@ -161,9 +159,31 @@ The rules:
 - Boarding or deboarding is finished when GSX says so, not when a counter is full. All the passengers can be aboard while a hold is still loading.
 - GSX gives no time remaining, so MyPreflight estimates it from how fast the passengers and each hold have moved so far. The finish is the latest of those estimates. Until there's progress to measure, it reads as estimating.
 - A change, such as GSX starting or completing the service, is shared straight away, and the counts every few seconds. As with positions, nothing missed is sent later.
+- On the computer the Transponder runs on, the captain's flight page reads the counts from the Transponder itself every 2 seconds, so they move as GSX counts. The browser asks once whether MyPreflight may reach apps on this computer. Saying no, or opening the flight on another device, shows the counts MyPreflight has. The estimate always comes from MyPreflight.
 - When updates stop, because GSX or the Transponder was closed, the figures stay with the time they were last seen, without an estimate.
 - Only the Transponder can share progress, and only for the pilot's own flight.
 - **Open:** whether GSX reports cargo while deboarding. GSX's release notes say it reports cargo progress per hold, and its cargo trains do unload, but no recording has shown cargo during deboarding yet. Until one does, deboarding may show passengers and bags only.
+
+### Other turnaround services
+
+With the GSX integration on, the flight's activity log shows each change GSX reports for refuelling, catering, the jetway, stairs, ground power, de-icing, water, toilet service, cleaning and pushback: requested, started, finished or skipped, with the company GSX names for it.
+
+- From check-in until the flight is closed, and only for the pilot's own flight.
+- What GSX shows when the Transponder first sees the flight is where it starts counting. A service finished on the previous flight isn't logged again.
+- Each change is logged once, however often it's sent. A change missed while the Transponder was offline isn't sent later.
+- The entries only describe the turnaround. None of them moves the flight on.
+- Planned: GSX's pushback reports off-block, the way boarding already starts from GSX.
+
+### Stand from GSX
+
+When GSX has the aircraft parked at a stand, the Transponder tells MyPreflight which one, with what GSX says about it.
+
+- MyPreflight fills the flight's stand from it only while the stand is empty, so a stand the pilot or Operations entered is never replaced. The departure stand can be filled until boarding starts, the arrival stand from on-block until the flight is closed. A diverted flight's arrival stand is never filled.
+- GSX names stands its own way, such as "Terminal 5C (551-596)|Stand 564". MyPreflight takes the stand's name from the end, ignores words like Gate or Stand in front of it, case, spaces, dashes and leading zeros, and fills the stand only when exactly one stand at the airport answers to it. Otherwise nothing changes.
+- The match is strict because the arrival stand can't be changed after on-block, so a wrong stand filled then would stay.
+- The activity log shows the change as coming from GSX.
+- What GSX says about the stand goes to Operations as a proposal. See `platform-rules.md`.
+- Only with the GSX integration on, from check-in until the flight is closed.
 
 ## Planned
 

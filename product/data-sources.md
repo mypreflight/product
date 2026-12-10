@@ -2,7 +2,7 @@
 
 Every dataset MyPreflight uses or plans to use, with licence and refresh method.
 
-Last reviewed: 2026-11-16
+Last reviewed: 2026-12-10
 
 ## Rules
 
@@ -32,6 +32,7 @@ Last reviewed: 2026-11-16
 | FIR boundaries and names | Airspace layer on the flight maps, and FIR names in the fix card | VATSpy Data Project, VATSIM's controller map, corrected by hand where VATSIM splits or names a FIR differently from the real one, or leaves out an upper area a flight plan can name | CC BY-SA 4.0: attribution, and our adapted copy carries the same licence | Checked weekly; a refresh is proposed when VATSpy changes, usually each AIRAC cycle | Live |
 | Map tiles | Every map, flat and globe | VersaTiles Positrino and Positrino Dark, built from OpenStreetMap; CARTO raster basemaps as the fallback | Attribution required (OpenStreetMap, VersaTiles, ESA WorldCover; CARTO when the fallback shows) | Live tiles from VersaTiles' free public service | Live |
 | Passenger counts | Boarding, deboarding | GSX Pro API through the Transponder | GSX terms | Live | Partial |
+| Turnaround services and the parked stand | Activity log, filling an empty stand, and proposals for a stand's wingspan, jetway, hydrant fuel and position | GSX Pro API through the Transponder; stand data only as proposals Operations review | GSX terms | Live, whenever a pilot with the GSX integration is on the ground | Live |
 | US procedures (SIDs, STARs, approaches) | Route drawing | FAA CIFP | Free, US public data | Per AIRAC cycle | Planned, raised priority |
 | Aircraft registrations | Auto-creating unknown airframes | OpenSky Network aircraft database | **Open:** check licence | {to decide} | Research |
 | Noise abatement, curfews | Briefing | National AIPs through the AIP analyzer | Per state | {to decide} | Planned after launch |
