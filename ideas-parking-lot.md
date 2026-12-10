@@ -34,6 +34,11 @@ Every item in this section is labelled **Idea**.
 - After a diversion, prompt the pilot to continue onward or ferry back.
 - Bonus for landing at the declared diversion airport or making a good emergency landing.
 - Automated community stats (busiest airport, busiest route).
+- A ground-handling bill for each flight, taken from GSX. GSX keeps a running price for the ground services it performs, in US dollars and the airport's local currency. In the first test, in December 2026, 8 minutes on a Heathrow jetway came to £87, about $113.
+  - Show the bill for the turnaround at each end of the flight, service by service, with the total.
+  - Add it up over time: per flight, per airport and per aircraft.
+  - The figures are GSX's own and are for display only. They never count towards points, and a flight flown without GSX simply has no bill.
+  - So far only the jetway charge has been seen. What refuelling, catering and the other services charge still has to be checked on a full turnaround.
 
 ### Collectibles and profile
 
