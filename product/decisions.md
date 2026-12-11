@@ -12,11 +12,16 @@ Last reviewed: 2026-12-10
 - SimBrief registrations are user-entered and not checked against the aircraft type, so they can't be trusted on their own.
 - An imported plan never carries more passengers than the aircraft's seat map: the count is capped at the seats. SimBrief plans against a generic cabin, while the seat map is the airline's real configuration, so the import keeps working instead of being refused.
 
+- The ETOPS briefing shows each diversion airport's forecast and the window it must be usable for, but never judges it usable. SimBrief prints the planning minima only in the plan's text, so a forecast shown as approval would give false confidence.
+- The ETOPS plan, the North Atlantic tracks and the planned route are frozen at import. Tracks are reissued through the night, and a crew comparing the briefing with today's picture needs it to still say what the flight was planned against.
+- A flight that follows a track's waypoints without being cleared on the track is never shown as on the track. The route it follows and the clearance it holds are different things.
+
 ## Passengers and cargo
 
 - Passenger manifests are realistic and generated: fake names, PNRs, infants, passengers with reduced mobility or wheelchair assistance, hearing impairments, unaccompanied minors. Names are fake, so no personal data is involved.
 - Cargo is generated deterministically from the origin's context, never at random: tulips from Amsterdam, salmon from Keflavik, iPhones and other electronics from manufacturing hubs. Cargo means freight under the belly, distinct from passenger baggage.
 - Loads follow the airline: cargo airlines carry cargo only; passenger airlines carry passengers plus cargo according to their schema.
+- No weight and balance. Loads are given as weights per compartment, with no trim, index or %MAC, because the data to do it properly isn't available, and an approximation is worse than none.
 - Seat maps come from AeroLOPA, with exact layouts for about 80% of the most popular airlines, seats mapped to business and economy classes.
   - Fallback order: parent or similar airline layout (e.g. Lufthansa City uses the Lufthansa A321), then a generic type layout, with a notice that it's a close match, not exact.
   - Capacity follows the airline's real configuration: a Ryanair 737 MAX 8 carries more passengers than a LOT one.
@@ -37,6 +42,7 @@ Last reviewed: 2026-12-10
 - Missing registrations are requested through the data-request feature. This is a known weak spot.
 - An imported plan whose registration isn't in the fleet adds the aircraft to the plan's airline, with the aircraft type from SimBrief, marked unconfirmed. Operations check it and confirm it with a separate "Confirm correctness" action. Pilots import their own plans, so most new aircraft arrive this way.
 - A plan that flies a registration already in the fleet as a different type is refused, because the registration in SimBrief is typed in by the pilot.
+- Operations record each aircraft's ETOPS approval: not approved, or 60, 75, 90, 120 or 180 minutes. Operations and pilots see it on the aircraft's page. It is for information only: a flight's ETOPS rules come from its flight plan.
 - Direction: take new aircraft from open data rather than SimBrief, the way unknown airports are created from OpenStreetMap.
 - **Open:** research the OpenSky Network aircraft database as that source.
 
@@ -91,6 +97,11 @@ Last reviewed: 2026-12-10
 - Public pilot info: name and surname, hours flown (already collected), types flown, stats. Profiles are private today; shareable public profiles with aggregated history (aircraft types, registrations) are planned, maybe not for launch.
 - **Open:** profile pictures. Leaning no: uploads mean moderating spam and ad images.
 - **Open:** display names and nicknames. Only acceptable with moderation: blocklists for scam and spam domains, forbidden words and swearing, and no offensive or meme names (e.g. Polish Pope jokes). The platform should feel open and welcoming. Nicknames must also not be confusable with registrations (a pilot called "SPLRC" looks like the aircraft SP-LRC).
+
+## Collectibles
+
+- One postcard per city, shared by every pilot who reaches it, with nothing personal drawn into it. The drawing cost then grows with the cities we hold, not with pilots or flights, and each city is drawn when its first airport arrives, long before anyone lands there.
+- A pilot's collection shows only what they've earned and how many exist, so it stays a set of gaps to fill rather than a list of destinations.
 
 ## Notifications and comms
 

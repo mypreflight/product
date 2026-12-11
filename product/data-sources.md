@@ -45,7 +45,7 @@ Last reviewed: 2026-12-10
 | --- | --- | --- | --- | --- |
 | Passenger manifests | Briefing | Generated, deterministic, fake names, IATA special service request codes | Per loadsheet | Live |
 | Cargo | Briefing | Generated, deterministic, origin-aware (tulips from Amsterdam, salmon from Keflavik), from a curated catalogue of 100 commodities with origins and seasons | Per loadsheet | Live |
-| Cargo hold layouts | Loading cargo into holds and ULD positions | Curated per airframe type | With product releases | Live |
+| Cargo hold layouts | Loading cargo into holds and ULD positions | Curated per airframe type. Hold volumes and the number of containers and pallets follow the manufacturers' published figures. Compartment weight limits are our own, derived from the positions each compartment holds, because manufacturers don't publish them | With product releases | Live |
 | Airframe types | Aircraft records, freighter vs passenger | Curated | With product releases | Live |
 | Countries | Country of every airport, passport stamps | ISO 3166-1 alpha-2 list, curated | With product releases | Live |
 | Crew | A plausible roster around the pilot (first officer, purser, cabin crew) | Imported from the SimBrief roster; they never sign in | Per import | Live |

@@ -69,7 +69,10 @@ Open requests that aren't in progress. Work already in progress is tracked in `f
   - Defect reporting: pilots who have flown an aircraft report defects against the ATA taxonomy.
   - Defect triage: operations confirm, reject or resolve reported defects, with a classification tied to the aircraft's ETOPS threshold.
   - Technical status and logbook feed: whether the aircraft is serviceable and ETOPS-ready, plus a chronological logbook.
+  - A confirmed defect could limit the aircraft's ETOPS approval to a lower step, remove ETOPS, or ground it. The most restrictive confirmed defect would set the aircraft's status. Reports not yet reviewed would change nothing.
+  - The utilization ledger would start at zero and count only flights flown in MyPreflight.
 - Move airport management to the admin user.
+- **Current flight summary.** On a wide screen, the dashboard's current flight card adds the load figures (passengers, cargo, crew, block fuel), marked preliminary or final, plus the destination and en-route alternates and the aircraft's ETOPS approval.
 
 ## Claude's suggestions (not confirmed by Oskar)
 
@@ -78,9 +81,12 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 ### Transponder and download page
 
 - Sign the .exe, publish checksums, and put "open source, anyone can inspect it" next to the download button.
-- The updater verifies the new file's signature or checksum before telling the user to run it.
+- The updater verifies the new file's signature before telling the user to run it. It already checks the published checksum.
+- Send the aircraft's true ground track instead of its magnetic compass heading, so the track shown beside the vertical profile is the path flown, not where the nose points.
+- Add figures from the sim to the Discord presence, such as the flight level in cruise ("Cruise FL360, landing at 15:50 UTC").
 - We know which Transponder version each pilot runs, so very old versions can be refused once a breaking change comes.
 - Tell users that old versions in Downloads can be deleted.
+- One read for the Transponder: a single request returning only what it shows (the pilot's name, the current flight and the Discord presence), instead of the full profile and flight it fetches today.
 - Keep "Transponder" as the public name and use it everywhere (download page, app, support, file name), with a one-line explanation for non-geeks. Download-page line: "Your own transponder, running on your PC."
 - Three distinct connection states:
   - "your browser paused updates" (reconnect quietly when the tab is focused again);
@@ -107,6 +113,7 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 
 - Let pilots choose flight visibility during onboarding; never flip existing flights silently when the default changes to public.
 - Warn on the delete screen that the email address can't be reused.
+- Tell the pilot when a Transponder is signed in to their account: by email, and by Discord message when Discord is linked, naming the computer with a link to sign it out. The approval page could also say where the request came from.
 - Make the stored hash of a deleted email harder to reverse than a plain hash.
 - Generated avatars instead of photo uploads.
 - A display name or callsign option, with the real name optional.
@@ -127,6 +134,14 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 - For curfews and noise abatement, start from AIP sections AD 2.20 and AD 2.21; do the top 50 airports semi-manually.
 - Ask ChartFox about charts; never rehost AIP charts.
 - Confirm AeroLOPA's licence before launch.
+- Let Operations remove the hold layout assigned to an aircraft, so it goes back to its type's default. Today they can only switch it to another variant.
+- Tell a pilot on Discord when Operations accept or reject their data proposal, with the reviewer's reason.
+- A yearly recap for each pilot (a "Wrapped"), built from the flight statistics already recorded each day.
+- Keep every revision of a cabin drawing readable, so a flight's passenger list can still show the cabin it was seated in after the cabin is redrawn.
+- Distance and fuel on the activity page for any span, not only the current week, month and year.
+- Read each ETOPS diversion airport's planning minima from the plan's printed ETOPS table, so the briefing could say whether the forecast meets them. SimBrief publishes the minima only as text.
+- Show SIGMETs on the briefing map once a source publishes their areas as shapes. SimBrief describes them only in words, as bearings and distances from navaids.
+- Something for returning to a city, such as a milestone postcard on a 10th landing. Each pilot's visit count per city is already recorded.
 
 ### Business
 

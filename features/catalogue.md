@@ -107,7 +107,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
-| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs | Live | Airports |
+| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Your current flight's airports, alternates included, come first. Airports you pin sit in the sidebar and stay pinned in the browser you pinned them in, not across devices | Live | Airports |
 | Airports from imports | Airports in your plan are created automatically | Live | Airports |
 | OpenStreetMap upgrade | Operations review and apply airport data from OSM | Live | Airports |
 | Data quality grades | Find the airports that still need work | Live | Airports |

@@ -11,7 +11,9 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - A flight carries an ordered **history of preliminary loadsheets** (revision 1, 2, 3…) issued while the load is planned, and **at most one final loadsheet**, written once when boarding finishes.
 - A loadsheet is never overwritten or deleted. Each records who issued it and when.
 - When boarding finishes, the pilot either fills in the final loadsheet or accepts the last preliminary loadsheet as it stands, which then becomes the final one figure for figure. With no preliminary loadsheet to accept, the pilot has to fill in the final one.
+- Finishing boarding takes three steps, and the pilot crosschecks each before moving on: the payload, the final fuel and the notification to captain.
 - A flight can't be marked ready (released to the crew) without a preliminary loadsheet, because a flight is released against the load it's planned to carry.
+- Operations issue preliminary revisions only until the flight is released. After that the planned load stays as it is until the final loadsheet at finish-boarding.
 - Limits enforced on every loadsheet:
 
   | Check | Rule |
@@ -38,10 +40,20 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - A footnote gives the trip's CO₂: about 3.16 kg for every kilogram of fuel burned.
 - On close, the pilot types the actual fuel burned, with the planned trip fuel beside it for reference.
 
+## ETOPS and oceanic crossing
+
+- On an ETOPS flight the en-route briefing shows the ETOPS plan: the rule time, with the rule and threshold rings on the map when the plan publishes them; the entry, exit and equal-time points, the airports each would divert to and the condition assumed; and which point is critical for fuel. Each diversion airport shows the window it must be usable for, its planned runway, and the ceiling and visibility forecast for that window.
+- The briefing never says whether a diversion airport meets its minima. The forecast is shown as a forecast, not a verdict.
+- The diversion airports' current weather is their own, monitored from check-in like every other airport on the flight. None is copied from the plan.
+- The crossing says how the flight relates to the North Atlantic tracks published with its plan: filed on a track; following a track's waypoints but filed as individual waypoints, so not cleared on the track (as when the track isn't in force at the crossing); or randomly routed.
+- The ETOPS plan, the tracks and the planned route are kept as the plan had them at import, with both track directions, and never refreshed. A briefing read later shows what the flight was planned against.
+
 ## Passenger manifest
 
 - Generated when the preliminary loadsheet is written, and regenerated on every later write, so it never describes a loadsheet the flight no longer has.
 - Seated against the cabin layout revision **pinned** at that moment, so a later redraw of the cabin doesn't move anyone.
+- Passenger names follow the language of the country of the airline's first hub. If the airline has no hub, they follow its continent.
+- If the cabin has been redrawn since the flight was seated, the PIL leaves out the cabin drawing and says why: the seats the manifest names may not exist in the new drawing. The passenger list stays complete.
 - Passengers are spread across cabins in proportion to each cabin's share of the seats.
 - About 85% of passengers carry no special service request. The rest carry real IATA SSR codes: infant, the three wheelchair categories (ramp, steps, cabin), unaccompanied minor, blind, deaf and others. An infant occupies a seat.
 - The passenger information list (PIL) shows every passenger by seat, with their class and PNR, and the cabin drawing beside the list when the panel is wide enough (a switch picks one when it isn't). Side by side, pointing at a passenger highlights their seat and pointing at a seat highlights its passenger. A special service request shows as its code and is spelled out on hover, no-shows are marked, and a Request select narrows both views to one code.
@@ -68,6 +80,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - Derived from the loadsheet: payload minus passengers at standard adult mass minus cargo. Where that residual is negative or implausible, it falls back to the passenger count, and says which source it used.
 - Converted to bags at the standard checked-baggage mass for the sector length.
 - Loaded in the same hold as cargo, as containers or loose lots. Premium cabin baggage gets its own units so it comes off first.
+- Loaded before cargo, so freight never displaces a passenger's bags. Cargo takes the room that's left, loose if no container position remains.
 - Kept out of the cargo tonnage.
 
 ## Cargo
@@ -83,7 +96,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
   Seasonal commodities appear only in their months, by scheduled departure date. A commodity the destination's continent doesn't want is drawn a quarter as often, so flowers fly into Europe more than into Oceania.
 - **Dangerous goods** stay under a tenth of the selection weight, and a flight carrying passengers holds at most two DG consignments.
-- **Shipments** carry an 11-digit air waybill (3-digit carrier prefix, 7-digit serial, check digit = serial mod 7), a shipper and a consignee. A shipment may be one leg of a longer journey, with its onward carrier and connection time.
+- **Shipments** carry an 11-digit air waybill (3-digit carrier prefix, 7-digit serial, check digit = serial mod 7), a shipper and a consignee. Shipper names follow the language of the departure country, and consignee names that of the destination country. A shipment may be one leg of a longer journey, with its onward carrier and connection time: it is local, raised here for onward carriage, arriving as a transfer, or passing through. Cargo the operator raised carries its own air waybill prefix; cargo it took over carries the other carrier's. A connection shorter than 90 minutes is flagged as tight. A container whose shipments all continue to the same airport transfers intact; any other is broken down on arrival.
 - **Load units** are real ULDs (IATA type code, serial, owner code, tare) placed in positions the aircraft's hold variant actually has. Bulk-loaded aircraft carry loose lots. Density decides whether a container fills by volume or by weight first.
 - **Handling rules:**
   - Cargo-aircraft-only shipments are refused on a flight carrying passengers.
@@ -93,8 +106,13 @@ The rule behind it all: cargo comes from the departure's context, never at rando
   - A compartment holds one temperature regime unless the container controls its own.
   - The manifest reports each segregation conflict per compartment. The cargo page's load checks list each one with both loads in words and the waybills carrying them.
 - **Weights:** shipments plus unit tares equal the loadsheet's cargo tonnage exactly.
-- **Reconciliation at finish-boarding:** surplus shipments are offloaded in ascending offload priority (ordinary freight first; some freight is never offloaded) and kept on the manifest with a reason. Shortfalls are filled under every generation rule.
-- **Hold layouts** are curated per airframe type as named variants with one default. Operations may assign a variant per aircraft; otherwise the default applies.
+- **Reconciliation at finish-boarding:** surplus shipments are offloaded in ascending offload priority (ordinary freight first; some freight is never offloaded) and kept on the manifest with a reason. Shortfalls are filled under every generation rule. Shipments that stay aboard keep their waybill, weight and position. A final cargo figure lower than the freight that may never be offloaded is refused.
+- **Hold layouts** are curated per airframe type as named variants with one default. Operations may assign a variant per aircraft; otherwise the default applies. An aircraft type with no curated hold still gets its cargo and baggage, but nothing is placed in a hold position.
+- **Cargo page:** the load is drawn in the aircraft's hold and can be read by content, by weight against each position's limit, by volume against each compartment's, by hazard or by cold chain. Changing the reading never moves a unit. An aircraft type without a curated hold lists its units instead of drawing an empty hold.
+  - Six load checks follow: dry ice only in a ventilated compartment, live animals only in a heated and ventilated one, incompatible loads kept apart, cargo-aircraft-only freight kept off passenger flights, each unit within its position's limit, and each compartment within its weight and volume. Each reads Raised, Clear or Not applicable and shows the figures behind it. They are for information only and never stop release or loading. They never call a load compliant: they say which checks ran and what each found, and a check that needs the hold layout says it doesn't apply when the type has none, rather than passing.
+  - The cold chain section sets each temperature-controlled shipment's endurance against its exposure.
+  - The page gives the order the hold comes off and says it is derived, and from what: premium cabin baggage first, then units whose shipments connect onward, tightest connection first. A sealed unit built up for a later stop stays aboard.
+  - Anything offloaded at finish-boarding is listed as left behind, with the position it came from and the reason.
 
 ## Cold chain
 
@@ -114,7 +132,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
   - **Special category passengers:** seat, code and remarks, including where a battery-powered wheelchair and its battery travel.
   - **Certification:** the loading supervisor's and the captain's acceptance.
 - The final notification reports what changed since the preliminary one, including each load that moved, from the position it left to the one it holds now.
-- Positions are written the way the hold layout writes them: compartment, row and side on the lower deck (12R), a letter and side on the main deck (CL), and P for a position spanning the width. The same position reads the same on the hold diagram, the cargo manifest and the NOTOC.
+- Positions are written the way the hold layout writes them: compartment, row and side on the lower deck (12R), a letter and side on the main deck (CL), and P for a position spanning the width. The same position reads the same on the hold diagram, the cargo manifest and the NOTOC. This is MyPreflight's own convention: no public source names the hold positions of a given type.
 - Notifications issued on the earlier form, before November 2026, are no longer shown: the flight reads as having none until a new one is issued.
 - Acknowledged through actions the pilot already takes: check-in acknowledges the preliminary one, finish-boarding the final one.
 - An emergency declaration fills its DG classes from the cargo manifest when the pilot gives none.
@@ -129,7 +147,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Pilots pick the ATIS from SayIntentions or Real. Real is the newer of the FAA's and atis.guru's ATIS for that airport and end, so it isn't a third choice of its own. Each pilot sets a default in Settings, next to the weather source, and can switch in the briefing and the runway picker. VATSIM ATIS is collected but not offered.
 - The ATIS information letter is read from the ATIS text, such as "information Kilo" or "INFO K".
 - METAR and TAF are kept without the METAR or TAF word in front, which only repeats what the report is. A SPECI, and an amendment or correction marker, stay.
-- An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others.
+- An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others. Reports stay when monitoring ends: an airport no flight is using keeps its last reports, unrefreshed, until a flight uses it again.
 - Weather is public. An airport with nothing stored shows an empty list, not an error.
 
 ## Airport, stand and runway
@@ -144,13 +162,13 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
 ## NOTAMs
 
-- Taken from the imported SimBrief OFP. Each import replaces the stored NOTAMs of the airports in that plan only.
-- Served publicly per airport, filtered to those in force.
+- Taken from the imported SimBrief OFP for every airport in it: departure, destination, the alternates and the ETOPS airports. NOTAMs for flight information regions aren't kept. Each import replaces the stored NOTAMs of the airports in that plan only.
+- Served publicly per airport, newest first: every NOTAM that hasn't expired, including one that starts later, so a pilot can brief it in advance.
 
 ## Crew
 
 - The pilot is the captain in command. The first officer, purser and cabin crew come from the SimBrief roster as operator-owned background characters. They never sign in. Importing a roster again creates no duplicates.
-- Operations can also assign crew from the operator's pool. A pool can hold captains as well as first officers, so a long-haul flight can carry a second captain.
+- Operations can also assign crew from the operator's pool, and remove them, until boarding finishes. A pool can hold captains as well as first officers, so a long-haul flight can carry a second captain.
 - The Crew card shows the crew at a glance: the captain in command as a portrait, then the flight deck and the cabin as stacks of faces with their headcounts, and the purser by name. A stack shows up to four faces; past that, three and a count of the rest. It is the first briefing card with a soft tinted background, on purpose, and its side panel shares the tint.
 - Beside the captain sits a small flat illustration of the crew on board: the captain in front, a first officer behind if the flight has one, and a flight attendant if the cabin has crew. It is decoration only, it drops out where the column is too narrow for it, and it waits until the captain checks in. A long name wraps beside it rather than being cut short.
 - The whole card opens the crew list in a side panel, the same drawer as the nav log, on every flight, short haul or long haul. The panel counts the crew as flight deck plus cabin, and souls on board as that crew plus the passengers on the latest loadsheet, the final once issued; before any loadsheet it says there is none yet. Then it lists everyone by name and position. Two pilots operate, the pilot in command and one first officer, and they come first; any other captain or first officer is marked a relief pilot and listed after them, the same split the loadsheet makes between pilots and relief pilots. On the briefing the panel has its own address, so Back closes it and a shared link opens it. On the Operations loadsheet and in flight history the card opens it in place.
