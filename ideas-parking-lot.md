@@ -72,7 +72,7 @@ Open requests that aren't in progress. Work already in progress is tracked in `f
   - A confirmed defect could limit the aircraft's ETOPS approval to a lower step, remove ETOPS, or ground it. The most restrictive confirmed defect would set the aircraft's status. Reports not yet reviewed would change nothing.
   - The utilization ledger would start at zero and count only flights flown in MyPreflight.
 - Move airport management to the admin user.
-- Let Operations remove the hold layout assigned to an aircraft, so it goes back to its type's default. Today they can only switch it to another variant.
+- **Current flight summary.** On a wide screen, the dashboard's current flight card adds the load figures (passengers, cargo, crew, block fuel), marked preliminary or final, plus the destination and en-route alternates and the aircraft's ETOPS approval.
 
 ## Claude's suggestions (not confirmed by Oskar)
 
@@ -134,6 +134,7 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 - For curfews and noise abatement, start from AIP sections AD 2.20 and AD 2.21; do the top 50 airports semi-manually.
 - Ask ChartFox about charts; never rehost AIP charts.
 - Confirm AeroLOPA's licence before launch.
+- Let Operations remove the hold layout assigned to an aircraft, so it goes back to its type's default. Today they can only switch it to another variant.
 - Tell a pilot on Discord when Operations accept or reject their data proposal, with the reviewer's reason.
 - A yearly recap for each pilot (a "Wrapped"), built from the flight statistics already recorded each day.
 - Keep every revision of a cabin drawing readable, so a flight's passenger list can still show the cabin it was seated in after the cabin is redrawn.
