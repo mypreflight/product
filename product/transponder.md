@@ -16,11 +16,16 @@ Its icon carries the same idea: the MyPreflight wing in white on an indigo tile,
 
 The same kinds of fields a real transponder sends: position, ground speed, vertical speed, weight on wheels (airborne or not) and similar, roughly every 15 to 30 seconds.
 
+- It sends positions only under the callsign of the pilot's current flight, and with no current flight it sends nothing. The callsign set on the aircraft in the sim is ignored.
+- A pilot flying outside MyPreflight can type a callsign by hand: two to twelve letters, digits or hyphens.
+
 ## Footprint
 
 - Windows only. Linux users can try Wine; no macOS or Linux builds, since they aren't worth the complexity now.
 - One portable .exe. No installer, by choice.
 - The one thing it puts outside its folder is a shortcut on the pilot's desktop. See Desktop shortcut below.
+- It never starts with Windows on its own and registers nothing, so deleting its folder and the desktop shortcut removes it completely.
+- If its folder can't be written to, it still runs, but without remembering the sign-in or keeping a log, and its screen says so. It never writes anywhere else instead.
 - Console app running beside the sim, about 20 MB of RAM. Deliberately lightweight, so the sim isn't affected. This is a major selling point.
 - Runs on the sim PC.
 - Everything it's built from is checked every day for known security issues, and an update to any of it is reviewed before it ships. Nothing it relies on can change without that review.
@@ -35,6 +40,7 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 - A Transponder sign-in lasts 90 days from its last use, so a pilot who flies regularly approves it once.
 - The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, report boarding and deboarding, the other turnaround services and the stand GSX has the aircraft parked at, and report its own status. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
 - Pilots see each signed-in Transponder, named after its computer, on their account page and can sign it out there.
+- The pilot can't sign out on the Transponder while it is transmitting, so a flight in progress can't lose its tracking. Signing out ends the session on MyPreflight too. If MyPreflight can't be reached, the computer forgets the session anyway.
 
 ## Offline behaviour
 
@@ -42,11 +48,13 @@ No buffering, by design. If the internet drops, streaming resumes when it's back
 
 ## Updates
 
+- It looks for a new version every 15 minutes and says so on its screen. Nothing downloads until the pilot asks.
 - A built-in updater downloads the new version into the browser's default download folder, usually Downloads.
 - It can't replace itself while running, so it tells the user a new version has been downloaded and to run it.
 - Starting the new version moves the desktop shortcut to it.
 - The sign-in is kept beside the program. A new version moved into the old one's folder stays signed in; one started from Downloads asks the pilot to sign in once more.
 - Files carry the version in the name, so users can tell which is newer.
+- The download is checked against the size and checksum published with the release. A broken or mismatched download is deleted, never kept. It's saved beside any earlier download, never over it.
 - Skipping an update is allowed for now. Some future releases with breaking changes may require it.
 - We work carefully to avoid breaking changes in the first place.
 
@@ -70,6 +78,8 @@ The Transponder runs in a console window, with two views of the same thing. One 
 - **Simple view.** The MyPreflight wordmark and the four readings a transponder shows: callsign, squawk, mode and tail. It still shows whatever the pilot has to act on: a sign-in code, a fault, an update or debug mode.
 
 In both views the keys sit on the bottom row of the window. A key held down counts as one press, so a hand resting on the keyboard doesn't switch a view or debug mode back and forth.
+
+While the sim fills the screen, the Transponder still shows its state. Its icon in the Windows notification area takes the colour of a fault, standby, waiting for a flight or transmitting, and pointing at it names the callsign and how many reports have gone out. The console window's title says the same on the taskbar. The icon has no menu; the keys stay in the console.
 
 ## Connection problems
 

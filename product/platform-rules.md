@@ -39,6 +39,8 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - While automatic detection is watching for off-block, takeoff or arrival, the app keeps the manual report behind "See details", together with the conditions detection relies on. When detection is unavailable, both show straight away, because the pilot has to report by hand.
 - While GSX is set to start boarding or offboarding, the app doesn't offer the button. It names the step, says GSX will report it, and keeps a manual start behind "Didn't work? Troubleshoot", together with a link to the GSX switches. GSX can fail to start the step and the app can't tell, so the pilot must always have a way forward.
 - Cargo flights load and unload instead of boarding and offboarding. Their finished states read "Loading cargo finished" and "Unloading cargo finished".
+- A flight is either a passenger flight or a cargo flight. A SimBrief plan with no passengers comes in as a cargo flight, and any other plan as a passenger flight. Operations can switch a flight between the two until it's marked ready. After that it's fixed, so a pilot's own import keeps what its plan said.
+- Each airline is marked as carrying passengers, cargo or both, and Operations can change the mark at any time. An airline that carries both counts as each when airlines are filtered.
 - The departure runway can be changed until off-block and the arrival runway until arrival. The stands follow the check-in row above. A diverting flight can't change its arrival stand or runway.
 
 ## Pilot imports
@@ -117,15 +119,19 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 ## Rotations
 
 - Operations plan a pilot's chain of sectors ahead of the flights: Draft → Ready → In progress → Finished, or Canceled from Ready.
-- Legs are ordered by off-block time and must connect when the rotation is marked ready.
+- Legs are ordered by off-block time and must connect when the rotation is marked ready: at least two legs, each leaving from where the last one arrived and not before it reached the stand.
+- Until it's ready, Operations can rename the rotation, give it to another pilot, add, change and remove legs, or delete it. Once it's ready, its legs and their airports are fixed; a leg whose flight hasn't checked in can still be retimed, as long as the legs still connect.
+- Once the rotation is ready, Operations attach to each leg the flight that flies it: one with the leg's flight number and airports and the rotation's airline. Times aren't compared, and attaching or detaching never changes the flight itself. A flight can be taken off its leg until the pilot checks in.
 - A rotation starts on the first check-in and finishes when its last leg is closed or cancelled. A leg flown again after a cancellation puts the rotation back to Ready while no leg is done yet. Pilots see their released rotations read-only.
 
 ## Pilot dashboard
 
 - **Current flight:** a map strip across the top shows the route. While the aircraft is taxiing or airborne it adds the flown track and the aircraft's position, and opening the map goes to the flight's Tracking view. Below it, the flight number, the route and the reference time share one row. Between the airports, a gauge fills for the great-circle distance flown, up to the live position, with the distance flown and to go and the block time against schedule beneath it. Before departure it shows the total distance, after arrival the distance flown; in flight without a position it shows the total and never guesses where the aircraft is. Then come the flight's phase and the pilot's next step. The card shows off-block until off-block, then on-block. A time that isn't actual is marked Est. or Sched., and carries a date when it isn't today in UTC. A missed event says how late it is ("Off-block overdue: 41m", or "overdue since 01JAN 2025" after a day).
+- **Current rotation:** while a rotation is ready or in progress, a card shows its legs in order, marking those flown, the current one and those to come. The rotation in progress comes first, otherwise the one starting soonest. Each leg's flight number opens its flight, and the card opens the whole itinerary.
 - **Next scheduled flight:** the pilot's earliest ready flight by scheduled off-block in a rotation Operations released to them, leaving out the current flight. With none, and no flight in progress, the card offers the SimBrief import, or asks for a SimBrief ID first. Ready flights outside the pilot's rotations don't show.
 - **Recent flights:** the last three flights the pilot closed, latest actual on-block first, each with its airline, flight number, airports and the day it was flown, and each opening its flight history. Until the first one closes, the card is left out and the next flight card takes its place across both columns.
 - **Your activity:** lifetime block time to the minute, fuel burned and distance flown, and one bar per day for the last 7 days, scaled to the busiest day.
+- **Postcards:** when postcards are waiting, how many, naming up to three of their cities, with a button that shows them. Otherwise, how many the pilot holds out of every postcard in existence, and the most recent one. A pilot with none reads that the cities they reach send them one.
 - A card that fails to load says so and asks for a reload. It never falls back to an empty state.
 
 ## Airport data
@@ -136,13 +142,15 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
   - A runway's magnetic heading and lighting.
   - A curated value, when OpenStreetMap reports an unknown surface, a remote stand or no gate-to-stand link.
   - A terminal's name, taxi time, operators and notes; these are written only when the terminal is created.
-- Grades are Low, High and Flagship. A completed enrichment grades the airport Flagship; otherwise the grade is an editorial call by operations.
+- Grades are Low, High and Flagship. The grade is an editorial call by Operations, never worked out from the data an airport holds. The one exception: an OpenStreetMap upgrade that Operations review and apply, and that changes at least one record, grades the airport Flagship. Operations can change the grade again afterwards. The background fill after an import and an accepted correction leave the grade as it was.
+- Operations' airport list opens on the Low-grade airports on every continent, which is the enrichment backlog, and shows how many airports hold each grade. A search looks through every airport whatever grade is picked, so an airport is never hidden because it's already done.
 
 ## Data change proposals
 
 - Pilots propose corrections to airports, parking stands, gates, terminals and runways. Operations and admins review every kind in **one queue**, seeing current and proposed values side by side.
 - A decision covers the whole proposal. The last write wins, and accepting keeps the overwritten values.
 - Pilots follow and withdraw their own proposals. Several may be pending for the same record.
+- A rejection always carries the reviewer's reason, and the pilot sees it on their own list of proposals.
 - Proposals also come from GSX, through the pilot's Transponder, while the aircraft stands parked: at the departure stand until off-block, at the destination from on-block until the flight is closed, never at a diverted flight's destination. Each is marked as coming from GSX. It covers the stand GSX names, even when the flight has another.
 - From GSX come the largest wingspan the stand takes, whether it has a jetway, whether it has hydrant fuel, and the aircraft's position when the stand has none or it's more than 100 m away. Only what GSX states is read. A note that a stand lacks something, such as no stairs, says nothing.
 - A GSX wingspan comes from the scenery or a GSX profile, not the real stand, and the position is the aircraft's, tens of metres from the stop mark on a heavy. That's why GSX only ever proposes.
@@ -165,6 +173,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - Each DM type has its own switch, all on by default; the two delay messages share one switch.
 - Every message links into the app. The briefing and both loadsheets open the flight's Briefing view, both delay messages open its delay report, and the community announcements open the flight on the public map.
 - **Rich presence** shows the current flight as the pilot's Discord activity through the Transponder. It's off by default, because it publishes what the pilot is doing.
+- The Transponder copies the presence MyPreflight writes onto Discord word for word, every 15 seconds, whether or not the sim is running. It clears it when there's nothing to show: the flight is closed, the pilot turns presence off or signs out, or the Transponder is closed. If MyPreflight can't be reached, the last presence stays.
 - DMs only reach pilots who share the server with the bot. Linking can join the server in the same step. The account page shows membership, or "unknown" when it can't be established.
 - We keep no ongoing access to a pilot's Discord account.
 - Discord is for pilots only. Operations and admin accounts can't link Discord, sign in with it or change its switches.
@@ -176,14 +185,22 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - Linking and unlinking Google or Discord never leaves an account without a way in.
 - The Transponder signs in only through the browser, approved by the pilot, and only to a pilot account. See `transponder.md`.
 - Pilots see where they're signed in, every browser and every Transponder, on their account page and can sign any of them out. A browser stays signed in for 7 days from its last use, a Transponder for 90.
-- Passwords: changing proves the current one and signs out every other session. A reset link is single-use, expires in one hour and is never re-sent within five minutes. The reset form never reveals whether an address has an account.
-- Email change: the new address must be confirmed within 24 hours; the old address is told; confirming signs out every session.
+- Changing the password, asking for an email change and unlinking Google or Discord all ask for the current password. A new password, whether changed, reset or set for the first time, needs at least 12 characters, with an uppercase letter, a lowercase letter, a number and a symbol, and a changed one must differ from the current one.
+- Passwords: changing proves the current one, signs out every other session and cancels an email change that is still waiting. A reset link is single-use, expires in one hour and is never re-sent within five minutes. The reset form never reveals whether an address has an account.
+- Email change: the new address must be confirmed within 24 hours through a link that works once; the old address is told; confirming signs out every session. Only the account's owner can change its address; an admin who created the account can't. A second request within five minutes sends no new link and keeps the address already waiting for confirmation; the account page says so.
 - Email is sent only for password reset and email change, in plain text. Flight messages go through Discord.
-- A SimBrief user ID is verified against SimBrief before it's saved.
+- A SimBrief user ID is checked with SimBrief before it's saved, and an ID SimBrief doesn't know is refused. If SimBrief can't be reached, the ID is saved unchecked, so an outage never blocks the change.
 
 ## Statistics and collectibles
 
 - Statistics are recomputed from completed flights, never incremented, and count only the operating pilot. They cover lifetime totals, personal records, per type, airport and country, calendar periods in UTC (weeks run Monday to Sunday) and a flying-days heatmap.
+- The statistics page compares a week, month, year or custom span with the span before it. It charts block time across the span, and gives flights, air time, distance and fuel with their change. Against a thin earlier span, a change reads as a plain difference rather than a percentage. Before the pilot's first flight it says there's no earlier data. It also lists the airports and aircraft types flown for the first time in that span.
+- On the activity page, distance and fuel are given only for the current week, month and year. Any other span, and a custom range, says so instead of showing a figure.
 - **Passport:** one stamp per arrival in a country; a diversion stamps where the aircraft landed.
 - **Aircraft history:** every aircraft a pilot captained, recorded at check-in.
-- **Postcards:** one AI-generated image per city, earned the first time a pilot lands there. Operations draw missing ones and redraw unsuitable ones. A postcard belongs to the pilot once earned: it can't be deleted while anyone holds it, so a collection never loses one silently. The app screens are in progress.
+- **Postcards:** one AI-generated image per city, earned by the captain the first time they land there; a diversion earns the city where the aircraft landed. Every pilot who reaches a city gets the same postcard. A postcard belongs to the pilot once earned: it can't be deleted while anyone holds it, so a collection never loses one silently.
+  - A pilot sees only postcards whose art is drawn. One still being drawn, or whose drawing failed, is neither shown nor counted, and it arrives later like a new one.
+  - Each new postcard is shown once, full size, one after another. It counts as seen once it has been on screen, so closing early leaves the rest waiting.
+  - The collection lists postcards newest first and can be narrowed to any country the pilot holds one from. Cities the pilot hasn't reached are never named.
+  - Operations see every postcard, with how many pilots hold it. Their review opens on the postcards whose art failed or is still being drawn, and says why a drawing failed. Drawing the missing art also retries failed drawings. A redraw replaces the art every holder already has, without showing it to them again.
+- **Cities:** a city is one per name within a country, as the airport data names it. Airports in the same city share its postcard; a city of the same name in another country is a different city. Grouping follows the airport data, not a curated list of metropolitan areas, so an airport the data places in a neighbouring town counts as that town. When Operations correct an airport's city and no other airport is in it, the city itself is renamed: its holders keep the postcard and the art is redrawn under the new name.

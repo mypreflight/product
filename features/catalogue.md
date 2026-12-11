@@ -89,7 +89,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Delays | Allocate a late off-block to delay codes | Live | — |
 | Discord rich presence | Show your flight as your Discord activity | Live | — |
 | Pilot dashboard | Your current flight on a globe, or between flights the airport and stand you are at and your time on the ground; your next flight, your last three, each one click from its flight history, and your last 7 days in block time | Live | — |
-| Current flight summary | Richer current-flight card on the dashboard | Planned | — |
+| Current flight summary | On a wide screen the current flight card adds the load figures (passengers, cargo, crew, block fuel), marked preliminary or final, plus the destination and en-route alternates and the aircraft's ETOPS approval | Planned | — |
 
 ## Pilot profile and collectibles
 
@@ -107,7 +107,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
-| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs | Live | Airports |
+| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Your current flight's airports, alternates included, come first. Airports you pin sit in the sidebar and stay pinned in the browser you pinned them in, not across devices | Live | Airports |
 | Airports from imports | Airports in your plan are created automatically | Live | Airports |
 | OpenStreetMap upgrade | Operations review and apply airport data from OSM | Live | Airports |
 | Data quality grades | Find the airports that still need work | Live | Airports |
