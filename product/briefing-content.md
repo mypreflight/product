@@ -52,7 +52,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 ## Passenger manifest
 
 - Generated when the preliminary loadsheet is written, and regenerated on every later write, so it never describes a loadsheet the flight no longer has.
-- A later write can come after the pilot has checked in. When the manifest is drawn again then, the Passengers card on the Preflight briefing and the PIL tell the pilot: Operations drew it again, when, and its names, seats and special requests may differ from the ones first briefed. A briefing already open shows it as soon as it happens. A manifest drawn before check-in, including the one the pilot's own import draws, carries no notice.
+- A later write can come after the pilot has checked in. When the manifest is drawn again then, the Passengers card on the Preflight briefing and the PIL tell the pilot a new version of the passenger manifest is available: when Operations issued it, and that its names, seats and special requests may differ from the ones briefed. A briefing already open shows it as soon as it happens. The pilot can dismiss it like any other message; that hides it on both, on that device, until a later version comes. A manifest drawn before check-in, including the one the pilot's own import draws, carries no notice.
 - Seated against the cabin layout revision **pinned** at that moment, so a later redraw of the cabin doesn't move anyone.
 - Passenger names follow the language of the country of the airline's first hub. If the airline has no hub, they follow its continent.
 - If the cabin has been redrawn since the flight was seated, the PIL leaves out the cabin drawing and says why: the seats the manifest names may not exist in the new drawing. The passenger list stays complete.
