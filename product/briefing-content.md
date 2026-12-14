@@ -2,7 +2,7 @@
 
 What the briefing contains today and the rules it follows.
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-14
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -13,7 +13,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - When boarding finishes, the pilot either fills in the final loadsheet or accepts the last preliminary loadsheet as it stands, which then becomes the final one figure for figure. With no preliminary loadsheet to accept, the pilot has to fill in the final one.
 - Finishing boarding takes three steps, and the pilot crosschecks each before moving on: the payload, the final fuel and the notification to captain.
 - A flight can't be marked ready (released to the crew) without a preliminary loadsheet, because a flight is released against the load it's planned to carry.
-- Operations issue preliminary revisions only until the flight is released. After that the planned load stays as it is until the final loadsheet at finish-boarding.
+- Operations issue preliminary revisions until boarding finishes, before and after the flight is released and the pilot checks in. From then on the final loadsheet carries the load.
 - Limits enforced on every loadsheet:
 
   | Check | Rule |
@@ -26,6 +26,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - The planned passenger mass comes from the flight plan itself: SimBrief configures it per airframe. A new revision inherits it.
 - Weights imported from a flight plan keep kilogram precision; rounding to tenths of a tonne manufactured shortfalls of up to 100 kg.
 - An imported plan with more passengers than the cabin layout has seats is capped at the seat count. The mass of the passengers left behind, at the planned passenger mass, comes off the payload and the zero fuel weight; cargo and fuel stay as planned. A loadsheet typed by operations is refused instead.
+- Operations can also regenerate the preliminary loadsheet in one step, until boarding finishes. It issues the current preliminary again as a new revision, checked against the cabin layout the aircraft has now: passengers beyond its seats are offloaded the way an imported plan is capped, and a cabin split the cabin no longer fits is dropped, so the split the passengers are seated to is recorded instead. A split that still fits is kept. A flight with no preliminary loadsheet has nothing to regenerate. This is how a flight imported on an aircraft with no cabin layout gets its manifest once Operations assign one.
 - An optional passenger split per cabin class must add up to the total. A loadsheet issued without one records the split its passengers were seated to: a preliminary once its manifest is seated, the final at finish-boarding. A split the loadsheet states is kept as stated, and a flight with no cabin layout records none.
 - The form is an operational weight build-up: dry operating → zero fuel → take-off → landing, with structural limits. A passenger count above capacity gets a warning in the app before it's refused.
 
@@ -51,6 +52,8 @@ This file describes what is built. The decisions behind it live in `decisions.md
 ## Passenger manifest
 
 - Generated when the preliminary loadsheet is written, and regenerated on every later write, so it never describes a loadsheet the flight no longer has.
+- Each draw has a revision: 1 for the first, one more each time it is drawn again. The Passengers card always shows it in its footer. A flight put back on the schedule after a cancellation starts again at 1.
+- A later write can come after the pilot has checked in. When the manifest is drawn again then, the Passengers card on the Preflight briefing and the PIL tell the pilot a new version of the passenger manifest is available: when Operations issued it, and that its names, seats and special requests may differ from the ones briefed. A briefing already open shows it as soon as it happens. The pilot can dismiss it like any other message; that hides it on both, on that device, until a later version comes. A manifest drawn before check-in, including the one the pilot's own import draws, carries no notice.
 - Seated against the cabin layout revision **pinned** at that moment, so a later redraw of the cabin doesn't move anyone.
 - Passenger names follow the language of the country of the airline's first hub. If the airline has no hub, they follow its continent.
 - If the cabin has been redrawn since the flight was seated, the PIL leaves out the cabin drawing and says why: the seats the manifest names may not exist in the new drawing. The passenger list stays complete.
@@ -65,7 +68,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - A switch reads the preliminary or the final loadsheet, and the card opens on the final once boarding has finished. On the final each figure says how far it moved since the preliminary: a small green +4 or red −3 beside it, or a light gray equals sign where it held. A final issued without a split takes the one its boarded passengers sit in. A preliminary from before splits were recorded shows the flight's seats faded and says it has no cabin split.
 - The whole card opens the PIL, which takes the card's tint.
 - On a cargo flight the card is called Supernumeraries. It counts them from the loadsheet alone, with the same switch and marks, and draws a fold-down jump seat for each, up to three. It has no classes to split and no list to open, and it waits for a loadsheet.
-- An aircraft with no cabin layout gets no manifest and no capacity check. The app says which kind of absence it is: not released yet, or no layout.
+- An aircraft with no cabin layout gets no manifest and no capacity check. The app says which kind of absence it is: not released yet, or no layout. Once Operations assign a layout, regenerating the preliminary loadsheet seats the passengers.
 - Readable by operations and by the flight's captain.
 
 ## Seat maps
@@ -124,7 +127,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
 ## Notification to captain (NOTOC)
 
-- Issued at each loadsheet stage: when the preliminary loadsheet is written and when boarding finishes. Issued even when no dangerous goods are aboard, saying so.
+- Issued at each loadsheet stage: when the preliminary loadsheet is written, again with each later preliminary revision, and when boarding finishes. Issued even when no dangerous goods are aboard, saying so.
 - Carries what the IATA-style paper form carries, and nothing else:
   - **Header:** operator, flight number and date, port of loading, aircraft registration and type, who prepared it and who supervised loading (names from the departure station, the same on every issue of a flight), and an emergency telephone number from a range reserved for fiction.
   - **Dangerous goods**, one row each: air waybill, proper shipping name, class or division (with the compatibility group for explosives), UN number, subsidiary risk, packages, net quantity, packing group, handling code, cargo-aircraft-only, ULD and position, unloading airport and the emergency response code, which opens the drill derived from the hazard class. Radioactive material shows its package category and transport index instead of a net quantity. Dry ice is one row per compartment with its total. Category B biological samples and lithium batteries in small equipment are left off, as the regulations allow.
@@ -134,7 +137,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - The final notification reports what changed since the preliminary one, including each load that moved, from the position it left to the one it holds now.
 - Positions are written the way the hold layout writes them: compartment, row and side on the lower deck (12R), a letter and side on the main deck (CL), and P for a position spanning the width. The same position reads the same on the hold diagram, the cargo manifest and the NOTOC. This is MyPreflight's own convention: no public source names the hold positions of a given type.
 - Notifications issued on the earlier form, before November 2026, are no longer shown: the flight reads as having none until a new one is issued.
-- Acknowledged through actions the pilot already takes: check-in acknowledges the preliminary one, finish-boarding the final one.
+- Acknowledged through actions the pilot already takes: check-in acknowledges the preliminary one, finish-boarding the final one. A preliminary one issued again after check-in stays unacknowledged: the pilot accepted the earlier issue, and nothing asks them to accept the new one before the final. Nothing waits on the acknowledgement.
 - An emergency declaration fills its DG classes from the cargo manifest when the pilot gives none.
 - The app shows it digitally. The dangerous goods, special load and special category passengers sections each show how many entries they hold and fold to a one-line summary: dangerous goods by name, special loads by handling code, passengers by service request with their seat count. A NOTOC with no dangerous goods says plainly that none are loaded.
 - It downloads as a PDF laid out column for column like the paper form: landscape A4, black on white, with a 10 mm margin on every side so it prints whole. A long NOTOC continues onto further sheets, each naming the notification, flight, date, registration and port of loading, and a table repeats its heading there. Its instructions and certifications name the flight's operator where a paper form names its owner, and the top left of its first page carries the MyPreflight logo in dark grey where a paper form carries its owner's mark.
