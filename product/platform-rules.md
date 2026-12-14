@@ -48,6 +48,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - A pilot imports the latest plan in their own SimBrief account from the dashboard, while they have no flight in progress and nothing is scheduled for them. Before importing they see that plan line by line: the callsign, the airports as IATA codes with their cities, the scheduled off-block and on-block with the block time between them, and the aircraft with its picture, so they can tell it's the one they just made.
 - The import builds the flight and its briefing the same way an Operations import does, marks it ready and checks the pilot in with the plan's estimated times. The flight is theirs from the start, so it never shows up as another pilot's next flight.
 - A pilot with a flight in progress can't import another; they close or cancel it first.
+- When the plan carries more passengers than the aircraft's cabin layout seats, the preview says so with both numbers. The pilot rejects the plan, to plan it again in SimBrief, or accepts it with the passenger list stopping at the seats and the weights as planned ([loadsheet rules](briefing-content.md#loadsheets)). A pilot who turned on refusing such plans on their account page can only plan again. Operations importing such a plan get the same choice and have no setting to refuse it.
 - An Operations import is unchanged: the flight waits as created until Operations mark it ready, and any pilot can then check in.
 
 ## Cancelling a flight
