@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-14
 
 ## SimBrief import and briefing
 
@@ -30,6 +30,7 @@ Last reviewed: 2026-12-10
 - GSX fills a flight's stand only while it's empty, and only when exactly one stand matches the name GSX gives. A stand a person entered always wins.
 - What GSX says about a stand is only ever a proposal for Operations, marked as coming from GSX, never written straight in. GSX's stand data comes from the scenery and GSX profiles, not the real airport.
 - No warnings for now when what GSX reports disagrees with the flight. GSX is too unreliable for a warning to help.
+- The airline issues the loadsheet and the pilot confirms or corrects it. At finish-boarding the pilot accepts Operations' latest loadsheet as the final one or edits it. The weights a pilot planned survive: regenerating the passenger manifest never changes the loadsheet's figures, and a plan with more passengers than seats keeps its weights while the passenger list stops at the seats.
 - Loadsheets are loosely modelled on Lufthansa's. There's no industry standard; Lufthansa itself uses about five formats across its systems. Airline-specific layouts (the way SimBrief offers LIDO-style per-airline flight plans) would need format input and are low value for now.
 - **Open:** confirm AeroLOPA's licence terms for our use, and get access to seat positions. As of November 2026 AeroLOPA no longer publishes them openly, so a layout we haven't stored yet can't be shown.
 
