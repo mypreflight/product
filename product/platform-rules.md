@@ -2,7 +2,7 @@
 
 The rules the built platform follows outside the briefing: roles, the flight's states, automatic detection, delays, data review, Discord, accounts and collectibles.
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-14
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -13,7 +13,7 @@ Each account has exactly one role.
 | Role | Does |
 | --- | --- |
 | Pilot | Imports their own SimBrief plans, checks in, boards, reports off-block, takeoff, arrival and on-block, fills in the final loadsheet or accepts the last preliminary one, closes the flight, declares emergencies and diversions, files delay reports, proposes data corrections. |
-| Operations | Dispatch. Creates and imports flights (including from SimBrief), writes preliminary loadsheets, manages operators, fleet, rotations, airports and cabin layouts, confirms aircraft that imports added, decides delays, reviews data proposals. |
+| Operations | Dispatch. Creates and imports flights (including from SimBrief), writes and regenerates preliminary loadsheets until boarding finishes, manages operators, fleet, rotations, airports and cabin layouts, confirms aircraft that imports added, decides delays, reviews data proposals. |
 | Admin | Creates and edits users, reviews data proposals. |
 
 ## Flight states
@@ -171,6 +171,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 
 - Messages go to the captain, the pilot who checked in, never to whoever triggered them. A flight nobody checked in for sends no DMs.
 - Each DM type has its own switch, all on by default; the two delay messages share one switch.
+- The preliminary loadsheet goes out once, when boarding starts. A revision Operations issue after that isn't sent again.
 - Every message links into the app. The briefing and both loadsheets open the flight's Briefing view, both delay messages open its delay report, and the community announcements open the flight on the public map.
 - **Rich presence** shows the current flight as the pilot's Discord activity through the Transponder. It's off by default, because it publishes what the pilot is doing.
 - The Transponder copies the presence MyPreflight writes onto Discord word for word, every 15 seconds, whether or not the sim is running. It clears it when there's nothing to show: the flight is closed, the pilot turns presence off or signs out, or the Transponder is closed. If MyPreflight can't be reached, the last presence stays.
