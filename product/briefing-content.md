@@ -2,17 +2,17 @@
 
 What the briefing contains today and the rules it follows.
 
-Last reviewed: 2026-12-14
+Last reviewed: 2026-12-15
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
 ## Loadsheets
 
-- A flight carries an ordered **history of preliminary loadsheets** (revision 1, 2, 3…) issued while the load is planned, and **at most one final loadsheet**, written once when boarding finishes.
+- A flight carries an ordered **history of loadsheets**, revisions 1, 2, 3… in one sequence, issued while the load is planned. When boarding finishes, one revision is marked as the **final loadsheet**, and a flight has at most one. The final keeps its revision number and records who issued it and when boarding finished.
 - A loadsheet is never overwritten or deleted. Each records who issued it and when.
 - When boarding finishes, the pilot first sees the latest preliminary loadsheet, presented as the final loadsheet from the airline's operations, and chooses:
-  - **Accept** confirms its figures as they stand. That revision becomes the final loadsheet figure for figure, issued by whoever issued it: Operations, or the pilot when it came from their own imported plan and nobody changed it since.
-  - **Edit** opens the loadsheet form pre-filled with that revision. The pilot's version becomes the final loadsheet, issued by the pilot.
+  - **Accept** confirms its figures as they stand. That revision is marked as the final loadsheet, with no copy: it keeps its revision, its figures and who issued it, Operations, or the pilot when it came from their own imported plan and nobody changed it since. Accept isn't offered while the loadsheet plans more passengers than the cabin has seats, in all or in one cabin class; the pilot edits it instead.
+  - **Edit** opens the loadsheet form pre-filled with that revision. The pilot's version is a new revision, issued by the pilot and marked as the final loadsheet.
 - With no preliminary loadsheet to accept, the pilot has to fill in the final one.
 - Either way, finishing boarding takes three steps, and the pilot crosschecks each before moving on: the payload, the final fuel and the notification to captain. After Accept the figures in them are shown as issued and can't be changed; after Edit they can.
 - The fuel card in the briefing, in the flight's history and on Operations' loadsheet page names who issued the final: Operations or the pilot.
@@ -31,7 +31,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - Weights imported from a flight plan keep kilogram precision; rounding to tenths of a tonne manufactured shortfalls of up to 100 kg.
 - An imported plan with more passengers than the cabin layout has seats is stopped before anything is imported. The import names the planned passengers and the seats, and whoever imports it rejects it, to plan again in SimBrief, or accepts it. Accepted, the passenger count is capped at the seats, so the manifest names no more passengers than that, while payload, zero fuel weight, cargo and fuel stay exactly as SimBrief planned them. A pilot can refuse such plans outright in their settings: it's off unless they turn it on, and then the import tells them to plan again with no more passengers than seats. Operations have no such setting. A loadsheet typed by operations is refused instead.
 - Operations can also regenerate the passenger manifest in one step, until boarding finishes. It draws the passenger information list again, names, seats and special requests, against the cabin layout the aircraft has now, from the current preliminary loadsheet. The loadsheet keeps its figures and its revision, and nothing is offloaded: passengers beyond the seats stay on the loadsheet with their weight, and the list stops at the seats, as with an accepted import. A cabin split the cabin no longer fits is left out of the seating. A flight with no preliminary loadsheet has nothing to regenerate. This is how a flight imported on an aircraft with no cabin layout gets its manifest once Operations assign one.
-- A loadsheet accepted at finish-boarding with more passengers than seats becomes a final that names no more passengers than the seats and keeps its weights as issued, again as with an accepted import.
+- A loadsheet with more passengers than seats, in all or in one cabin class, can't be accepted at finish-boarding. The dialog names the passengers and the seats, and the pilot edits it to finish boarding. A final the pilot confirms with more passengers than seats is refused too.
 - An optional passenger split per cabin class must add up to the total. A loadsheet issued without one records the split its passengers were seated to: a preliminary once its manifest is seated, the final at finish-boarding. A split the loadsheet states is kept as stated, and a flight with no cabin layout records none.
 - The form is an operational weight build-up: dry operating → zero fuel → take-off → landing, with structural limits. A passenger count above capacity gets a warning in the app before it's refused.
 

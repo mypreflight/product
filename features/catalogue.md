@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-15
 
 ## How to read this
 
@@ -24,7 +24,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Briefing by phase | The briefing in three tabs that follow the flight, Preflight, Oceanic (En route without a North Atlantic track) and Arrival, opening on the one you're in. The nav log, OFP, runway analysis, NOTOC and PIL open in a side panel | Live | — |
 | OFP viewer | Read the full SimBrief OFP in the app across the briefing panel, with its release and issue time, and download SimBrief's own PDF | Live | SimBrief import |
 | Runway analysis | SimBrief's takeoff and landing report, one click from the briefing, with its issue time and SimBrief's PDF | Live | SimBrief import |
-| Loadsheets | Preliminary revisions and a final loadsheet, never overwritten | Live | Passengers and cargo |
+| Loadsheets | Revisions in one sequence, one of them marked final at finish-boarding, never overwritten | Live | Passengers and cargo |
 | Fuel plan | Block, takeoff and landing fuel, endurance and how far takeoff fuel sits above the minimum; the fuel breakdown in the flight plan's order; fuel on board along the route as a chart; fuel per flight phase; on an ETOPS crossing the ETP sector fuel plan with the critical fuel at each equal-time point; the alternate airport fuel plan; and what if at other levels, cost indexes and weights | Live | SimBrief import |
 | Passenger manifest | Named passengers seated in the real cabin, with no-shows | Live | Passengers and cargo |
 | Passengers by class | Your passengers class by class on the briefing, preliminary or final, with what moved at the gate; supernumeraries on a freighter | Live | Passengers and cargo |

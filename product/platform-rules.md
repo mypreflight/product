@@ -2,7 +2,7 @@
 
 The rules the built platform follows outside the briefing: roles, the flight's states, automatic detection, delays, data review, Discord, accounts and collectibles.
 
-Last reviewed: 2026-12-14
+Last reviewed: 2026-12-15
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -24,7 +24,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 | --- | --- | --- |
 | Mark ready | Operations, or automatically when a pilot imports their own plan | Needs a preliminary loadsheet |
 | Check in | Pilot, or automatically when they import their own plan | Records the pilot's estimated off-block, takeoff, arrival and on-block times; acknowledges the preliminary NOTOC; starts weather monitoring; sends the Discord briefing. An import takes the estimated times from the plan. The departure stand can be set or changed until boarding starts; the arrival stand until on-block. With the GSX integration on, an empty stand is filled from the one GSX has the aircraft parked at; see `transponder.md`. |
-| Start / finish boarding | Pilot, or GSX for the start | Finish-boarding writes the final loadsheet, the latest preliminary one accepted as it stands or the pilot's edit of it, and reconciles manifests |
+| Start / finish boarding | Pilot, or GSX for the start | Finish-boarding marks the final loadsheet, the latest revision accepted as it stands or the pilot's edit of it as a new revision, and reconciles manifests |
 | Off-block | Pilot or automatic | Automatic: first stored position above 3 kt while boarding is finished |
 | Takeoff | Pilot or automatic | Automatic: first stored position outside the departure airport's boundary |
 | Arrival | Pilot or automatic | Automatic: inside the destination boundary below 50 kt |
