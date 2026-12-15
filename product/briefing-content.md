@@ -10,10 +10,14 @@ This file describes what is built. The decisions behind it live in `decisions.md
 
 - A flight carries an ordered **history of preliminary loadsheets** (revision 1, 2, 3…) issued while the load is planned, and **at most one final loadsheet**, written once when boarding finishes.
 - A loadsheet is never overwritten or deleted. Each records who issued it and when.
-- When boarding finishes, the pilot either fills in the final loadsheet or accepts the last preliminary loadsheet as it stands, which then becomes the final one figure for figure. With no preliminary loadsheet to accept, the pilot has to fill in the final one.
-- Finishing boarding takes three steps, and the pilot crosschecks each before moving on: the payload, the final fuel and the notification to captain.
+- When boarding finishes, the pilot first sees the latest preliminary loadsheet, presented as the final loadsheet from the airline's operations, and chooses:
+  - **Accept** confirms its figures as they stand. That revision becomes the final loadsheet figure for figure, issued by whoever issued it: Operations, or the pilot when it came from their own imported plan and nobody changed it since.
+  - **Edit** opens the loadsheet form pre-filled with that revision. The pilot's version becomes the final loadsheet, issued by the pilot.
+- With no preliminary loadsheet to accept, the pilot has to fill in the final one.
+- Either way, finishing boarding takes three steps, and the pilot crosschecks each before moving on: the payload, the final fuel and the notification to captain. After Accept the figures in them are shown as issued and can't be changed; after Edit they can.
+- The fuel card in the briefing, in the flight's history and on Operations' loadsheet page names who issued the final: Operations or the pilot.
 - A flight can't be marked ready (released to the crew) without a preliminary loadsheet, because a flight is released against the load it's planned to carry.
-- Operations issue preliminary revisions until boarding finishes, before and after the flight is released and the pilot checks in. From then on the final loadsheet carries the load.
+- Operations can change every figure of the loadsheet until the pilot finishes boarding, before and after the flight is released and the pilot checks in: crew, passengers and their cabin split, cargo, payload, zero fuel weight and the fuel breakdown. Each change is a new revision. Once the final exists, it carries the load and Operations can no longer change it.
 - Limits enforced on every loadsheet:
 
   | Check | Rule |
@@ -26,7 +30,8 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - The planned passenger mass comes from the flight plan itself: SimBrief configures it per airframe. A new revision inherits it.
 - Weights imported from a flight plan keep kilogram precision; rounding to tenths of a tonne manufactured shortfalls of up to 100 kg.
 - An imported plan with more passengers than the cabin layout has seats is stopped before anything is imported. The import names the planned passengers and the seats, and whoever imports it rejects it, to plan again in SimBrief, or accepts it. Accepted, the passenger count is capped at the seats, so the manifest names no more passengers than that, while payload, zero fuel weight, cargo and fuel stay exactly as SimBrief planned them. A pilot can refuse such plans outright in their settings: it's off unless they turn it on, and then the import tells them to plan again with no more passengers than seats. Operations have no such setting. A loadsheet typed by operations is refused instead.
-- Operations can also regenerate the preliminary loadsheet in one step, until boarding finishes. It issues the current preliminary again as a new revision, checked against the cabin layout the aircraft has now: passengers beyond its seats are offloaded, and their mass at the planned passenger mass comes off the payload and the zero fuel weight, and a cabin split the cabin no longer fits is dropped, so the split the passengers are seated to is recorded instead. A split that still fits is kept. A flight with no preliminary loadsheet has nothing to regenerate. This is how a flight imported on an aircraft with no cabin layout gets its manifest once Operations assign one.
+- Operations can also regenerate the passenger manifest in one step, until boarding finishes. It draws the passenger information list again, names, seats and special requests, against the cabin layout the aircraft has now, from the current preliminary loadsheet. The loadsheet keeps its figures and its revision, and nothing is offloaded: passengers beyond the seats stay on the loadsheet with their weight, and the list stops at the seats, as with an accepted import. A cabin split the cabin no longer fits is left out of the seating. A flight with no preliminary loadsheet has nothing to regenerate. This is how a flight imported on an aircraft with no cabin layout gets its manifest once Operations assign one.
+- A loadsheet accepted at finish-boarding with more passengers than seats becomes a final that names no more passengers than the seats and keeps its weights as issued, again as with an accepted import.
 - An optional passenger split per cabin class must add up to the total. A loadsheet issued without one records the split its passengers were seated to: a preliminary once its manifest is seated, the final at finish-boarding. A split the loadsheet states is kept as stated, and a flight with no cabin layout records none.
 - The form is an operational weight build-up: dry operating → zero fuel → take-off → landing, with structural limits. A passenger count above capacity gets a warning in the app before it's refused.
 
@@ -51,7 +56,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 
 ## Passenger manifest
 
-- Generated when the preliminary loadsheet is written, and regenerated on every later write, so it never describes a loadsheet the flight no longer has.
+- Generated when the preliminary loadsheet is written, and regenerated on every later write, so it never describes a loadsheet the flight no longer has. Operations can also regenerate it on its own, which leaves the loadsheet as it is.
 - Each draw has a revision: 1 for the first, one more each time it is drawn again. The Passengers card always shows it in its footer. A flight put back on the schedule after a cancellation starts again at 1.
 - A later write can come after the pilot has checked in. When the manifest is drawn again then, the Passengers card on the Preflight briefing and the PIL tell the pilot a new version of the passenger manifest is available: when Operations issued it, and that its names, seats and special requests may differ from the ones briefed. A briefing already open shows it as soon as it happens. The pilot can dismiss it like any other message; that hides it on both, on that device, until a later version comes. A manifest drawn before check-in, including the one the pilot's own import draws, carries no notice.
 - Seated against the cabin layout revision **pinned** at that moment, so a later redraw of the cabin doesn't move anyone.
@@ -68,7 +73,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - A switch reads the preliminary or the final loadsheet, and the card opens on the final once boarding has finished. On the final each figure says how far it moved since the preliminary: a small green +4 or red −3 beside it, or a light gray equals sign where it held. A final issued without a split takes the one its boarded passengers sit in. A preliminary from before splits were recorded shows the flight's seats faded and says it has no cabin split.
 - The whole card opens the PIL, which takes the card's tint.
 - On a cargo flight the card is called Supernumeraries. It counts them from the loadsheet alone, with the same switch and marks, and draws a fold-down jump seat for each, up to three. It has no classes to split and no list to open, and it waits for a loadsheet.
-- An aircraft with no cabin layout gets no manifest and no capacity check. The app says which kind of absence it is: not released yet, or no layout. Once Operations assign a layout, regenerating the preliminary loadsheet seats the passengers.
+- An aircraft with no cabin layout gets no manifest and no capacity check. The app says which kind of absence it is: not released yet, or no layout. Once Operations assign a layout, regenerating the passenger manifest seats the passengers.
 - Readable by operations and by the flight's captain.
 
 ## Seat maps
