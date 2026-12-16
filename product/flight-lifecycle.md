@@ -2,11 +2,11 @@
 
 What happens from SimBrief import to a finished flight, step by step.
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-15
 
 | # | Step | How it works |
 | --- | --- | --- |
-| 1 | Import | The pilot imports their latest SimBrief plan and is checked in with its estimated times, without waiting for Operations. The briefing is generated: manifest, cargo, loadsheet, seat map, weather, NOTAMs, gate, stand, runway. |
+| 1 | Import | The pilot imports their latest SimBrief plan and is checked in with its estimated times, without waiting for Operations. The briefing is generated: manifest, cargo, loadsheet, seat map, weather, NOTAMs, gate, stand, runway. While the flight is checked in or boarding, a newer plan the pilot makes in SimBrief is offered as a new F-PLN revision, which can be accepted until off-block; once boarding finishes, accepting it leaves the load as boarded. See "Newer SimBrief plans" in `briefing-content.md`. |
 | 2 | Boarding | The Transponder is not expected to run yet. Real aircraft have it off while passengers board. The exception is a pilot using the GSX integration: the Transponder has to be running to see them request boarding through GSX, and it starts boarding when they do. With the integration on, the Preflight briefing shows boarding and cargo loading live, with an estimate of when they finish, and an empty departure stand is filled from the one GSX has the aircraft parked at. See `transponder.md`. |
 | 3 | Doors closed | The pilot starts the Transponder once the doors are closed and boarding is finished, before pushback. This mirrors the real Mode S procedure, and the product teaches users how it works. |
 | 4 | Off-block | Detected automatically from the first position report with ground speed above **3 knots**; below that the aircraft counts as standing. See "Why 3 knots" below. The pilot can also report off-block by hand and confirm it in a dialog; the time recorded is the moment they confirm. There's no typed time. |

@@ -52,13 +52,13 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - The briefing never says whether a diversion airport meets its minima. The forecast is shown as a forecast, not a verdict.
 - The diversion airports' current weather is their own, monitored from check-in like every other airport on the flight. None is copied from the plan.
 - The crossing says how the flight relates to the North Atlantic tracks published with its plan: filed on a track; following a track's waypoints but filed as individual waypoints, so not cleared on the track (as when the track isn't in force at the crossing); or randomly routed.
-- The ETOPS plan, the tracks and the planned route are kept as the plan had them at import, with both track directions, and never refreshed. A briefing read later shows what the flight was planned against.
+- The ETOPS plan, the tracks and the planned route are kept as the plan had them at import, with both track directions, and are replaced only when the flight accepts a newer SimBrief plan (see Newer SimBrief plans). A briefing read later shows what the flight was planned against.
 
 ## Passenger manifest
 
-- Generated when the preliminary loadsheet is written, and regenerated on every later write, so it never describes a loadsheet the flight no longer has. Operations can also regenerate it on its own, which leaves the loadsheet as it is.
+- Generated when the preliminary loadsheet is written, and drawn again on a later write only when the passengers or their cabin split change, so it never describes a loadsheet the flight no longer has and a write that changes only the fuel or the cargo leaves it as it is. Operations can also regenerate it on its own, which leaves the loadsheet as it is.
 - Each draw has a revision: 1 for the first, one more each time it is drawn again. The Passengers card always shows it in its footer. A flight put back on the schedule after a cancellation starts again at 1.
-- A later write can come after the pilot has checked in. When the manifest is drawn again then, the Passengers card on the Preflight briefing and the PIL tell the pilot a new version of the passenger manifest is available: when Operations issued it, and that its names, seats and special requests may differ from the ones briefed. A briefing already open shows it as soon as it happens. The pilot can dismiss it like any other message; that hides it on both, on that device, until a later version comes. A manifest drawn before check-in, including the one the pilot's own import draws, carries no notice.
+- A later write can come after the pilot has checked in. When the manifest is drawn again then, the Passengers card on the Preflight briefing and the PIL tell the pilot a new version of the passenger manifest is available: when it was issued, and that its names, seats and special requests may differ from the ones briefed. A briefing already open shows it as soon as it happens. The pilot can dismiss it like any other message; that hides it on both, on that device, until a later version comes. A manifest drawn before check-in, including the one the pilot's own import draws, carries no notice.
 - Seated against the cabin layout revision **pinned** at that moment, so a later redraw of the cabin doesn't move anyone.
 - Passenger names follow the language of the country of the airline's first hub. If the airline has no hub, they follow its continent.
 - If the cabin has been redrawn since the flight was seated, the PIL leaves out the cabin drawing and says why: the seats the manifest names may not exist in the new drawing. The passenger list stays complete.
@@ -132,7 +132,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
 ## Notification to captain (NOTOC)
 
-- Issued at each loadsheet stage: when the preliminary loadsheet is written, again with each later preliminary revision, and when boarding finishes. Issued even when no dangerous goods are aboard, saying so.
+- Issued at each loadsheet stage: when the preliminary loadsheet is written, again with each later preliminary revision that changes the passengers, the cargo or the payload, and when boarding finishes. A flight with none yet gets one with its next revision, whatever changed. Issued even when no dangerous goods are aboard, saying so.
 - Carries what the IATA-style paper form carries, and nothing else:
   - **Header:** operator, flight number and date, port of loading, aircraft registration and type, who prepared it and who supervised loading (names from the departure station, the same on every issue of a flight), and an emergency telephone number from a range reserved for fiction.
   - **Dangerous goods**, one row each: air waybill, proper shipping name, class or division (with the compatibility group for explosives), UN number, subsidiary risk, packages, net quantity, packing group, handling code, cargo-aircraft-only, ULD and position, unloading airport and the emergency response code, which opens the drill derived from the hazard class. Radioactive material shows its package category and transport index instead of a net quantity. Dry ice is one row per compartment with its total. Category B biological samples and lithium batteries in small equipment are left off, as the regulations allow.
@@ -181,6 +181,27 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Beside the captain sits a small flat illustration of the crew on board: the captain in front, a first officer behind if the flight has one, and a flight attendant if the cabin has crew. It is decoration only, it drops out where the column is too narrow for it, and it waits until the captain checks in. A long name wraps beside it rather than being cut short.
 - The whole card opens the crew list in a side panel, the same drawer as the nav log, on every flight, short haul or long haul. The panel counts the crew as flight deck plus cabin, and souls on board as that crew plus the passengers on the latest loadsheet, the final once issued; before any loadsheet it says there is none yet. Then it lists everyone by name and position. Two pilots operate, the pilot in command and one first officer, and they come first; any other captain or first officer is marked a relief pilot and listed after them, the same split the loadsheet makes between pilots and relief pilots. On the briefing the panel has its own address, so Back closes it and a shared link opens it. On the Operations loadsheet and in flight history the card opens it in place.
 - The captain on the card is always the flight's pilot. Until someone checks in, Operations see an empty portrait marked not checked in, with any rostered crew already in the stacks. A cargo flight has no cabin, so the card leaves the cabin and the purser out, and the crew list counts supernumeraries where a passenger flight counts passengers.
+
+## Newer SimBrief plans
+
+A pilot often plans again in SimBrief after importing: a corrected departure time, a new route, other alternates, more cargo. MyPreflight notices and offers the newer plan as a **new F-PLN revision**; nothing changes until the captain or Operations accept it.
+
+- **Watching:** while the flight is checked in or boarding, MyPreflight asks SimBrief every two minutes for the latest plan of the account that imported the flight. A view where the captain or Operations ask for a newer plan themselves, at any time until off-block, is planned. SimBrief only ever answers with an account's latest plan, so a plan made for another flight in the meantime hides the newer one until the pilot plans this flight again.
+- **Same flight only:** a plan is offered only when it has the same departure, destination, aircraft type, registration and airline, and leaves within six hours of the scheduled off-block. Anything else is another flight and is never offered. The flight number and the ATC callsign may change.
+- **One offer at a time:** a newer plan replaces the one waiting. The summary always compares the offered plan with the plan the flight uses now. Rejecting silences only that plan: the next one SimBrief releases is offered again.
+- **What accepting applies,** exactly as the offered plan has it:
+  - the estimated off-block, takeoff, landing and on-block times; the scheduled times stay as they are;
+  - the route, cruise level, distance, time en route and the fuel plan, the OFP text and PDF, the runway analysis and the nav log;
+  - the destination and en-route alternates, with their weather watched from check-in for the airports added and no longer for the ones removed, unless another flight still uses them;
+  - the ETOPS flag, the ETOPS plan and its airports, the North Atlantic tracks, and the NOTAMs of every airport in the plan;
+  - the flight number and ATC callsign;
+  - the departure and arrival runways, but only where SimBrief itself changed them between the two plans, so a runway the pilot picked in MyPreflight stays;
+  - a new loadsheet revision, only when one of its figures changes. It replaces an Operations revision too, and the summary says so. The passenger list is drawn again only when the passengers change, and the cargo manifest and NOTOC only when the load changes.
+- **What it keeps:** the crew, the schedule, the parking stands and everything recorded so far.
+- **After boarding finishes,** MyPreflight stops asking SimBrief, but a plan still waiting can be accepted until off-block. Accepting it then applies the plan without its load: the loadsheet, the passenger list and the cargo stay as boarded.
+- **More passengers than seats:** the plan is treated as at import. The summary shows the planned passengers, the seats and the capped count; a pilot who refuses such plans in their settings can't accept it, and the summary says why. Operations can.
+- **Who decides:** the captain or Operations. When Operations accept, the fuel plan reads "Plan issued … by SimBrief, confirmed with Operations"; when the pilot does, "confirmed by the pilot". The fuel card itself only names the loadsheet revision and when it was issued, as in "Rev 2, issued on 08:20z". The activity log shows each newer plan as Flight plan revision issued, at the time MyPreflight imported it, then Flight plan revision accepted or rejected, at the time and by whom it was decided. Every change the plan made names SimBrief and its release.
+- A waiting plan expires at off-block, or when the flight is cancelled or closed. A flight imported before MyPreflight began following plans isn't followed.
 
 ## OFP and runway analysis
 

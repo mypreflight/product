@@ -11,9 +11,14 @@ Last reviewed: 2026-12-15
 - Fuel is shown in tonnes **and** in minutes, far more clearly than SimBrief shows it.
 - SimBrief registrations are user-entered and not checked against the aircraft type, so they can't be trusted on their own.
 - An imported plan with more passengers than the aircraft's seat map is never taken in silently. SimBrief plans against a generic cabin, while the seat map is the airline's real configuration, so the two can disagree. Whoever imports the plan chooses: reject it and plan again in SimBrief, or accept it. Accepted, the passenger list stops at the seats while every weight stays as SimBrief planned it, so the pilot flies the plan loaded in the sim, even though no airline would board it. Pilots who never want such a plan can refuse them in their settings; Operations always choose.
+- A pilot who plans again in SimBrief gets the newer plan offered as a new F-PLN revision, and the captain or Operations accept or reject it. Nothing changes until someone accepts: a plan the crew briefed must not move under them. Accepting applies exactly the plan that was offered, never a later one fetched at that moment.
+- A newer plan is the same flight only with the same departure, destination, aircraft type, registration and airline, leaving within six hours of the scheduled off-block. The flight number, the callsign and the passenger count may change; anything else is another flight and is never offered.
+- Accepting a newer plan moves the estimated times and keeps the schedule, so the delay against the schedule stays visible. Every change it makes is credited to SimBrief, with its release, so the activity log shows where it came from.
+- Until boarding finishes, a newer plan replaces the load too, Operations' edits included. After boarding finishes, until off-block, only the plan applies: the load is already aboard.
+- The passenger list is drawn again only when the passengers change, and the cargo manifest and NOTOC only when the load changes, for a newer plan and for Operations' edits alike. A briefed manifest should not churn when only the fuel moves.
 
 - The ETOPS briefing shows each diversion airport's forecast and the window it must be usable for, but never judges it usable. SimBrief prints the planning minima only in the plan's text, so a forecast shown as approval would give false confidence.
-- The ETOPS plan, the North Atlantic tracks and the planned route are frozen at import. Tracks are reissued through the night, and a crew comparing the briefing with today's picture needs it to still say what the flight was planned against.
+- The ETOPS plan, the North Atlantic tracks and the planned route are frozen at import, and change only when the flight accepts a newer SimBrief plan. Tracks are reissued through the night, and a crew comparing the briefing with today's picture needs it to still say what the flight was planned against.
 - A flight that follows a track's waypoints without being cleared on the track is never shown as on the track. The route it follows and the clearance it holds are different things.
 
 ## Passengers and cargo

@@ -21,6 +21,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
 | SimBrief import | Import your latest SimBrief plan yourself and fly it straight away, checked in with its estimated times | Live | SimBrief import |
+| New F-PLN revisions | Plan again in SimBrief and MyPreflight offers the newer plan: see what it changes, accept or reject it, and the route, alternates, ETOPS, times and loadsheet follow | Live | SimBrief import |
 | Briefing by phase | The briefing in three tabs that follow the flight, Preflight, Oceanic (En route without a North Atlantic track) and Arrival, opening on the one you're in. The nav log, OFP, runway analysis, NOTOC and PIL open in a side panel | Live | — |
 | OFP viewer | Read the full SimBrief OFP in the app across the briefing panel, with its release and issue time, and download SimBrief's own PDF | Live | SimBrief import |
 | Runway analysis | SimBrief's takeoff and landing report, one click from the briefing, with its issue time and SimBrief's PDF | Live | SimBrief import |

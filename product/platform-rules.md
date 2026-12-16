@@ -12,8 +12,8 @@ Each account has exactly one role.
 
 | Role | Does |
 | --- | --- |
-| Pilot | Imports their own SimBrief plans, checks in, boards, reports off-block, takeoff, arrival and on-block, accepts Operations' latest loadsheet as the final one or edits it, closes the flight, declares emergencies and diversions, files delay reports, proposes data corrections. |
-| Operations | Dispatch. Creates and imports flights (including from SimBrief), writes preliminary loadsheets and regenerates the passenger manifest until boarding finishes, manages operators, fleet, rotations, airports and cabin layouts, confirms aircraft that imports added, decides delays, reviews data proposals. |
+| Pilot | Imports their own SimBrief plans, checks in, boards, reports off-block, takeoff, arrival and on-block, accepts Operations' latest loadsheet as the final one or edits it, accepts or rejects a newer SimBrief plan for their flight until off-block, closes the flight, declares emergencies and diversions, files delay reports, proposes data corrections. |
+| Operations | Dispatch. Creates and imports flights (including from SimBrief), writes preliminary loadsheets and regenerates the passenger manifest until boarding finishes, accepts or rejects a newer SimBrief plan on the captain's behalf until off-block, manages operators, fleet, rotations, airports and cabin layouts, confirms aircraft that imports added, decides delays, reviews data proposals. |
 | Admin | Creates and edits users, reviews data proposals. |
 
 ## Flight states
