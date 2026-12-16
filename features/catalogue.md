@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-15
+Last reviewed: 2026-12-16
 
 ## How to read this
 
@@ -89,7 +89,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Diversions | Divert, ending the flight at the diversion airport | Live | Emergencies |
 | Delays | Allocate a late off-block to delay codes | Live | — |
 | Discord rich presence | Show your flight as your Discord activity | Live | — |
-| Pilot dashboard | Your current flight on a globe, or between flights the airport and stand you are at and your time on the ground; your next flight, your last three, each one click from its flight history, and your last 7 days in block time | Live | — |
+| Pilot dashboard | Your current flight on a globe, or between flights the airport and stand you are at, your time on the ground and a globe replaying how you got there; your next flight, your last three, each one click from its flight history; your lifetime block time, your distance flown on its way to the Moon and back, and your last 7 days flight by flight | Live | — |
 | Current flight summary | Richer current-flight card on the dashboard | Planned | — |
 
 ## Pilot profile and collectibles
