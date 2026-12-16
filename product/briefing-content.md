@@ -200,7 +200,7 @@ A pilot often plans again in SimBrief after importing: a corrected departure tim
 - **What it keeps:** the crew, the schedule, the parking stands and everything recorded so far.
 - **After boarding finishes,** MyPreflight stops asking SimBrief, but a plan still waiting can be accepted until off-block. Accepting it then applies the plan without its load: the loadsheet, the passenger list and the cargo stay as boarded.
 - **More passengers than seats:** the plan is treated as at import. The summary shows the planned passengers, the seats and the capped count; a pilot who refuses such plans in their settings can't accept it, and the summary says why. Operations can.
-- **Who decides:** the captain or Operations. When Operations accept, the loadsheet reads "Issued by SimBrief, confirmed with Operations"; when the pilot does, "confirmed by the pilot". The activity log names SimBrief and its release on every change the plan made, and who accepted or rejected it.
+- **Who decides:** the captain or Operations. When Operations accept, the loadsheet reads "Issued by SimBrief, confirmed with Operations"; when the pilot does, "confirmed by the pilot". The activity log shows each newer plan as Flight plan revision issued, at the time MyPreflight imported it, then Flight plan revision accepted or rejected, at the time and by whom it was decided. Every change the plan made names SimBrief and its release.
 - A waiting plan expires at off-block, or when the flight is cancelled or closed. A flight imported before MyPreflight began following plans isn't followed.
 
 ## OFP and runway analysis
