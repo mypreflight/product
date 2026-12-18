@@ -58,11 +58,11 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - The reason and the note are private: only the captain, Operations and admins see them. Neither appears in Discord messages or on public pages; the public flight page shows only Cancelled.
 - In the air, the dialog offers Report diversion instead, for a flight that will land somewhere else.
 - A flight Operations planned, such as a rotation leg, asks what happens to it:
-  - Fly it again: a copy of the flight goes back to Ready with the same plan and preliminary loadsheet, so the same pilot or another can check in to it. The cancelled attempt stays in the history with its reason, and a rotation stays at that leg.
+  - Fly it again: a copy of the flight goes back to Ready with the same plan and preliminary loadsheet, so the same pilot or another can check in to it. The cancelled attempt stays in Operations' finished flights with its reason, and a rotation stays at that leg.
   - Drop it: the flight ends as Cancelled, and a rotation moves on to its next leg. Flying that leg from somewhere else means repositioning as usual.
 - A pilot's own import has no such choice. They import the plan again instead.
 - Cancelling undoes what the flight held: the pilot's current flight, the aircraft's state, the Discord presence, an unsettled delay and any open emergency. A flight that had left the stand keeps its path. Any repositioning to the departure airport stays, since that move happened.
-- Cancelled flights show in the flight history and in Operations' finished flights, marked Cancelled, with the reason for those who may see it. Recent flights on the dashboard and the activity figures count only closed flights.
+- Cancelled flights show in Operations' finished flights, marked Cancelled, with the reason for those who may see it. The pilot's flight history leaves them out. Recent flights on the dashboard and the activity figures count only closed flights.
 - The platform cancels and closes flights left behind, as `flight-lifecycle.md` describes. Its reasons, "Not boarded within 24 hours" and "Left unfinished", show like any other but are never offered to a pilot or to Operations. A planned flight it cancels before boarding is flown again, so it can still be flown.
 
 ## Tracking
