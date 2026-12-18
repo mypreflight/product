@@ -101,7 +101,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Travel log | Where you've been, including dead-head trips | Live | Aircraft and airframe continuity |
 | Airframe continuity | Repositioning recorded when a tail departs from elsewhere | Partial (no points) | Aircraft and airframe continuity |
 | Passport stamps | One stamp per country you land in | Partial (no screens yet) | — |
-| Postcards | A postcard for every city you reach | Partial | Core spirit (overview) |
+| Postcards | A postcard for every city you reach | Live | Core spirit (overview) |
 | Rotations | Multi-leg trips planned ahead and followed leg by leg | Live | — |
 
 ## Airports and data
