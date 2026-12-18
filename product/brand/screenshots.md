@@ -79,6 +79,7 @@ The website's changelog uses the captures behind the before and after graphics, 
 | Emergencies and diversions | Flight page, Emergencies and diversions | A declared medical emergency with a diversion | Tablet | Light |
 | Delays | Flight page, Delay report | Late off-block, minutes allocated to codes | Phone | Light |
 | Statistics | Statistics | A pilot with months of flying: heatmap filled, type breakdown | Tablet | Dark |
+| Postcards | Postcards page, and one postcard open and turned over | The demo pilot's collection with each city's real art, a city landed in more than once | Desktop | Light |
 | Aircraft history | Aircraft history | Several airframes flown, real registrations | Phone | Light |
 | Travel log | Travel log | Mix of flights and dead-head trips | Phone | Dark |
 | Rotations | Rotations, one rotation | A ready rotation of three or four legs, the first one flown | Tablet | Light |
@@ -92,4 +93,4 @@ The website's changelog uses the captures behind the before and after graphics, 
 
 ## Not to capture yet
 
-Partial and planned features (postcards, passport stamps, ETOPS briefing, oceanic tracks, planned route, technical logbook) wait until they're Live in the catalogue.
+Partial and planned features (passport stamps, ETOPS briefing, oceanic tracks, planned route, technical logbook) wait until they're Live in the catalogue.
