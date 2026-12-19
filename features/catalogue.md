@@ -97,7 +97,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
 | Statistics | Hours, records, types, airports and a flying-days heatmap | Live | Social and public profile |
-| Aircraft history | Every airframe you've captained | Live | Aircraft and airframe continuity |
+| Aircraft history | Every airframe you've captained, once each by airline, with the routes, block time, when you first and last flew it and where it is now | Live | Aircraft and airframe continuity |
 | Travel log | Where you've been, including dead-head trips | Live | Aircraft and airframe continuity |
 | Airframe continuity | Repositioning recorded when a tail departs from elsewhere | Partial (no points) | Aircraft and airframe continuity |
 | Passport stamps | One stamp per country you land in | Partial (no screens yet) | — |
