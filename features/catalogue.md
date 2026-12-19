@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-16
+Last reviewed: 2026-12-18
 
 ## How to read this
 
@@ -108,7 +108,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
-| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Your current flight's airports, alternates included, come first. Airports you pin sit in the sidebar and stay pinned in the browser you pinned them in, not across devices | Live | Airports |
+| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Search every airport by name, city or code. Your current flight's airports, or between flights your next flight's, alternates included, come first, each drawn with its runways. Then the airports you pin, which also sit in the sidebar and stay pinned in the browser you pinned them in, not across devices. Then the ten airports nearest you: from the airport you're at, or in the air from your aircraft | Live | Airports |
 | Airports from imports | Airports in your plan are created automatically | Live | Airports |
 | OpenStreetMap upgrade | Operations review and apply airport data from OSM | Live | Airports |
 | Data quality grades | Find the airports that still need work | Live | Airports |
