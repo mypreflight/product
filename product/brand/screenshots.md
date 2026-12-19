@@ -2,7 +2,7 @@
 
 Which screens to capture for which feature, in what state.
 
-Last reviewed: 2026-11-16
+Last reviewed: 2026-12-19
 
 ## Rules
 
@@ -30,6 +30,7 @@ Release posts about a redesign compare the previous release with the new one:
 
 - One change per graphic, at 1920×1080: a claim headline, two or three lines of explanation, a Before and an After line, then the two crops side by side.
 - Both crops are real captures. Run the previous release next to the new one against the same demo data, with the same clock, theme and viewport.
+- The graphic stands on a background drawn from what shipped, never on the flat page colour: the airport with its runways in use for an airport feature, the route or the fuel along it for a flight plan, the sky over the city at that hour for a place. A change with none of its own takes the flight or the airport its crops show. It comes from the same demo data as the crops, so it shows nothing the app doesn't, and it fades under the headline and the explanation so the words read first.
 - A dashed amber ring marks what changed in the Before crop, a solid indigo ring in the After crop.
 - When a crop shows a value typed for the shot, the footer says so, and that nothing was submitted. Open dialogs and cancel; never move a demo flight on.
 - Alternate light and dark across the set.
