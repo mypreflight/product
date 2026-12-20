@@ -67,7 +67,7 @@ The website's changelog uses the captures behind the before and after graphics, 
 | Fix card | Flight page, Tracking | A planned oceanic route with the card open on an oceanic fix, so the FIR reads in full | Desktop | Dark |
 | Actual fuel at fixes | Flight page, Tracking (fix card), and Briefing, Oceanic (position and fuel reports) | In cruise, fuel reported at a few fixes: one below the plan, one above it and one below the minimum | Desktop | Dark |
 | Globe maps | Flight history, one flight, Documents (route) | A closed long-haul ETOPS flight with its filed route and ETP rings on the globe | Desktop | Dark |
-| Pilots in the air now | Public map | Several ongoing public flights | Desktop | Dark |
+| Live flight map | Live map | Public flights in every phase, listed by phase in the panel, with one flight pinned | Desktop | Dark |
 | Public flight page | Public map, one flight | A public flight in cruise, scheduled vs actual off-block visible | Phone | Light |
 | Flight history | Flight history, one flight | Closed long-haul flight with its full track | Tablet | Dark |
 | Vertical profile | Flight history, one flight | A closed long-haul flight zoomed into its descent, a moment marked so the aircraft sits on the map and the reading shows a descent rate | Desktop | Light |

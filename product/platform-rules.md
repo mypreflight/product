@@ -2,7 +2,7 @@
 
 The rules the built platform follows outside the briefing: roles, the flight's states, automatic detection, delays, data review, Discord, accounts and collectibles.
 
-Last reviewed: 2026-12-17
+Last reviewed: 2026-12-20
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -73,11 +73,17 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 
   | Mode | Anonymous visitor |
   | --- | --- |
-  | Public | Sees the flight, its path, and finds it in the public list |
+  | Public | Sees the flight, its path, and finds it on the live map |
   | Private | Sees the flight by link, but not its path |
   | Disabled | Sees nothing |
 
   New flights default to Private. Operations change the mode.
+
+- The live map shows every Public flight from check-in until on-block, once its first live position has arrived. A flight the receiver hasn't heard from for 10 minutes drops off, so a Transponder that has gone quiet doesn't leave an aircraft frozen on the map. Private and Disabled flights never appear, nor do Transponder positions with no MyPreflight flight behind them.
+- The live map's panel lists the flights in view in four phases, in lifecycle order: At the gate (check-in until off-block), Taxiing out (until takeoff), In the air (until landing) and Taxiing in (until on-block). Each row and each label on the map carries the airline's tail fin, or its logo when we have no fin. With more than 80 flights in view the panel shows instead how many are in each phase, the busiest airports and the airlines in view, and the map drops the labels; it goes back to the list at 60 or fewer.
+- A flight picked on the live map stays pinned at the top of the panel, with its aircraft's drawing, altitude, ground speed and track and a way to track it, and stays labelled on the map at any zoom. The map draws the path it has flown so far, up to the aircraft. If it leaves the map, the panel says so, and if its pilot hides it, the panel says it is no longer shared. The search finds a flight by its number, airline, airport or flight ID, and an airport by its code, name or city.
+- Every airport we hold is on the live map, gathered into numbered clusters when zoomed out; picking a cluster zooms in on it. Picking an airport shows its codes, name, city, country and local time, and how many live flights are leaving it and heading for it: each of them when there are four or fewer, otherwise a button that lists them.
+- The live map and the public flight page show a flight's live position and track only as its visibility allows.
 
 - The pilot's flight page has two views, each with its own link. **Briefing** has three phases, each with its own link too: Preflight, the crossing (Oceanic when the plan flies a North Atlantic track, En route otherwise) and Arrival. Without a phase it opens on the one the flight is in: Preflight until airborne, the crossing in cruise until the planned top of descent, then Arrival; finished phases are marked done. **Tracking** shows a full-page live map behind the flight and phase cards. A general link to the flight opens Briefing before off-block and Tracking from off-block on, including after landing. When off-block is reported while the page is open on Briefing, it moves to Tracking by itself; otherwise the view stays where the pilot put it. Older links still work and lead to the new views, and links to the briefing's old tabs to the phase or document that holds their content now.
 - Under the Tracking view's map sits the flight's vertical profile, once the flight has a planned route or a recorded position: the plan's altitude from the expected takeoff, and the recorded altitude and ground speed over it as they arrive. Before takeoff it shows the plan alone. With nothing pointed at, the latest altitude, ground speed, track and vertical rate sit beside it; pointing at a moment moves the aircraft on the map there.

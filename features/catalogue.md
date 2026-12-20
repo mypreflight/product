@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-18
+Last reviewed: 2026-12-20
 
 ## How to read this
 
@@ -80,7 +80,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Fix card | Click a fix on the Tracking or flight history map to read its plan: position, FIR, fuel and the wind at each level. Arrows step along the route and centre the map on each fix | Live | Tracking, maps and flight pages |
 | Briefing and Tracking views | Your briefing at the gate and a full-page live map from off-block on, each with its own link. A bar under both holds the cabin, cargo and records documents and the emergency, diversion and cancel buttons | Live | Tracking, maps and flight pages |
 | Predicted times | Type in the times your FMC shows or ATC gave you; they replace your estimates across the flight and on the public map | Live | — |
-| Pilots in the air now | Public map of ongoing flights | Live | Tracking, maps and flight pages |
+| Live flight map | Every public flight from check-in to on-block on one map, with every airport we hold. The flights in view are listed by phase with each airline's tail fin; pick one to pin it with its aircraft's drawing, or an airport to see where it is and its local time. With many flights in view the panel sums them up instead | Live | Tracking, maps and flight pages |
 | Public flight page | Share a flight by link; map with a data panel, the live position while it flies and the whole path once it has landed | Live | Tracking, maps and flight pages |
 | Flight visibility | Public, link-only or hidden | Live | Tracking, maps and flight pages |
 | Flight history | Every flight you flew to the end, on its map: the track flown over the filed route, a vertical profile against the planned altitude, each block time against schedule and the fuel burned against the planned trip, with the briefing it was flown on one click away. The list groups your flights by month with their block time, finds one by its number, an airport or a city, filters by airline and stamps your first landing in each city. It sits beside a globe drawing the path you flew on your latest 30 flights and on each older one you scroll to, never a straight line for a flight with no path recorded, and lights the one you point at in indigo; opening one flies the globe to it | Live | Tracking, maps and flight pages |
