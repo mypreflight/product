@@ -55,6 +55,7 @@ Last reviewed: 2026-12-20
 ## Airports
 
 - Airport data comes from OpenStreetMap, attributed, and is kept fresh by a dedicated automated updater.
+- Operations create an airport from its IATA code alone and everything else is imported: the record from SkyLink, then OpenStreetMap's data taken as it comes. OpenStreetMap is read in the background, never while anyone waits, because a read can take minutes; airports a SimBrief import creates get the same background import. A failed read is shown to Operations rather than retried forever.
 - Gates (passenger side) and parking stands (aircraft and crew side) are stored separately. The terminal is derived from them and isn't editable. Examples: Warsaw gate 17 sits in Terminal A; Frankfurt stand 225 belongs to Terminal 1.
 - Pilots can change gate, stand and departure runway, as on a real EFB. The runway comes from SimBrief and can be updated, e.g. when the wind changes. Bonus points when the actual takeoff runway matches the selection.
 - Noise abatement procedures and curfews (e.g. Heathrow, Munich) are entered by hand today, which is painful, and no open database or API for them has turned up. After the first release we build an **AIP analyzer**: AI-assisted extraction from national AIPs with human sourcing and review.
