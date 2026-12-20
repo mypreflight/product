@@ -102,7 +102,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Airframe continuity | Repositioning recorded when a tail departs from elsewhere | Partial (no points) | Aircraft and airframe continuity |
 | Passport stamps | One stamp per country you land in | Partial (no screens yet) | — |
 | Postcards | A postcard for every city you reach | Live | Core spirit (overview) |
-| Rotations | Multi-leg trips planned ahead and followed leg by leg | Live | — |
+| Rotations | Multi-leg trips planned ahead and followed leg by leg on a timeline, each leg's actual block times against the schedule and the path flown | Live | — |
 
 ## Airports and data
 
