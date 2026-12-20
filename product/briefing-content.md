@@ -74,6 +74,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - The whole card opens the PIL, which takes the card's tint.
 - On a cargo flight the card is called Supernumeraries. It counts them from the loadsheet alone, with the same switch and marks, and draws a fold-down jump seat for each, up to three. It has no classes to split and no list to open, and it waits for a loadsheet.
 - An aircraft with no cabin layout gets no manifest and no capacity check. The app says which kind of absence it is: not released yet, or no layout. Once Operations assign a layout, regenerating the passenger manifest seats the passengers.
+- An aircraft whose layout's seat map can't be fetched from AeroLOPA (a layout not stored yet, see Data sources) gets no manifest and no capacity check either, and nothing else stops: the import, the loadsheet, the cargo manifest and the NOTOC go ahead as they do without a layout. The next loadsheet write tries the seat map again. Regenerating the passenger manifest says it can't be drawn, rather than seating nobody.
 - Readable by operations and by the flight's captain.
 
 ## Seat maps
