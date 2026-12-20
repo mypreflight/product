@@ -78,7 +78,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | North Atlantic tracks | The North Atlantic tracks in force now, eastbound from Gander and westbound from Shanwick, on the same maps as the Pacific tracks, flat or globe. Each shows its name, its direction and its fixes. Turn them on in Map options, separately from the Pacific tracks | Partial | Tracking, maps and flight pages |
 | Pacific tracks | The Pacific tracks in force now, westbound from Oakland and eastbound from Fukuoka, on the Tracking, flight history, public flight and Operations maps, flat or globe. Each shows its name, its direction and its fixes. Turn them on in Map options | Partial | Tracking, maps and flight pages |
 | Fix card | Click a fix on the Tracking or flight history map to read its plan: position, FIR, fuel and the wind at each level. Arrows step along the route and centre the map on each fix | Live | Tracking, maps and flight pages |
-| Briefing and Tracking views | Your briefing at the gate and a full-page live map from off-block on, each with its own link. A bar under both holds the cabin, cargo and records documents and the emergency, diversion and cancel buttons | Live | Tracking, maps and flight pages |
+| Briefing and Tracking views | Your briefing at the gate and a full-page live map from off-block on, each with its own link. The side menu lists the flight's documents and Cancel flight, and a bar under both holds your pinned airports, the flight's own first, with the emergency and diversion buttons | Live | Tracking, maps and flight pages |
 | Predicted times | Type in the times your FMC shows or ATC gave you; they replace your estimates across the flight and on the public map | Live | — |
 | Live flight map | Every public flight from check-in to on-block on one map, with every airport we hold. The flights in view are listed by phase with each airline's tail fin; pick one to pin it with its aircraft's drawing, or an airport to see where it is, its local time, and on request its runways, terminals, gates and stands. With many flights in view the panel sums them up instead; with nobody in the air it lists the latest arrivals | Live | Tracking, maps and flight pages |
 | Public flight page | Share a flight by link; map with a data panel, the live position while it flies and the whole path once it has landed | Live | Tracking, maps and flight pages |
@@ -108,7 +108,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
-| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Search every airport by name, city or code. Your current flight's airports, or between flights your next flight's, alternates included, come first, each drawn with its runways. Then the airports you pin, which also sit in the sidebar and stay pinned in the browser you pinned them in, not across devices. Then the ten airports nearest you: from the airport you're at, or in the air from your aircraft | Live | Airports |
+| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Search every airport by name, city or code. Your current flight's airports, or between flights your next flight's, alternates included, come first, each drawn with its runways. Then the airports you pin, which also sit in the side menu and on the flight page's bottom bar and stay pinned in the browser you pinned them in, not across devices. A flight's airports are pinned for you when it becomes your current flight. Then the ten airports nearest you: from the airport you're at, or in the air from your aircraft | Live | Airports |
 | Airports from imports | Airports in your plan are created automatically, and their runways, terminals, stands and gates follow from OpenStreetMap in the background | Live | Airports |
 | Airport from an IATA code | Operations type an IATA code and get the airport, its runways, terminals, stands, gates and boundary read from OpenStreetMap in the background, and see when that read fails | Live | Airports |
 | OpenStreetMap upgrade | Operations review and apply airport data from OSM | Live | Airports |
@@ -141,8 +141,9 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
 | Installable app | Add MyPreflight to your home screen as an app | Live | Flight monitoring alerts (PWA only) |
-| App updates | When a new version is ready, the installed app says so: Reload switches to it, What's new opens the changelog on the website. The sidebar shows the version you're on, with the same link | Live | — |
-| Account menu | Settings, the Discord community, the theme and Sign out behind the button with your initials, top right on a tablet or computer | Live | — |
+| App updates | When a new version is ready, the installed app says so: Reload switches to it, What's new opens the changelog on the website. The account menu shows the version you're on, with the same link | Live | — |
+| Side menu | Every place in the app on a rail down the left, with a narrow panel listing what's inside the one you're in. Your flight's panel holds its views, documents and readings. On a phone, the tabs and the Profile page do the same | Live | — |
+| Account menu | Your name and email, Settings, the Discord community, the theme, What's new with your version, and Sign out behind the button with your initials, top right on a tablet or computer | Live | — |
 | Light and dark | Follows your system theme, or pick Light or Dark in the account menu | Live | Accessibility and theming |
 | Website | mypreflight.io marketing page with FAQ | Live | — |
 | Changelog | Every change a pilot will notice, newest first, with the screen before and after it | Live | — |
