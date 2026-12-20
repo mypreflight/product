@@ -74,15 +74,16 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - The whole card opens the PIL, which takes the card's tint.
 - On a cargo flight the card is called Supernumeraries. It counts them from the loadsheet alone, with the same switch and marks, and draws a fold-down jump seat for each, up to three. It has no classes to split and no list to open, and it waits for a loadsheet.
 - An aircraft with no cabin layout gets no manifest and no capacity check. The app says which kind of absence it is: not released yet, or no layout. Once Operations assign a layout, regenerating the passenger manifest seats the passengers.
-- An aircraft whose layout's seat map can't be fetched from AeroLOPA (a layout not stored yet, see Data sources) gets no manifest and no capacity check either, and nothing else stops: the import, the loadsheet, the cargo manifest and the NOTOC go ahead as they do without a layout. The next loadsheet write tries the seat map again. Regenerating the passenger manifest says it can't be drawn, rather than seating nobody.
+- AeroLOPA no longer publishes where each seat sits (see Data sources), so a layout first stored since November 2026 holds every seat with its number and class but no cabin drawing. Passengers are seated against it and checked against its seats as on any other layout. The PIL lists every passenger and says the cabin can't be drawn.
+- An aircraft whose layout's seats can't be fetched from AeroLOPA at all (AeroLOPA unreachable, or a page it serves in a form we can't read, such as a 747-8's main deck) gets no manifest and no capacity check either, and nothing else stops: the import, the loadsheet, the cargo manifest and the NOTOC go ahead as they do without a layout. The next loadsheet write tries the seats again. Regenerating the passenger manifest says it can't be drawn, rather than seating nobody.
 - Readable by operations and by the flight's captain.
 
 ## Seat maps
 
 - Cabin layouts come from AeroLOPA. The catalogue is mirrored locally; layouts withdrawn upstream are retired, never deleted.
-- Seat data is fetched on first use and kept as revisions that never change; a refresh writes a new revision only when the content changed.
+- Seat data is fetched on first use and kept as revisions that never change; a refresh writes a new revision only when the content changed. A refresh never replaces a revision that knows where its seats are with one that doesn't: it's refused, so a layout stored before AeroLOPA stopped publishing seat positions keeps its drawing.
 - Operations assign a layout to each aircraft by hand, helped by ranked suggestions. Any airline's layout may be assigned to any aircraft; a mismatch is flagged, never refused.
-- The seat drawing is schematic and says so. It's readable without a pointer, has a list equivalent, and stays legible in both themes.
+- The seat drawing is schematic and says so. It's readable without a pointer, has a list equivalent, and stays legible in both themes. A layout stored without seat positions has no drawing; its seats and passengers are still listed.
 
 ## Baggage
 
