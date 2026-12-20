@@ -109,7 +109,8 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
 | Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Search every airport by name, city or code. Your current flight's airports, or between flights your next flight's, alternates included, come first, each drawn with its runways. Then the airports you pin, which also sit in the sidebar and stay pinned in the browser you pinned them in, not across devices. Then the ten airports nearest you: from the airport you're at, or in the air from your aircraft | Live | Airports |
-| Airports from imports | Airports in your plan are created automatically | Live | Airports |
+| Airports from imports | Airports in your plan are created automatically, and their runways, terminals, stands and gates follow from OpenStreetMap in the background | Live | Airports |
+| Airport from an IATA code | Operations type an IATA code and get the airport, its runways, terminals, stands, gates and boundary read from OpenStreetMap in the background, and see when that read fails | Live | Airports |
 | OpenStreetMap upgrade | Operations review and apply airport data from OSM | Live | Airports |
 | Data quality grades | Find the airports that still need work | Live | Airports |
 | Suggest a correction | Propose a fix to an airport, stand, gate, terminal or runway | Live | Airports |
