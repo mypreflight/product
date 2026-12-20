@@ -37,7 +37,7 @@ Last reviewed: 2026-12-20
 - No warnings for now when what GSX reports disagrees with the flight. GSX is too unreliable for a warning to help.
 - The airline issues the loadsheet and the pilot confirms or corrects it. At finish-boarding the pilot accepts Operations' latest loadsheet as the final one or edits it. The weights a pilot planned survive: regenerating the passenger manifest never changes the loadsheet's figures, and a plan with more passengers than seats keeps its weights while the passenger list stops at the seats. Such a loadsheet isn't accepted as the final one, though: the pilot edits it, because accepting marks Operations' revision as the final exactly as it was issued.
 - Loadsheets are loosely modelled on Lufthansa's. There's no industry standard; Lufthansa itself uses about five formats across its systems. Airline-specific layouts (the way SimBrief offers LIDO-style per-airline flight plans) would need format input and are low value for now.
-- **Open:** confirm AeroLOPA's licence terms for our use, and get access to seat positions. As of November 2026 AeroLOPA no longer publishes them openly, so a layout we haven't stored yet can't be shown.
+- **Open:** confirm AeroLOPA's licence terms for our use, and get access to seat positions. As of November 2026 AeroLOPA no longer publishes them openly, so a layout we haven't stored yet can't be drawn, though its passengers are still seated and listed.
 
 ## Aircraft and airframe continuity
 
