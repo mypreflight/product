@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-20
+Last reviewed: 2026-12-21
 
 ## SimBrief import and briefing
 
@@ -20,6 +20,14 @@ Last reviewed: 2026-12-20
 - The ETOPS briefing shows each diversion airport's forecast and the window it must be usable for, but never judges it usable. SimBrief prints the planning minima only in the plan's text, so a forecast shown as approval would give false confidence.
 - The ETOPS plan, the North Atlantic tracks and the planned route are frozen at import, and change only when the flight accepts a newer SimBrief plan. Tracks are reissued through the night, and a crew comparing the briefing with today's picture needs it to still say what the flight was planned against.
 - A flight that follows a track's waypoints without being cleared on the track is never shown as on the track. The route it follows and the clearance it holds are different things.
+
+## Dispatch
+
+- Operations release every flight they plan to one captain, and only that pilot can check in. Until December 2026 any pilot could take a released flight; Oskar: "right now any pilot can catch it, and I want to change it". Operations find the captain by license ID or by the email address they sign in with, and only a pilot can captain a flight.
+- Operations can give a flight to another pilot until it's checked in. After that the captain is fixed.
+- A flight released before captains were named has none, and nobody can check in to it until Operations assign one. Nothing picks a captain for it.
+- A released flight is attached to a rotation leg only when its captain is the rotation's pilot. A flight attached before it's released and then released to someone else isn't caught, because flights don't know their rotations.
+- A pilot's next scheduled flight is the earliest flight released to them, in a rotation or not.
 
 ## Passengers and cargo
 

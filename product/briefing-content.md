@@ -16,7 +16,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 - With no preliminary loadsheet to accept, the pilot has to fill in the final one.
 - Either way, finishing boarding takes three steps, and the pilot crosschecks each before moving on: the payload, the final fuel and the notification to captain. After Accept the figures in them are shown as issued and can't be changed; after Edit they can.
 - The fuel card in the briefing, in the flight's history and on Operations' loadsheet page names who issued the final: Operations or the pilot.
-- A flight can't be marked ready (released to the crew) without a preliminary loadsheet, because a flight is released against the load it's planned to carry.
+- A flight can't be marked ready (released to its captain) without a preliminary loadsheet, because a flight is released against the load it's planned to carry.
 - Operations can change every figure of the loadsheet until the pilot finishes boarding, before and after the flight is released and the pilot checks in: crew, passengers and their cabin split, cargo, payload, zero fuel weight and the fuel breakdown. Each change is a new revision. Once the final exists, it carries the load and Operations can no longer change it.
 - Limits enforced on every loadsheet:
 

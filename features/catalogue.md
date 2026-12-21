@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-20
+Last reviewed: 2026-12-21
 
 ## How to read this
 
@@ -54,6 +54,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
+| Release to a captain | Operations release each flight to the pilot who flies it, found by license ID or email, and can give it to another pilot until check-in. Only that captain can check in, and it's their next scheduled flight | Live | Dispatch |
 | Flight progress | Check in, board, off-block, takeoff, landing, on-block, close | Live | Flight lifecycle |
 | Automatic off-block | Detected from ground speed above 3 kt | Live | Flight lifecycle |
 | Automatic takeoff | Detected when you leave the departure airport's boundary | Live | Flight lifecycle |
