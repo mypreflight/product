@@ -208,7 +208,7 @@ A pilot often plans again in SimBrief after importing: a corrected departure tim
 
 ## OFP and runway analysis
 
-- Both are SimBrief's own text, kept as SimBrief laid it out, column for column, and sized to fill the briefing panel's width. Only a line wider than SimBrief's usual width scrolls sideways.
+- Both are SimBrief's own text, kept as SimBrief laid it out, column for column, and sized to fit the width they are shown in: the briefing panel, a finished flight's Documents view and Operations' page for the flight, whether the side menu's panel is open or hidden. On a wide page the text stops growing at about the size it has in the briefing panel. Only a line wider than SimBrief's usual width scrolls sideways.
 - Each opens with its name, Operational flight plan or Takeoff and landing report, and the release or report number and the time SimBrief issued it, where the text states them.
 - Download PDF saves SimBrief's own PDF of the plan, under SimBrief's file name, not a copy the app makes. SimBrief keeps it only for a while, and the app says so when it's gone. The runway analysis has no PDF of its own: SimBrief's OFP PDF carries it, so it offers the same one.
 
