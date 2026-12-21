@@ -2,7 +2,7 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-21
 
 ## Name and idea
 
@@ -18,6 +18,19 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 
 - It sends positions only under the callsign of the pilot's current flight, and with no current flight it sends nothing. The callsign set on the aircraft in the sim is ignored.
 - A pilot flying outside MyPreflight can type a callsign by hand: two to twelve letters, digits or hyphens.
+
+### Takeoff and landing recording
+
+For the debrief, the Transponder also records each takeoff and landing in detail. The debrief itself isn't built yet; this collects what it will show.
+
+- It records while the aircraft is on a runway or rolling faster than 40 knots, or flying less than 5,000 ft above the ground. That covers lining up, the takeoff roll and the climb to about 15 NM, and the approach from about 15 NM to the runway exit. Go-arounds, bounces and touch-and-goes fall inside it.
+- It reads the sim ten times a second below 200 ft and on the ground above 40 knots, and once a second otherwise: position, true altitude, height above the ground, airspeed, ground speed, vertical speed, pitch, bank, heading, G, the gear and flap handles, and whether the aircraft is on a runway.
+- It also sends the values the sim records at each touchdown, such as the sink rate and pitch, and notes the sim rate and slew mode, so a landing flown sped up or slewed can be told apart.
+- It records only for the pilot's current flight while it's transmitting, from check-in until the flight is closed. There's no setting: every pilot's flights are recorded, like their positions.
+- It sends what it recorded every 30 seconds.
+- The recording is kept as the sim gave it. MyPreflight works out the takeoff and the landing from it, so a better analysis later applies to flights already flown.
+- Only the flight's captain can see the recording.
+- **Open:** whether the debrief rates a landing or a flare, as some trackers do ("flare quality: good"). Decided when the debrief is designed. Nothing is judged on data we can't trust.
 
 ## Footprint
 
@@ -38,13 +51,15 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 - Only a pilot account can sign the Transponder in. A browser signed in to an Operations or admin account can't approve or decline the code; it offers to sign out, and signing back in as the pilot returns to the same code.
 - A code lasts 10 minutes and works once.
 - A Transponder sign-in lasts 90 days from its last use, so a pilot who flies regularly approves it once.
-- The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, report boarding and deboarding, the other turnaround services and the stand GSX has the aircraft parked at, and report its own status. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
+- The Transponder can do only what it needs: read the pilot, their flight, the Discord presence and the GSX switches, report boarding and deboarding, the other turnaround services and the stand GSX has the aircraft parked at, record its takeoffs and landings, and report its own status. Everything else is refused, from account settings to approving another device. Only the Transponder can report a step as coming from GSX.
 - Pilots see each signed-in Transponder, named after its computer, on their account page and can sign it out there.
 - The pilot can't sign out on the Transponder while it is transmitting, so a flight in progress can't lose its tracking. Signing out ends the session on MyPreflight too. If MyPreflight can't be reached, the computer forgets the session anyway.
 
 ## Offline behaviour
 
 No buffering, by design. If the internet drops, streaming resumes when it's back and missed positions aren't backfilled. MSFS 2024 can't be flown offline anyway, so the extra logic isn't worth it.
+
+The takeoff and landing recording is the one exception: the Transponder holds about the last 20 minutes of it while MyPreflight can't be reached and sends it once the connection is back, because a landing can't be flown again. Nothing is kept once the Transponder closes.
 
 ## Updates
 
