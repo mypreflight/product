@@ -59,7 +59,7 @@ For the debrief, the Transponder also records each takeoff and landing in detail
 
 No buffering, by design. If the internet drops, streaming resumes when it's back and missed positions aren't backfilled. MSFS 2024 can't be flown offline anyway, so the extra logic isn't worth it.
 
-The takeoff and landing recording is the one exception: the Transponder holds up to 20 minutes of it while MyPreflight can't be reached and sends it once the connection is back, because a landing can't be flown again. Nothing is kept once the Transponder closes.
+The takeoff and landing recording is the one exception: the Transponder holds about the last 20 minutes of it while MyPreflight can't be reached and sends it once the connection is back, because a landing can't be flown again. Nothing is kept once the Transponder closes.
 
 ## Updates
 
