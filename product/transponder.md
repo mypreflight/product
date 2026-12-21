@@ -23,8 +23,8 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 
 For the debrief, the Transponder also records each takeoff and landing in detail. The debrief itself isn't built yet; this collects what it will show.
 
-- It records while the aircraft is on a runway, or flying less than 5,000 ft above the ground. That covers lining up, the takeoff roll and the climb to about 15 NM, and the approach from about 15 NM to the runway exit. Go-arounds, bounces and touch-and-goes fall inside it.
-- It reads the sim ten times a second below 200 ft and on the runway above 40 knots, and once a second otherwise: position, true altitude, height above the ground, airspeed, ground speed, vertical speed, pitch, bank, heading, G, the gear and flap handles, and whether the aircraft is on a runway.
+- It records while the aircraft is on a runway or rolling faster than 40 knots, or flying less than 5,000 ft above the ground. That covers lining up, the takeoff roll and the climb to about 15 NM, and the approach from about 15 NM to the runway exit. Go-arounds, bounces and touch-and-goes fall inside it.
+- It reads the sim ten times a second below 200 ft and on the ground above 40 knots, and once a second otherwise: position, true altitude, height above the ground, airspeed, ground speed, vertical speed, pitch, bank, heading, G, the gear and flap handles, and whether the aircraft is on a runway.
 - It also sends the values the sim records at each touchdown, such as the sink rate and pitch, and notes the sim rate and slew mode, so a landing flown sped up or slewed can be told apart.
 - It records only for the pilot's current flight while it's transmitting, from check-in until the flight is closed. There's no setting: every pilot's flights are recorded, like their positions.
 - It sends what it recorded every 30 seconds.
