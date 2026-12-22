@@ -74,7 +74,7 @@ Last reviewed: 2026-12-21
 
 ## Weather and NOTAMs
 
-- METAR and TAF are translated deterministically into plain language and icons (temperature, pressure and so on), with a toggle to the raw text.
+- METAR and TAF are translated deterministically into plain language and icons (temperature, pressure and so on), with the raw report always shown with the reading.
 - NOTAMs are imported raw (formatted from the SimBrief OFP) at import time only, so they can be 6 to 8 hours old when the flight arrives.
 - Plain-language NOTAM translation is wanted: "RWY 14 CLSD" becomes "Runway 14 is closed". NOTAMs are free-form human shorthand, so deterministic rules can't cover them all; it needs AI and would be a paid add-on because of token cost. It's core to what pilots brief, so its priority may rise.
 - No free NOTAM API has been found. The FAA NOTAM API is US-centric and limited for Europe.
