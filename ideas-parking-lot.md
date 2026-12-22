@@ -21,6 +21,7 @@ Every item in this section is labelled **Idea**.
 - "Don't know SimBrief?" pop-up pointing to tutorials.
 - Plain-language NOTAM translation as a paid add-on.
 - Show what the ATIS and NOTAMs say on the airport map, starting with a closed runway drawn in red. It's red whenever the closure is in force, whether or not the pilot plans to use the runway then. Wanted soon (December 2026). ATIS and NOTAMs are the two most important kinds of message in the briefing.
+- Closed taxiways on the airport map. Not now (December 2026): it needs taxiway shapes, which could be brought in from OpenStreetMap some day.
 - ATIS notices in plain language from fixed templates, such as "Runway 18L is closed". A small AI model would only pick the template and its details, never write the text.
 - Collect fuel-burn data now to detect per-aircraft bias later (e.g. the iniBuilds A350 burning about 1% more than its SimBrief profile) and suggest extra fuel next time. Share aggregated insights with SimBrief or add-on developers such as iniBuilds, to build relationships.
 - Commercial aircraft-registration APIs (e.g. JetPhotos). Heavy work and agreements; not soon.
@@ -136,7 +137,7 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
   - Draw a closure that doesn't apply to everyone, such as one for part of the runway or for large aircraft only, as a caution rather than in red.
   - Add ATIS closures next. The ATIS says what is closed now, while NOTAMs can be hours old, so where the two disagree show both and say so.
   - Always show the ATIS or NOTAM text behind a coloured runway.
-- ATIS notices: start with closed runways, closed taxiways, landing aids or lights out of service, and windshear. Leave out birds, which most US ATIS mention. Show a notice only when the words it came from are in the ATIS.
+- ATIS notices: start with closed runways, landing aids or lights out of service, and windshear. Leave out birds, which most US ATIS mention. Show a notice only when the words it came from are in the ATIS.
 - SIDs: on a runway change show a dashed direct line; after takeoff the real track replaces the planned SID; build a library of runway and SID pairs from imports, expiring per AIRAC.
 - Bring in FAA CIFP once per AIRAC cycle, the same way airport data is refreshed.
 - The SimBrief navlog may include SID and STAR fixes with coordinates; check before building a procedure database.
