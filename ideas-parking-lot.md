@@ -20,7 +20,7 @@ Every item in this section is labelled **Idea**.
 - OFP reading help: hover tooltips for OFP abbreviations, plus docs on reading a SimBrief OFP (the first 2 or 3 pages matter most). Doubles as marketing.
 - "Don't know SimBrief?" pop-up pointing to tutorials.
 - Plain-language NOTAM translation as a paid add-on.
-- Show what the ATIS and NOTAMs say on the airport map, starting with a closed runway drawn in red. Wanted soon (December 2026). ATIS and NOTAMs are the two most important kinds of message in the briefing.
+- Show what the ATIS and NOTAMs say on the airport map, starting with a closed runway drawn in red. It's red whenever the closure is in force, whether or not the pilot plans to use the runway then. Wanted soon (December 2026). ATIS and NOTAMs are the two most important kinds of message in the briefing.
 - ATIS notices in plain language from fixed templates, such as "Runway 18L is closed". A small AI model would only pick the template and its details, never write the text.
 - Collect fuel-burn data now to detect per-aircraft bias later (e.g. the iniBuilds A350 burning about 1% more than its SimBrief profile) and suggest extra fuel next time. Share aggregated insights with SimBrief or add-on developers such as iniBuilds, to build relationships.
 - Commercial aircraft-registration APIs (e.g. JetPhotos). Heavy work and agreements; not soon.
@@ -131,7 +131,8 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 - NOTAM translation as the first post-launch feature, translating each NOTAM only once, with rules for the common patterns before any AI call.
 - Closed runways on the map:
   - Start with NOTAMs, without AI. A NOTAM carries a standard code for what it's about, and one of them means "runway closed". Fixed rules can read which runway from the text.
-  - Follow the NOTAM's hours. Many closures cover only some hours of the day within a period of days or weeks, so a runway is red only if it's closed when the pilot plans to use it.
+  - Follow the NOTAM's hours. Many closures cover only some hours of the day within a period of days or weeks, so the runway turns red and back with those hours, not for the whole period.
+  - Say when a closure that hasn't started yet will begin, so a pilot briefing early sees it coming.
   - Draw a closure that doesn't apply to everyone, such as one for part of the runway or for large aircraft only, as a caution rather than in red.
   - Add ATIS closures next. The ATIS says what is closed now, while NOTAMs can be hours old, so where the two disagree show both and say so.
   - Always show the ATIS or NOTAM text behind a coloured runway.
