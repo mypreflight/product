@@ -35,7 +35,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Cargo manifest | Shipments with waybills, origins and onward connections | Live | Passengers and cargo |
 | Origin-aware cargo | Tulips from Amsterdam, salmon from Keflavik, in season, weighted towards what the destination wants; big pieces only go where they fit | Live | Passengers and cargo |
 | Cargo in the hold | Containers and pallets drawn in the aircraft's real hold | Live | Passengers and cargo |
-| Cold chain | Will the salmon stay cold? Risk with a plain-language reason, on the loadsheet beside the load in each compartment | Live | Passengers and cargo |
+| Cold chain | Will the salmon stay cold? Risk with a plain-language reason, on the loadsheet under the load in each compartment | Live | Passengers and cargo |
 | NOTOC | Notification to captain as the real form carries it: header, dangerous goods with drills, special load, special category passengers and certification; download it as the paper form in PDF | Live | Passengers and cargo |
 | Baggage | Bags derived from the payload, loaded with the cargo | Live | Passengers and cargo |
 | Crew roster | First officer, purser and cabin crew from SimBrief | Live | SimBrief import |

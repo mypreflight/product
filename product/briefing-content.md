@@ -2,7 +2,7 @@
 
 What the briefing contains today and the rules it follows.
 
-Last reviewed: 2026-12-15
+Last reviewed: 2026-12-23
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -131,7 +131,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Exposure is computed across the whole journey: build-up, flight, connection and onward flight. The ambient temperature at an exposed airport counts where it's known.
 - The result is a risk level with a plain-language explanation of why.
 - **Advisory only.** It never blocks loading, a loadsheet, release or boarding.
-- Shown on the loadsheet, beside the load in each compartment, for the stage the loadsheet switch shows. Not on the NOTOC, which carries only what the paper form carries.
+- Shown on the loadsheet, under the load in each compartment, for the stage the loadsheet switch shows. The loadsheet lists only the shipments at elevated or high risk and counts the rest, and the pilot can open the full list. Not on the NOTOC, which carries only what the paper form carries.
 
 ## Notification to captain (NOTOC)
 
