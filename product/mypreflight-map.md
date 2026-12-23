@@ -177,6 +177,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 - **Apron:** a pale blue-grey area with a grey band and a thin dark edge around it, as on a printed chart. The band is 8 m and at most 6 px, the edge at most 1.6 px.
 - **Apron name:** capitals, bold 15 px, only a few tints lighter than the apron and with no glow, so it is there when looked for and invisible otherwise. It shows only where it fits clear of taxiways and buildings.
 - **Terminals:** solid steel blue. Names show only close up, slide to stay clear of gates, and never overlap each other.
+- **A terminal building no aircraft parks at** is still drawn, like any other terminal, so the map has no hole between the piers. With a name it is one of the airport's terminals, such as Vienna's Terminals 1 and 2, whose aircraft all park at the piers. Without one it is only a building: no name on the map, no place in the list of terminals, and the Terminals switch hides it with the rest.
 - **Hangars, cargo buildings and fire stations** are drawn in a stronger blue, every other airport building in a paler one. Only fire stations are named. Hangars and cargo buildings carry no label.
 - **Control tower:** a small tower symbol.
 - **Windsock:** a small striped windsock at its real place, growing slightly as the map zooms in.
@@ -319,7 +320,8 @@ What to know when reading it:
 - **ILS identifiers and frequencies** are missing at Frankfurt, so its barb shows the course only.
 - **Construction** can be out of date. Hong Kong's taxiways under construction carry opening dates in 2023 and 2024, so some may be open.
 - **Renamed taxiways:** real letters can differ from an older simulator scenery. Warsaw's S is now S1, for example.
-- **Terminals** can be missing from our own records although OpenStreetMap has them: at Frankfurt Terminal 3, piers D and E of Terminal 2 and the Lufthansa First Class Terminal, and one at Hong Kong.
+- **Terminals** can be missing from our own records although OpenStreetMap has them: at Frankfurt Terminal 3, piers D and E of Terminal 2 and the Lufthansa First Class Terminal, one at Hong Kong, and Terminals 1 and 2 at Vienna. One cause was that a terminal with no stand or gate of its own was left out. That is no longer so, and importing the airport again brings those in.
+- **Named halls count as terminals.** Philadelphia marks its baggage claim and ticketing halls as terminals, so they are listed as such unless Operations leave them out of the import.
 
 ### Importing and correcting it
 
