@@ -157,7 +157,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 - **Who gives way:** a stand number gives way to gates, apron names and terminal names.
 - **Jet bridges:** the fixed walkway in grey-blue, the movable arm paler and 4 m wide, with a wider cab at the aircraft's end, 6 by 4.5 m. All with a thin dark edge.
 
-- **The pilot's own stand** is the indigo pin of Airport chart, with DEP or ARR beside its number.
+- **The pilot's own stand** is the indigo pin of Airport chart, with DEP or ARR beside its number. It goes when the taxiways go, so a map zoomed far out shows only the runways.
 
 ## Aprons, terminals and buildings
 
