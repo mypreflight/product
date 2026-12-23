@@ -72,7 +72,8 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Stand from GSX | With the GSX integration on, an empty stand fills itself from the one GSX has you parked at | Live | Transponder |
 | Transponder updates | One key saves the new version to Downloads, checksum verified | Live | Transponder |
 | Transponder simple view | One key cuts the Transponder's window down to callsign, squawk, mode and tail, and it opens that way next time | Live | Transponder |
-| Takeoff and landing recording | The Transponder records each takeoff and landing ten times a second, on the runway and below 5,000 ft, and MyPreflight keeps it for the flight's debrief | Live | Transponder |
+| Takeoff and landing recording | The Transponder records each takeoff and landing about eight times a second near the ground, on the runway and below 5,000 ft, and MyPreflight keeps it for the flight's debrief | Live | Transponder |
+| Debrief | See how you flew the takeoff and the landing, together on one page: the runway with your path, lift-off or touchdown point and exit, the speed at lift-off or the sink rate at touchdown, and the rotation, climb, approach and flare as charts you can zoom. Only you, the captain, can see it | Live | Transponder |
 | Live map tracking | Your aircraft moving on the map with live telemetry | Live | Tracking, maps and flight pages |
 | Vertical profile | Your altitude and ground speed over time against the planned altitude, under the Tracking view's map as you fly and on every finished flight. Point at a moment to put the aircraft there on the map, and zoom in on any part of the flight, down to five minutes | Live | Tracking, maps and flight pages |
 | Globe maps | Every route map on a round earth or flat, your choice per map | Live | Tracking, maps and flight pages |
@@ -172,7 +173,7 @@ None of these is built. Don't advertise them.
 | Web Push notifications | `../product/decisions.md` → Flight monitoring alerts |
 | MSFS 2020 support in the Transponder (it reads MSFS 2024 only) | `../product/overview.md` |
 | Transponder download page | `../product/transponder.md` |
-| Debrief: the takeoff and landing analysis drawn from the recording | `../product/transponder.md` → Takeoff and landing recording |
+| A rating of the landing or the flare in the debrief | `../product/transponder.md` → Debrief |
 | Public pilot profiles, following, view counts | `../product/decisions.md` → Social |
 | In-app "What's new" | `../product/brand/marketing.md` |
 | "For flight simulation use only" label in the app | `../product/overview.md` → Hard lines |
