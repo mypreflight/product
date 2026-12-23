@@ -296,11 +296,13 @@ What to know when reading it:
 
 ### Importing and correcting it
 
-- All of it is imported from OpenStreetMap, like the airports themselves.
+- All of it is imported from OpenStreetMap, like the airports themselves. A new airport gets it in the background, after its runways, terminals, stands and gates; for an airport we already hold, Operations start the read.
+- Nobody reviews it: a read replaces everything stored for the airport before it, and a read that fails leaves it as it was. Runways, terminals, stands and gates keep the review they have.
+- What Operations correct by hand is kept apart from what was imported, so reading OpenStreetMap again never overwrites it.
 - Operations get a panel for the new elements and can always correct them by hand, moving them included.
 - It has to be stored compactly, because it is several times what an airport holds today.
 
-**Open:** what happens to an element Operations moved when OpenStreetMap is read again.
+**Open:** what happens to a correction whose element OpenStreetMap has since moved or removed.
 
 ### Our own records to correct first
 
