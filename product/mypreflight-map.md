@@ -299,10 +299,13 @@ What to know when reading it:
 - All of it is imported from OpenStreetMap, like the airports themselves. A new airport gets it in the background, after its runways, terminals, stands and gates; for an airport we already hold, Operations start the read.
 - Nobody reviews it: a read replaces everything stored for the airport before it, and a read that fails leaves it as it was. Runways, terminals, stands and gates keep the review they have.
 - What Operations correct by hand is kept apart from what was imported, so reading OpenStreetMap again never overwrites it.
-- Operations get a panel for the new elements and can always correct them by hand, moving them included.
+- Operations have a panel for the new elements, the Ground detail tab on the airport's page. Any element can be picked on the map or from a list, moved as a whole, and saved. A corner of a line or an outline can't be moved on its own yet.
+- A moved element says how far it is from OpenStreetMap's position, who moved it and when, and can be put back at any time.
+- The panel marks an element OpenStreetMap has redrawn since it was moved, and one it no longer holds. Until decided otherwise, the first stays where it was put, and the correction of the second is kept but moves nothing.
+- Operations start the read from the same panel, for an airport that has no ground detail yet or to refresh it.
 - It has to be stored compactly, because it is several times what an airport holds today.
 
-**Open:** what happens to a correction whose element OpenStreetMap has since moved or removed.
+**Open:** whether a correction whose element OpenStreetMap has since redrawn or removed should go on its own. Nothing removes one today but Operations.
 
 ### Our own records to correct first
 
