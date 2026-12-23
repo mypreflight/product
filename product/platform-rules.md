@@ -2,7 +2,7 @@
 
 The rules the built platform follows outside the briefing: roles, the flight's states, automatic detection, delays, data review, Discord, accounts and collectibles.
 
-Last reviewed: 2026-12-21
+Last reviewed: 2026-12-23
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -158,10 +158,13 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - Operations upgrade an airport from OpenStreetMap: they pull a proposal, review one change per record, and apply only what they select. A removed record is deleted only when selected. The read runs in the background and carries on with the dialog closed: it can take a few minutes, and while OpenStreetMap can't be reached it is read up to three times in all. A pull is held for an hour, so reopening the dialog in that time goes straight to its review.
 - The same pull brings the ground detail [MyPreflight Map](mypreflight-map.md) draws (taxiways, holding points, aprons and the rest). In the review it is one change for the whole airport, already selected, and it replaces what was stored, except that an element moved by hand stays where it was put. When only the ground detail can't be read, the rest can still be applied. Applying the ground detail alone neither grades the airport Flagship nor clears a failed import.
 - A runway's position is the start of its pavement, and a displaced threshold is the distance from there to where landings begin. OpenStreetMap's displaced thresholds are proposed like any other runway change.
+- A runway OpenStreetMap has no width for is imported all the same, without one, and Operations can fill it in. A length OpenStreetMap doesn't have is measured along the runway it draws. Neither gap ever replaces a width or length we already hold.
 - What enrichment never overwrites:
   - A runway's magnetic heading and lighting.
   - A curated value, when OpenStreetMap reports an unknown surface, a remote stand, no displaced threshold or no gate-to-stand link.
   - A terminal's name, taxi time, operators and notes; these are written only when the terminal is created.
+- Operations see the history of an airport's data on its page, before the runways: every edit, accepted proposal and import, latest first, with who made it, what it changed and, for an import, the version of the importer that read OpenStreetMap. An import that failed or found nothing new is listed too. A removed record stays in the history under its name. The history starts in December 2026; earlier changes aren't in it, and neither are weather and NOTAMs.
+- An airport carries one date for its data, the last time anything in it changed. An import that changed nothing doesn't move it.
 - Grades are Low, High and Flagship. The grade is an editorial call by Operations, never worked out from the data an airport holds. The one exception: an OpenStreetMap upgrade that Operations review and apply, and that changes at least one record, grades the airport Flagship. Operations can change the grade again afterwards. The background import of a new airport and an accepted correction leave the grade as it was.
 - Operations' airport list opens on the Low-grade airports on every continent, which is the enrichment backlog, and shows how many airports hold each grade. A search looks through every airport whatever grade is picked, so an airport is never hidden because it's already done.
 

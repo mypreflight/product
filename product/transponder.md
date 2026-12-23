@@ -2,7 +2,7 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-12-21
+Last reviewed: 2026-12-23
 
 ## Name and idea
 
@@ -21,16 +21,27 @@ The same kinds of fields a real transponder sends: position, ground speed, verti
 
 ### Takeoff and landing recording
 
-For the debrief, the Transponder also records each takeoff and landing in detail. The debrief itself isn't built yet; this collects what it will show.
+For the debrief, the Transponder also records each takeoff and landing in detail.
 
 - It records while the aircraft is on a runway or rolling faster than 40 knots, or flying less than 5,000 ft above the ground. That covers lining up, the takeoff roll and the climb to about 15 NM, and the approach from about 15 NM to the runway exit. Go-arounds, bounces and touch-and-goes fall inside it.
-- It reads the sim ten times a second below 200 ft and on the ground above 40 knots, and once a second otherwise: position, true altitude, height above the ground, airspeed, ground speed, vertical speed, pitch, bank, heading, G, the gear and flap handles, and whether the aircraft is on a runway.
+- It reads the sim about eight times a second below 200 ft and on the ground above 40 knots, and once a second otherwise: position, true altitude, height above the ground, airspeed, ground speed, vertical speed, pitch, bank, heading, G, the gear and flap handles, and whether the aircraft is on a runway.
 - It also sends the values the sim records at each touchdown, such as the sink rate and pitch, and notes the sim rate and slew mode, so a landing flown sped up or slewed can be told apart.
 - It records only for the pilot's current flight while it's transmitting, from check-in until the flight is closed. There's no setting: every pilot's flights are recorded, like their positions.
 - It sends what it recorded every 30 seconds.
 - The recording is kept as the sim gave it. MyPreflight works out the takeoff and the landing from it, so a better analysis later applies to flights already flown.
 - Only the flight's captain can see the recording.
-- **Open:** whether the debrief rates a landing or a flare, as some trackers do ("flare quality: good"). Decided when the debrief is designed. Nothing is judged on data we can't trust.
+
+### Debrief
+
+The Debrief page shows the captain how they flew the takeoff and the landing, drawn from the recording. It sits under Tracking in the flight's menu, where it opens at takeoff, and as a view of its own on a finished flight.
+
+- The takeoff shows the runway with the path over it, the lift-off point, the roll and its share of the runway, the speed at lift-off, the rotation and the climb.
+- The landing shows where the aircraft touched down, the rollout and the exit it took, the sink rate at touchdown, the approach and the flare.
+- The approach is drawn beside a 3° path and the localiser's full scale, so the pilot can compare. It is not a verdict.
+- The sink rate is the sim's own touchdown value, or worked out from the altitude when there is none. The sim's vertical speed isn't used for it, because it trails behind what the aircraft is doing.
+- The taxiways and the exit show only at airports whose ground detail we hold. Elsewhere the runway is drawn alone.
+- A flight with no recording says so and draws nothing in its place.
+- **Open:** whether the debrief rates a landing or a flare, as some trackers do ("flare quality: good"). Today it rates nothing. Nothing is judged on data we can't trust.
 
 ## Footprint
 
