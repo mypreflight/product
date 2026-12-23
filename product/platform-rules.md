@@ -163,6 +163,8 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
   - A runway's magnetic heading and lighting.
   - A curated value, when OpenStreetMap reports an unknown surface, a remote stand, no displaced threshold or no gate-to-stand link.
   - A terminal's name, taxi time, operators and notes; these are written only when the terminal is created.
+- Operations see the history of an airport's data on its page, before the runways: every edit, accepted proposal and import, latest first, with who made it, what it changed and, for an import, the version of the importer that read OpenStreetMap. An import that failed or found nothing new is listed too. A removed record stays in the history under its name. The history starts in December 2026; earlier changes aren't in it, and neither are weather and NOTAMs.
+- An airport carries one date for its data, the last time anything in it changed. An import that changed nothing doesn't move it.
 - Grades are Low, High and Flagship. The grade is an editorial call by Operations, never worked out from the data an airport holds. The one exception: an OpenStreetMap upgrade that Operations review and apply, and that changes at least one record, grades the airport Flagship. Operations can change the grade again afterwards. The background import of a new airport and an accepted correction leave the grade as it was.
 - Operations' airport list opens on the Low-grade airports on every continent, which is the enrichment backlog, and shows how many airports hold each grade. A search looks through every airport whatever grade is picked, so an airport is never hidden because it's already done.
 
