@@ -4,7 +4,7 @@ The airport map a pilot uses to find their way on the ground in the simulator: w
 
 Last reviewed: 2026-12-23
 
-**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, and on Tracking when the pilot chooses it. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
+**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Tracking when the pilot chooses it, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
 ## What it is for
 
@@ -31,7 +31,20 @@ Last reviewed: 2026-12-23
 - **The runway picker:** the oval at a runway's end picks it. The runway picked is tinted as the flight's own and its oval turns indigo.
 - **Operations' airport pages:** beside the runways, terminals, stands, gates and NOTAMs.
 - **Tracking,** as Professional.
+- **MyPreflight Maps,** at maps.mypreflight.io: the map on its own, open to anyone. See below.
 - There is no second, plainer airport chart. Until the airport is ready to draw, the map shows none of it. An airport without imported ground detail is drawn the same way from its runways, terminals, stands and gates; Tracking shows only its name.
+
+## MyPreflight Maps
+
+A public site at maps.mypreflight.io whose only job is to show an airport on MyPreflight Map. It has no accounts, no flights and nothing to edit.
+
+- **One full-screen map** with one panel over it. It opens on every airport we hold; picking one draws it. Each airport has its own link, such as maps.mypreflight.io/EPWA, and the IATA code works too.
+- **The best-drawn airports come first.** The list has two groups: airports with taxiways, then those whose taxiways aren't in yet. On the map the first have a filled dot. This goes by what we have imported, not by the grade Operations give an airport: many airports graded Flagship have no taxiways yet.
+- **The others stay on it,** drawn from their runways, terminals, stands and gates, with a line saying the taxiways aren't in yet.
+- **The list follows the map:** it holds the airports in view. A search by name, city, country or code covers all of them.
+- **Switches** for runways, terminals, stands and gates, each with how many the airport has. Gates start switched off, which leaves stand numbers more room.
+- It shows no runway in use and no closure, because it reads neither the ATIS nor the NOTAMs.
+- It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only.
 
 ## Zoom
 
