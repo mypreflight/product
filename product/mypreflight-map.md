@@ -92,7 +92,7 @@ Three rules follow from this order:
 
 ## Runways
 
-- Real length, width and direction, as asphalt with white paint: threshold bars, touchdown zone, aiming point, centreline. A runway's painted start is its threshold, so a displaced threshold shows the pavement before it with yellow chevrons. Grass and gravel runways carry no paint.
+- Real length, width and direction, as asphalt with white paint: threshold bars, touchdown zone, aiming point, centreline. A runway whose width nobody knows is drawn 45 m wide. A runway's painted start is its threshold, so a displaced threshold shows the pavement before it with yellow chevrons. Grass and gravel runways carry no paint.
 - **Painted numbers** sit where they really are and read from the approach. They are bold: 27 m tall, 12 m wide, painted 4.2 m thick, starting 48 m from the threshold, and smaller on a runway narrower than 45 m. L, C or R sits between the threshold bars and the number. The centreline starts beyond the number.
 - **Threshold bars** start 6 m in and are 30 m long. **Touchdown bars** are 22.5 m long, in groups of three, two, two, one and one, at 152, 457, 610, 762 and 914 m. The **aiming point** is 45 m long, 311 m from the threshold, on runways of 1,200 m and more.
 - The designator oval with the course at each runway end and the length in metres and feet follow Airport chart in [the design rules](brand/design-rules.md). The length never covers a painted number.
