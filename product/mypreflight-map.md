@@ -282,14 +282,6 @@ Everything on the map comes from OpenStreetMap, attributed. How well an airport 
 | Localizers, glideslopes | 2, 2 | 8, 8 | 6, 6 |
 | VORs | 1 VOR/DME | 1 VORTAC | 1 VOR/DME |
 
-### Importing and correcting it
-
-- All of it is imported from OpenStreetMap, like the airports themselves.
-- Operations get a panel for the new elements and can always correct them by hand, moving them included.
-- It has to be stored compactly, because it is several times what an airport holds today.
-
-**Open:** what happens to an element Operations moved when OpenStreetMap is read again.
-
 What to know when reading it:
 
 - **Use fresh data.** An outdated copy of OpenStreetMap missed about 100 Frankfurt taxiway pieces around Terminal 3.
@@ -301,6 +293,14 @@ What to know when reading it:
 - **Construction** can be out of date. Hong Kong's taxiways under construction carry opening dates in 2023 and 2024, so some may be open.
 - **Renamed taxiways:** real letters can differ from an older simulator scenery. Warsaw's S is now S1, for example.
 - **Terminals** can be missing from our own records although OpenStreetMap has them: at Frankfurt Terminal 3, piers D and E of Terminal 2 and the Lufthansa First Class Terminal, and one at Hong Kong.
+
+### Importing and correcting it
+
+- All of it is imported from OpenStreetMap, like the airports themselves.
+- Operations get a panel for the new elements and can always correct them by hand, moving them included.
+- It has to be stored compactly, because it is several times what an airport holds today.
+
+**Open:** what happens to an element Operations moved when OpenStreetMap is read again.
 
 ### Our own records to correct first
 
