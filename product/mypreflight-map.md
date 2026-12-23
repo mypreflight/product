@@ -303,6 +303,9 @@ What to know when reading it:
 - A moved element says how far it is from OpenStreetMap's position, who moved it and when, and can be put back at any time.
 - The panel marks an element OpenStreetMap has redrawn since it was moved, and one it no longer holds. Until decided otherwise, the first stays where it was put, and the correction of the second is kept but moves nothing.
 - Operations start the read from the same panel, for an airport that has no ground detail yet or to refresh it.
+- The pilot gets the whole airport in one go, each element where Operations put it, otherwise where OpenStreetMap has it. Nothing says which were moved by hand. It needs no sign-in, like the rest of an airport.
+- An airport opened before shows at once from the pilot's own copy, and a newer one is fetched in the background. A copy is used for up to a week, so a correction reaches a pilot who already has the airport within minutes or, at the latest, the time after next that they open it. For the same reason closures and runways in use never travel with it.
+- An airport without ground detail is asked for again each time, so what Operations import shows the next time it is opened.
 - It has to be stored compactly, because it is several times what an airport holds today.
 
 **Open:** whether a correction whose element OpenStreetMap has since redrawn or removed should go on its own. Nothing removes one today but Operations.
