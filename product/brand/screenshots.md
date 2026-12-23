@@ -77,6 +77,7 @@ The website's changelog uses the captures behind the before and after graphics, 
 | Weather | Airport library, one airport (weather) | Airport monitored by an active flight; ATIS from SayIntentions | Phone | Dark |
 | NOTAMs | Airport library, one airport (NOTAMs) | Airport from a recent import | Tablet | Light |
 | Airport library | Airport library, one airport (parking positions) | A flagship-grade airport with terminals, stands and gates | Tablet | Dark |
+| Pinned airport drawer | Any pilot page, a pinned airport's card opened from the bottom bar | A checked-in flight at a flagship-grade airport (e.g. Boston), its ATIS putting runways in use and the flight's runway assigned, so the chart shows green and orange runways | Desktop | Light |
 | Emergencies and diversions | Flight page, Emergencies and diversions | A declared medical emergency with a diversion | Tablet | Light |
 | Delays | Flight page, Delay report | Late off-block, minutes allocated to codes | Phone | Light |
 | Statistics | Statistics | A pilot with months of flying: heatmap filled, type breakdown | Tablet | Dark |

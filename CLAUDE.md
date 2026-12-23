@@ -2,7 +2,7 @@
 
 The operating manual for MyPreflight: product decisions, business and brand. Start here, then read only the files your task needs.
 
-Last reviewed: 2026-10-20
+Last reviewed: 2026-12-23
 
 MyPreflight is a pre-flight briefing and flight-tracking companion for Microsoft Flight Simulator. SimBrief gives the pilot the numbers; MyPreflight adds the real-world context around them and records how the flight went. This repo describes the product as it is now. Git history holds the past.
 
@@ -19,6 +19,7 @@ Reading this by URL? Every path below resolves under `https://raw.githubusercont
 | Working on the Transponder or tracking | `product/transponder.md`, `product/flight-lifecycle.md` |
 | Adding or refreshing data (airports, aircraft, weather, procedures) | `product/data-sources.md`, `product/platform-rules.md` |
 | Working on how the product looks | `product/brand/design-rules.md`, `product/brand/identity.md` |
+| Working on the airport map for finding your way on the ground | `product/mypreflight-map.md`, `product/brand/design-rules.md` (Maps) |
 | Touching accounts, privacy, emails or moderation | `product/accounts-and-privacy.md` |
 | Working on pricing, competitors or the launch | `product/business.md`, `product/competition.md`, `product/launch.md` |
 | Writing a social post, release note, changelog entry or marketing copy | `product/brand/voice.md`, `product/brand/marketing.md`, `product/brand/screenshots.md`, `features/catalogue.md` |

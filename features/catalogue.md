@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-21
+Last reviewed: 2026-12-23
 
 ## How to read this
 
@@ -35,7 +35,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Cargo manifest | Shipments with waybills, origins and onward connections | Live | Passengers and cargo |
 | Origin-aware cargo | Tulips from Amsterdam, salmon from Keflavik, in season, weighted towards what the destination wants; big pieces only go where they fit | Live | Passengers and cargo |
 | Cargo in the hold | Containers and pallets drawn in the aircraft's real hold | Live | Passengers and cargo |
-| Cold chain | Will the salmon stay cold? Risk with a plain-language reason, on the loadsheet beside the load in each compartment | Live | Passengers and cargo |
+| Cold chain | Will the salmon stay cold? Risk with a plain-language reason, on the loadsheet under the load in each compartment | Live | Passengers and cargo |
 | NOTOC | Notification to captain as the real form carries it: header, dangerous goods with drills, special load, special category passengers and certification; download it as the paper form in PDF | Live | Passengers and cargo |
 | Baggage | Bags derived from the payload, loaded with the cargo | Live | Passengers and cargo |
 | Crew roster | First officer, purser and cabin crew from SimBrief | Live | SimBrief import |
@@ -80,7 +80,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | North Atlantic tracks | The North Atlantic tracks in force now, eastbound from Gander and westbound from Shanwick, on the same maps as the Pacific tracks, flat or globe. Each shows its name, its direction and its fixes. Turn them on in Map options, separately from the Pacific tracks | Partial | Tracking, maps and flight pages |
 | Pacific tracks | The Pacific tracks in force now, westbound from Oakland and eastbound from Fukuoka, on the Tracking, flight history, public flight and Operations maps, flat or globe. Each shows its name, its direction and its fixes. Turn them on in Map options | Partial | Tracking, maps and flight pages |
 | Fix card | Click a fix on the Tracking or flight history map to read its plan: position, FIR, fuel and the wind at each level. Arrows step along the route and centre the map on each fix | Live | Tracking, maps and flight pages |
-| Briefing and Tracking views | Your briefing at the gate and a full-page live map from off-block on, each with its own link. The side menu lists the flight's documents and Cancel flight, and a bar under both holds your pinned airports, the flight's own first, with the emergency and diversion buttons | Live | Tracking, maps and flight pages |
+| Briefing and Tracking views | Your briefing at the gate and a full-page live map from off-block on, each with its own link. The side menu lists the flight's documents and Cancel flight, and the bar at the bottom of every page holds your pinned airports, the flight's own first, with the emergency and diversion buttons here | Live | Tracking, maps and flight pages |
 | Predicted times | Type in the times your FMC shows or ATC gave you; they replace your estimates across the flight and on the public map | Live | — |
 | Live flight map | Every public flight from check-in to on-block on one map, with every airport we hold. The flights in view are listed by phase with each airline's tail fin; pick one to pin it with its aircraft's drawing, or an airport to see where it is, its local time, and on request its runways, terminals, gates and stands. With many flights in view the panel sums them up instead; with nobody in the air it lists the latest arrivals | Live | Tracking, maps and flight pages |
 | Public flight page | Share a flight by link; map with a data panel, the live position while it flies and the whole path once it has landed | Live | Tracking, maps and flight pages |
@@ -110,10 +110,14 @@ Before advertising anything, check its status here. Only **Live** features go in
 
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
-| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. Search every airport by name, city or code. Your current flight's airports, or between flights your next flight's, alternates included, come first, each drawn with its runways. Then the airports you pin, which also sit in the side menu and on the flight page's bottom bar and stay pinned in the browser you pinned them in, not across devices. A flight's airports are pinned for you when it becomes your current flight. Then the ten airports nearest you: from the airport you're at, or in the air from your aircraft | Live | Airports |
+| Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. An airport's page is its map, with all of that in one panel over it. Search every airport by name, city or code. Your current flight's airports, or between flights your next flight's, alternates included, come first, each drawn with its runways. Then the airports you pin, which also sit in the bar at the bottom of every page and stay pinned in the browser you pinned them in, not across devices. A flight's airports are pinned for you when it becomes your current flight. Then the ten airports nearest you: from the airport you're at, or in the air from your aircraft | Live | Airports |
+| Pinned airport drawer | Your pinned airports sit in a bar at the bottom of every page. Open one for its weather in plain words with the METAR and TAF, its ATIS with the runways in use and their wind, its NOTAMs and an airport chart: runway ends, lengths and paint as on a Jeppesen chart, the ATIS's runways in green and yours in orange, your stand pinned. Set your stand or runway from the chart at your departure or destination | Live | Airports |
+| MyPreflight Map | An airport map for finding your way on the ground, drawn like an airport chart: taxiways with their letters, where to hold short, stands, gates, aprons and the ILS of the runway you're approaching. It is in the pinned airport drawer, fills the airport's page in the Airports library, is where you pick your parking stand, and shows on Tracking with Map options' Type set to Professional. Airports whose taxiways aren't imported yet keep the simpler chart | Live | Tracking, maps and flight pages |
+| Closures and runways in use on the map | On MyPreflight Map, runways and taxiways closed by a NOTAM in red within their hours, the arrival runway in green, and taxiways too narrow for your aircraft in red | Planned | Tracking, maps and flight pages |
+| Airport ground detail | Taxiways, holding points, aprons and other ground elements come from OpenStreetMap with the rest of an airport. Operations move any of them by hand and put them back | Live | Airports |
 | Airports from imports | Airports in your plan are created automatically, and their runways, terminals, stands and gates follow from OpenStreetMap in the background | Live | Airports |
 | Airport from an IATA code | Operations type an IATA code and get the airport, its runways, terminals, stands, gates and boundary read from OpenStreetMap in the background, and see when that read fails | Live | Airports |
-| OpenStreetMap upgrade | Operations review and apply airport data from OSM | Live | Airports |
+| OpenStreetMap upgrade | Operations review and apply airport data from OSM, ground detail included, in one read and one review | Live | Airports |
 | Data quality grades | Find the airports that still need work | Live | Airports |
 | Suggest a correction | Propose a fix to an airport, stand, gate, terminal or runway | Live | Airports |
 | Review queue | Operations and admins accept or reject proposals | Live | Airports |
