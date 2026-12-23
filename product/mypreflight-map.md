@@ -43,7 +43,7 @@ A public site at maps.mypreflight.io whose only job is to show an airport on MyP
 - **An airport without taxiways** is still drawn, from its runways, terminals, stands and gates, with a line saying the taxiways aren't in yet.
 - **The list follows the map:** it holds the airports in view. A search by name, city, country or code covers all of them.
 - **Switches** for runways, terminals, stands and gates, each with how many the airport has. Gates start switched off, which leaves stand numbers more room.
-- It shows no runway in use and no closure, because it reads neither the ATIS nor the NOTAMs.
+- It shows the airport only: no runway in use, no weather, no NOTAMs and no flight.
 - It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only.
 
 ## Zoom
