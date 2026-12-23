@@ -9,6 +9,7 @@ Last reviewed: 2026-10-20
 MyPreflight turns a SimBrief flight plan into a full airline-style briefing (passengers with names and special needs, cargo like salmon from Keflavik, a loadsheet, the real seat map, plain-language weather, NOTAMs, gate and stand) and tracks the flight from off-block to on-block through a tiny Windows connector. It runs as a second screen on a tablet or phone while you fly Microsoft Flight Simulator.
 
 - App: app.mypreflight.io
+- Maps: maps.mypreflight.io
 - Website and docs: mypreflight.io
 - MyPreflight is open source.
 
