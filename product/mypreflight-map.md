@@ -4,23 +4,32 @@ The airport map a pilot uses to find their way on the ground in the simulator: w
 
 Last reviewed: 2026-12-23
 
-**Planned: nothing here is in the app yet.** The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). Until a map in the app becomes a MyPreflight Map, it follows Maps in [the design rules](brand/design-rules.md).
+**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand picker, and on Tracking when the pilot chooses it. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
 ## What it is for
 
 - MyPreflight Map is for pilot navigation: which taxiway leads where, where to hold short, where the stand and the gate are, which way the runway lies.
-- Not every map becomes one. It is irrelevant to flight tracking, and above all to third-person tracking, so those maps stay as they are.
+- Not every map becomes one. It is irrelevant to flight tracking, and above all to third-person tracking. The maps that follow a flight show the airport's name, the route and the aircraft, and nothing of the airport itself: no outline, runways, terminals, stands or gates.
+- Tracking is the one exception, and only when the pilot asks for it. Map options has a Type switch: Basic, the default, is the map above; Professional draws MyPreflight Map at the flight's airport in view, under the route and the aircraft. There is nothing in between: either the full map or no airport.
 - It looks like a printed airport chart: flat, quiet colours, black runways, yellow paint. No glows, no shine, nothing decorative.
 - A symbol beats a label. Text appears only where it helps and only where it fits.
 - It has a light and a dark version, with the same shapes and the same meaning.
 - What OpenStreetMap doesn't hold is left out, never guessed. A missing de-icing pad never means "no de-icing here".
 - Like everything in MyPreflight, it is for flight simulation only.
 
-**Open:** which views in the app get it, and in what order.
+**Open:** whether it also has to work on the globe. It is a flat map, so choosing Professional on Tracking leaves the globe, and choosing the globe goes back to Basic.
 
-**Open:** whether it also has to work on the globe. It is designed as a flat map.
+**Open:** whether the runway picker, the live map and Operations' airport maps get it.
 
 **Open:** whether it shows the pilot's own aircraft while taxiing.
+
+## Where it shows
+
+- **An airport's page in the Airports library:** the map is the page. It fills the whole view, and one panel lies over it with a tab each for Weather, ATIS, NOTAMs, Runways, Terminals, Stands and Gates. It opens on Weather. The airport is fitted beside the panel, never under it, and the map stays where the pilot left it while the tabs change. On a narrow screen the map stands above the panel.
+- **The pinned airport drawer:** beside the airport's weather, ATIS and NOTAMs.
+- **The parking stand picker:** the stands are their names on the map. The one picked is tagged, with its stand line, jet bridge and the taxiways around it.
+- **Tracking,** as Professional.
+- An airport without imported taxiways keeps the airport chart it had, except in the stand picker, which looks the same everywhere and shows what the airport has. Tracking shows only its name.
 
 ## Zoom
 
@@ -39,12 +48,13 @@ Each whole level doubles the scale. At level 16 one pixel covers about 1.5 m at 
 | 8 | Runways in the far-out grey, and the ICAO code |
 | 9 to 9.4 | The airport's name fades in under the code |
 | 11.3 to 11.8 | The airport's shape fades in while its label fades out |
-| 12 | VORs, visible as the infrastructure fades in |
 | 12.2 to 13 | Everything on the ground fades in: taxiways, aprons, buildings, terminals, the control tower, runway designators. The runways turn from grey to asphalt |
-| 14 | Letters of taxiways 400 m and longer, taxiway centrelines, stop bars as two lines, approach lights, de-icing pads |
+| 14 | Letters of taxiways 400 m and longer, runway and taxiway centrelines (always together), VORs, stop bars as two lines, approach lights, de-icing pads |
 | 15 | Every taxiway letter, stand lines, jet bridges, one-way arrows, crosses on disused taxiways, stopway chevrons, PAPI, windsocks, ILS antennas, de-icing pad names |
 | 16 | Stand numbers, gate plates, terminal, apron and fire station names, holding point names, wingspan limits |
 | 17 | Stop bars in full, all four painted lines |
+
+An airport too large to fit the view at level 13 shows its shape and its ground that much earlier, so the map never opens on a half-faded airport.
 
 ## The label far out
 
@@ -85,7 +95,7 @@ Three rules follow from this order:
 - **Threshold bars** start 6 m in and are 30 m long. **Touchdown bars** are 22.5 m long, in groups of three, two, two, one and one, at 152, 457, 610, 762 and 914 m. The **aiming point** is 45 m long, 311 m from the threshold, on runways of 1,200 m and more.
 - The designator oval with the course at each runway end and the length in metres and feet follow Airport chart in [the design rules](brand/design-rules.md). The length never covers a painted number.
 
-**Open:** how the flight's own runway is marked on this map. In Airport chart it has an orange outline and tint, and the ILS barb that would start at it is orange too.
+- **A runway in use or yours** has the tint of Airport chart, green for the ATIS and orange for the flight's own, with a hairline outline in the same colour. The outline stays thin at every zoom.
 
 - **Stopways** are grey with yellow chevrons every 30 m, and never look like runway.
 - **PAPI** is four small lights, two red and two white, at its real place beside the runway, with no label. The colours are the standard "on glide path" picture, not a live reading.
@@ -99,7 +109,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 - The half on the pilot's right, flying inbound, is shaded orange. The other half is only an outline.
 - Its label runs along it, always the right way up: "ILS | 325°" with the runway's course, then the identifier in Morse code, then the frequency and the identifier. What the data lacks is left out.
 - Long on the screen (420 px) it carries the label twice, shorter (170 px) once, and shorter than that not at all.
-- Choosing a runway fits the whole barb in view.
+- Choosing a runway fits the whole barb in view. **Not built yet.**
 - In the app, the runway is the flight's arrival runway.
 - Its colour will follow the runway's status, see [Open, closed and too narrow](#open-closed-and-too-narrow). Orange is the barb without a status.
 
@@ -145,7 +155,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 - **Who gives way:** a stand number gives way to gates, apron names and terminal names.
 - **Jet bridges:** the fixed walkway in grey-blue, the movable arm paler and 4 m wide, with a wider cab at the aircraft's end, 6 by 4.5 m. All with a thin dark edge.
 
-**Open:** whether the pilot's own stand stays an indigo pin, as in Airport chart. It hasn't been tried on this map, where a taxiway picked out is indigo too.
+- **The pilot's own stand** is the indigo pin of Airport chart, with DEP or ARR beside its number.
 
 ## Aprons, terminals and buildings
 
@@ -201,7 +211,9 @@ Because some letters are hidden far out, the pilot needs another way to find the
 
 **Open:** a search on the map for taxiways, stands, gates and VORs, which works at any zoom and shows the one picked even when its label would be hidden.
 
-**Open:** which layers the pilot can switch off. The chart in the airport drawer has a switch for each of its layers; this map has many more.
+The pilot can switch off four layers: runways, terminals, stands and gates. Taxiways and the rest always show.
+
+**Open:** whether the other layers get a switch.
 
 ## Colour palette
 
@@ -296,13 +308,14 @@ What to know when reading it:
 
 ### Importing and correcting it
 
-- All of it is imported from OpenStreetMap, like the airports themselves. A new airport gets it in the background, after its runways, terminals, stands and gates; for an airport we already hold, Operations start the read.
-- Nobody reviews it: a read replaces everything stored for the airport before it, and a read that fails leaves it as it was. Runways, terminals, stands and gates keep the review they have.
+- All of it is imported from OpenStreetMap, like the airports themselves. A new airport gets it in the background, after its runways, terminals, stands and gates; for an airport we already hold, Operations start the import.
+- It is one import, in one place. Reading an airport from OpenStreetMap brings its boundary, runways, terminals, stands, gates and ground detail together, for one review. The ground detail is a single change there, taken as a whole: it shows how many elements of each kind there were and will be, and replaces everything stored before it. For a new airport all of it is taken without a review.
+- If only the ground detail can't be read, the review says so and the rest can still be applied. A read that fails leaves the airport as it was.
 - What Operations correct by hand is kept apart from what was imported, so reading OpenStreetMap again never overwrites it.
 - Operations have a panel for the new elements, the Ground detail tab on the airport's page. Any element can be picked on the map or from a list, moved as a whole, and saved. A corner of a line or an outline can't be moved on its own yet.
 - A moved element says how far it is from OpenStreetMap's position, who moved it and when, and can be put back at any time.
 - The panel marks an element OpenStreetMap has redrawn since it was moved, and one it no longer holds. Until decided otherwise, the first stays where it was put, and the correction of the second is kept but moves nothing.
-- Operations start the read from the same panel, for an airport that has no ground detail yet or to refresh it.
+- The panel reads nothing from OpenStreetMap itself. It opens the same import as the rest of the airport's page.
 - The pilot gets the whole airport in one go, each element where Operations put it, otherwise where OpenStreetMap has it. Nothing says which were moved by hand. It needs no sign-in, like the rest of an airport.
 - An airport opened before shows at once from the pilot's own copy, and a newer one is fetched in the background. A copy is used for up to a week, so a correction reaches a pilot who already has the airport within minutes or, at the latest, the time after next that they open it. For the same reason closures and runways in use never travel with it.
 - An airport without ground detail is asked for again each time, so what Operations import shows the next time it is opened.
@@ -331,5 +344,5 @@ OpenStreetMap doesn't hold these, so they are our choice, made by eye, and can c
 
 ## Known flaws in the design
 
-- A few labels still touch where there is little room: W and stand 84 at Warsaw; B8 and stand R20, B9 and stands R13 and R14 at Hong Kong.
+- A few labels still touch where there is little room: W and stand 84, and the plate of taxiway S1, at Warsaw; B8 and stand R20, B9 and stands R13 and R14 at Hong Kong.
 - Where only a few approach lights are mapped, the row looks unfinished: Warsaw has three.
