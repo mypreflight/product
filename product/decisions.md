@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-23
+Last reviewed: 2026-12-24
 
 ## SimBrief import and briefing
 
@@ -108,7 +108,7 @@ Last reviewed: 2026-12-23
 - Map flight history is the flagship feature. The list holds every flight the pilot flew to the end, never a cancelled one, and sits over a globe that draws the path flown of the latest 30 flights and adds each older one as the list scrolls to it, keeping every route it has drawn, so a long history builds up only as far as the pilot reads; a flight with no path recorded draws nothing rather than a straight line it never flew. Opening one flies the globe to it as its page arrives. The list groups the flights by the month they were flown, with each month's block time, finds a flight by its number, an airport or a city, and filters by airline; switching airline fades the list and the globe's routes out and back in. A stamp marks the flight that was the pilot's first landing in a city, the one that sent its postcard. A finished flight opens like the Tracking view stopped at on-block, and says plainly that it is in the past: the list it came from, the date it was flown and that it is closed. Its History view is the map with the track flown over the filed route, each block time against schedule, block and air time, the fuel burned against the planned trip, and a vertical profile of altitude and ground speed with the planned altitude. Pointing at the profile puts the aircraft where it was at that moment. Its Documents view holds the briefing the flight was flown on: route, fuel and crew, passengers, cargo, OFP, runway analysis, events and the delay report. It must still load faster.
 - The live map shows every public flight at once, from check-in to on-block, with every airport we hold. Its panel lists the flights in view by phase, in the order a flight goes through them, each with its airline's tail fin. A picked flight is pinned at the top of the panel with its aircraft's drawing. It opens on the globe, and its switch reads "Globe | Mercator", never "Flat"; every other map lists Mercator first.
 - How much the live map shows follows how many flights are in view, not how many fly: at 60 or fewer each flight gets a row, and a label on the map where it fits; above 80 the panel sums them up and the map shows plain aircraft symbols. Between the two it keeps what it showed, so it doesn't flicker as flights move in and out of view.
-- The live map is never an empty globe: while nobody is on a public flight it lists the latest arrivals. An airport's outline shows once zoomed in on it, and its runways, terminals, gates and stands load only when a visitor asks for them, so the map stays light however many airports we hold. The airport card stays compact because it sits over the map.
+- The live map is never an empty globe: while nobody is on a public flight it lists the latest arrivals. An airport's outline shows once zoomed in on it, and it is drawn as MyPreflight Map, with its runways, taxiways, terminals, gates and stands, only when a visitor asks for it, so the map stays light however many airports we hold. The airport card stays compact because it sits over the map.
 
 ## Social and public profile
 

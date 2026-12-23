@@ -2,24 +2,24 @@
 
 The airport map a pilot uses to find their way on the ground in the simulator: what it shows, how it looks, when each thing appears, and what the data can't give us.
 
-Last reviewed: 2026-12-23
+Last reviewed: 2026-12-24
 
-**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Tracking when the pilot chooses it, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
+**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Tracking when the pilot chooses it, on the live map when a visitor asks for an airport, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
 ## What it is for
 
 - MyPreflight Map is for pilot navigation: which taxiway leads where, where to hold short, where the stand and the gate are, which way the runway lies.
 - Not every map becomes one. It is irrelevant to flight tracking, and above all to third-person tracking. The maps that follow a flight show the airport's name, the route and the aircraft, and nothing of the airport itself: no outline, runways, terminals, stands or gates.
-- Tracking is the one exception, and only when the pilot asks for it. Map options has a Type switch: Basic, the default, is the map above; Professional draws MyPreflight Map at the flight's airport in view, under the route and the aircraft. There is nothing in between: either the full map or no airport.
+- There are two exceptions, and both only on request: either the full map or no airport, with nothing in between.
+  - **Tracking:** Map options has a Type switch. Basic, the default, is the map above; Professional draws MyPreflight Map at the flight's airport in view, under the route and the aircraft.
+  - **The live map:** it shows airports as well as flights, each by its outline. "Show runways, gates and stands" on an airport's card draws that airport as MyPreflight Map, under the aircraft.
 - It looks like a printed airport chart: flat, quiet colours, black runways, yellow paint. No glows, no shine, nothing decorative.
 - A symbol beats a label. Text appears only where it helps and only where it fits.
 - It has a light and a dark version, with the same shapes and the same meaning.
 - What OpenStreetMap doesn't hold is left out, never guessed. A missing de-icing pad never means "no de-icing here".
 - Like everything in MyPreflight, it is for flight simulation only.
 
-**Open:** whether it also has to work on the globe. It is a flat map, so choosing Professional on Tracking leaves the globe, and choosing the globe goes back to Basic.
-
-**Open:** whether the live map gets it.
+**Open:** whether Tracking also has to show it on the globe. There, choosing Professional leaves the globe, and choosing the globe goes back to Basic. The live map shows it on the globe too, because an airport is small enough to look flat there.
 
 **Open:** whether it shows the pilot's own aircraft while taxiing.
 
@@ -31,6 +31,7 @@ Last reviewed: 2026-12-23
 - **The runway picker:** the oval at a runway's end picks it. The runway picked is tinted as the flight's own and its oval turns indigo.
 - **Operations' airport pages:** beside the runways, terminals, stands, gates and NOTAMs.
 - **Tracking,** as Professional.
+- **The live map,** for an airport the visitor asks for, on the globe and on Mercator. The airport is framed under its card and stays drawn until hidden, even once the card is closed. Aircraft and the picked flight's path lie above it, and pressing the airport brings its card back. One airport is drawn at a time, the one nearest the middle of the view. It shows the airport only: no runway in use and no closures.
 - **MyPreflight Maps,** at maps.mypreflight.io: the map on its own, open to anyone. See below.
 - There is no second, plainer airport chart. Until the airport is ready to draw, the map shows none of it. An airport without imported ground detail is drawn the same way from its runways, terminals, stands and gates; Tracking shows only its name.
 
