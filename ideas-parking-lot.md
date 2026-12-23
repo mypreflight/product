@@ -145,6 +145,7 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 - MyPreflight Map:
   - Draw the pilot's taxi route on it, such as P to GG, ending at the holding point in red.
   - Paint a displaced threshold with white arrows instead of yellow chevrons. On real runways chevrons mark pavement nobody may use, while an aircraft may taxi and take off on a displaced part.
+  - Show a line for each status with its source, such as the NOTAM's own text, so a red runway always says why.
   - Take de-icing pads that OpenStreetMap lacks, as at Warsaw, from the official airport charts.
 
 ### Business

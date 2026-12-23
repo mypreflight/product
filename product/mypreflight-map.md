@@ -85,7 +85,7 @@ Three rules follow from this order:
 - **Threshold bars** start 6 m in and are 30 m long. **Touchdown bars** are 22.5 m long, in groups of three, two, two, one and one, at 152, 457, 610, 762 and 914 m. The **aiming point** is 45 m long, 311 m from the threshold, on runways of 1,200 m and more.
 - The designator oval with the course at each runway end and the length in metres and feet follow Airport chart in [the design rules](brand/design-rules.md). The length never covers a painted number.
 
-**Open:** how the ATIS colours, a closed runway's outline and the flight's own runway look on this map. Airport chart has them, but they haven't been tried here. The flight's own runway is orange there, and so is the ILS barb that would start at it.
+**Open:** how the flight's own runway is marked on this map. In Airport chart it has an orange outline and tint, and the ILS barb that would start at it is orange too.
 
 - **Stopways** are grey with yellow chevrons every 30 m, and never look like runway.
 - **PAPI** is four small lights, two red and two white, at its real place beside the runway, with no label. The colours are the standard "on glide path" picture, not a live reading.
@@ -101,6 +101,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 - Long on the screen (420 px) it carries the label twice, shorter (170 px) once, and shorter than that not at all.
 - Choosing a runway fits the whole barb in view.
 - In the app, the runway is the flight's arrival runway.
+- Its colour will follow the runway's status, see [Open, closed and too narrow](#open-closed-and-too-narrow). Orange is the barb without a status.
 
 ## ILS antennas and VORs
 
@@ -159,12 +160,40 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 
 Solar farms and other things beside the runways aren't drawn.
 
+## Open, closed and too narrow
+
+Planned to follow soon after the map itself: the map shows what the ATIS and the NOTAMs say, and what the pilot's own aircraft can use.
+
+| What | How it shows |
+| --- | --- |
+| Runway closed by a NOTAM | Red |
+| Runway in use for arrivals | A green overlay |
+| Taxiway closed | Red |
+| Taxiway too narrow for the flight's aircraft, where its wingspan limit is mapped | Red |
+| ILS barb to a closed runway | Red, like the runway |
+| ILS barb to an open runway the ATIS lists for arrivals | Green |
+
+- **Closures have hours.** Many NOTAMs close a runway only for part of each day. Two of Frankfurt's in December 2026 read "DAILY 2200-0330 RWY 07L/25R CLSD" and "DAILY 2200-0400 RWY 18 CLSD". The runway is red in those hours, not for the whole period the NOTAM runs.
+- More of the same kind will follow. These are the first.
+
+**Open:** what shows when two rules meet, such as a runway the ATIS has in use while a NOTAM closes it.
+
+**Open:** how a taxiway that is closed only in part shows. Frankfurt's "TWY W SOUTH OF DP2 CLSD" names a stretch, not a whole taxiway.
+
+**Open:** how to tell closed from too narrow, since both are red.
+
+**Open:** whether a closure counts at this moment or at the time the pilot will be there.
+
+**Open:** a fresher source of NOTAMs. Today they come with the SimBrief plan and don't change after the import.
+
+**Open:** where each aircraft's wingspan comes from. We don't hold it yet.
+
 ## Behaviour
 
 - Dragging the map brings in new ground and new labels as it moves, not when the pilot lets go.
 - Nothing is redrawn, moved or flashed when the pilot lets go.
 - Dragging and zooming stay smooth at the largest airports. Frankfurt, with about 600 taxiway pieces, 440 stand lines and 1,360 approach lights, is the measure.
-- An airport's details load only when its map is opened.
+- An airport shows at once when its map is opened. Waiting for the airport is never acceptable.
 - Labels never overlap. One that doesn't fit is left out until there is room.
 - It works at phone width.
 
@@ -252,6 +281,14 @@ Everything on the map comes from OpenStreetMap, attributed. How well an airport 
 | Windsocks | 1 | 10 | 2 |
 | Localizers, glideslopes | 2, 2 | 8, 8 | 6, 6 |
 | VORs | 1 VOR/DME | 1 VORTAC | 1 VOR/DME |
+
+### Importing and correcting it
+
+- All of it is imported from OpenStreetMap, like the airports themselves.
+- Operations get a panel for the new elements and can always correct them by hand, moving them included.
+- It has to be stored compactly, because it is several times what an airport holds today.
+
+**Open:** what happens to an element Operations moved when OpenStreetMap is read again.
 
 What to know when reading it:
 
