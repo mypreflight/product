@@ -20,6 +20,8 @@ Last reviewed: 2026-12-23
 
 **Open:** whether it also has to work on the globe. It is designed as a flat map.
 
+**Open:** whether it shows the pilot's own aircraft while taxiing.
+
 ## Zoom
 
 Zooming is smooth: the wheel and the trackpad glide and stop anywhere, never in steps. As the pilot zooms in, the airport builds up in five stages.
@@ -30,7 +32,7 @@ Zooming is smooth: the wheel and the trackpad glide and stop anywhere, never in 
 4. **Then:** taxiway letters, the long taxiways first.
 5. **Close up:** every detail.
 
-Levels below are standard web map zoom levels, where each whole level doubles the scale. The map goes out to level 8.
+Each whole level doubles the scale. At level 16 one pixel covers about 1.5 m at Warsaw, which fixes all the others: maps that count their levels differently must match the scale, not the number. The map goes out to level 8.
 
 | From level | What appears |
 | --- | --- |
@@ -63,7 +65,7 @@ From the bottom up:
 5. Hangars and other buildings
 6. Stand lines, jet bridges, terminals
 7. Stand numbers and gate plates, then terminal names, then building names
-8. Runway status (in use, closed, your runway), then the ILS barb
+8. The ILS barb
 9. Runways
 10. Taxiway centrelines, one-way arrows, ILS and VOR symbols, approach lights, PAPI, windsocks
 11. Taxiway letters and de-icing pad names
@@ -81,7 +83,10 @@ Three rules follow from this order:
 - Real length, width and direction, as asphalt with white paint: threshold bars, touchdown zone, aiming point, centreline. A runway's painted start is its threshold, so a displaced threshold shows the pavement before it with yellow chevrons. Grass and gravel runways carry no paint.
 - **Painted numbers** sit where they really are and read from the approach. They are bold: 27 m tall, 12 m wide, painted 4.2 m thick, starting 48 m from the threshold, and smaller on a runway narrower than 45 m. L, C or R sits between the threshold bars and the number. The centreline starts beyond the number.
 - **Threshold bars** start 6 m in and are 30 m long. **Touchdown bars** are 22.5 m long, in groups of three, two, two, one and one, at 152, 457, 610, 762 and 914 m. The **aiming point** is 45 m long, 311 m from the threshold, on runways of 1,200 m and more.
-- The designator oval with the course at each runway end, the length in metres and feet, the ATIS colours, a closed runway's outline and the flight's own runway follow Airport chart in [the design rules](brand/design-rules.md). The length never covers a painted number.
+- The designator oval with the course at each runway end and the length in metres and feet follow Airport chart in [the design rules](brand/design-rules.md). The length never covers a painted number.
+
+**Open:** how the ATIS colours, a closed runway's outline and the flight's own runway look on this map. Airport chart has them, but they haven't been tried here. The flight's own runway is orange there, and so is the ILS barb that would start at it.
+
 - **Stopways** are grey with yellow chevrons every 30 m, and never look like runway.
 - **PAPI** is four small lights, two red and two white, at its real place beside the runway, with no label. The colours are the standard "on glide path" picture, not a live reading.
 - **Approach lights** are drawn light by light, white and red, each at its real place, 1.6 m across and at least 2 px, with a thin dark edge.
@@ -139,7 +144,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 - **Who gives way:** a stand number gives way to gates, apron names and terminal names.
 - **Jet bridges:** the fixed walkway in grey-blue, the movable arm paler and 4 m wide, with a wider cab at the aircraft's end, 6 by 4.5 m. All with a thin dark edge.
 
-The pilot's own stand stays an indigo pin, as in Airport chart.
+**Open:** whether the pilot's own stand stays an indigo pin, as in Airport chart. It hasn't been tried on this map, where a taxiway picked out is indigo too.
 
 ## Aprons, terminals and buildings
 
