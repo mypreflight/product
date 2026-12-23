@@ -38,13 +38,16 @@ Last reviewed: 2026-12-23
 
 A public site at maps.mypreflight.io whose only job is to show an airport on MyPreflight Map. It has no accounts, no flights and nothing to edit.
 
-- **One full-screen map** with one panel over it. It opens on every airport we hold; picking one draws it. Each airport has its own link, such as maps.mypreflight.io/EPWA, and the IATA code works too.
-- **Flagship airports come first.** The list has two groups: the airports Operations grade Flagship, then the rest. On the map the first have a filled dot. The rest are headed More airports: the site never shows a High or Low grade.
+- **One full-screen map** with one panel over it. It opens on every airport we hold. Zooming in on an airport opens and draws it, and so does picking one. Each airport has its own link, such as maps.mypreflight.io/EPWA, and the IATA code works too.
+- **Flagship airports come first.** The list has two groups: the airports Operations grade Flagship, then the rest. On the map the first have a filled dot, and they keep their code where two have no room. The rest are headed More airports: the site never shows a High or Low grade.
+- **Every airport has its own dot**, never grouped into a number, however close two of them are. On the bigger map there are only the dots. From level 6 the ICAO code joins the dot, wherever it covers no other dot or code. From level 9 the name joins the code, as in the stages below, and from level 10 the airport's runways take the dot's place.
+- **The map opens airports by itself.** From level 10 the airport nearest the middle opens, within 12 NM, one at a time. Zooming out or moving on closes it. The map never moves on its own when it does this; it moves only when someone picks an airport.
 - **An airport without taxiways** is still drawn, from its runways, terminals, stands and gates, with a line saying the taxiways aren't in yet.
 - **The list follows the map:** it holds the airports in view. A search by name, city, country or code covers all of them.
 - **Switches** for runways, terminals, stands and gates, each with how many the airport has. Gates start switched off, which leaves stand numbers more room.
 - It shows the airport only: no runway in use, no weather, no NOTAMs and no flight.
-- It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only.
+- It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only, and names its author beside the map credits.
+- **A change to an airport shows after about an hour.** The first visitor after that may still see the older map, for up to a day.
 
 ## Zoom
 
@@ -75,7 +78,7 @@ An airport too large to fit the view at level 13 shows its shape and its ground 
 
 - Furthest out it is the ICAO code alone, for example "EPWA". A little closer the airport's name joins it on a second line, "Warsaw Chopin". The IATA code is never shown.
 - The code is bold and monospaced, 13 px. The name is 12 px, medium weight.
-- Plain text: no glow, no card, no dot.
+- Plain text: no glow, no card, no dot. MyPreflight Maps is the exception: there the label has a soft glow in the map's own background colour, light or dark, and stands under the airport's dot until the runways are drawn.
 - It is centred 6 px below the airport's outline. When the ILS barb points south, it moves above the airport, so the two never overlap.
 - No airport code sits in the middle of the airport once its shape is showing.
 
