@@ -142,6 +142,11 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 - Read each ETOPS diversion airport's planning minima from the plan's printed ETOPS table, so the briefing could say whether the forecast meets them. SimBrief publishes the minima only as text.
 - Show SIGMETs on the briefing map once a source publishes their areas as shapes. SimBrief describes them only in words, as bearings and distances from navaids.
 - Something for returning to a city, such as a milestone postcard on a 10th landing. Each pilot's visit count per city is already recorded.
+- MyPreflight Map:
+  - Draw the pilot's taxi route on it, such as P to GG, ending at the holding point in red.
+  - Paint a displaced threshold with white arrows instead of yellow chevrons. On real runways chevrons mark pavement nobody may use, while an aircraft may taxi and take off on a displaced part.
+  - Show a line for each status with its source, such as the NOTAM's own text, so a red runway always says why.
+  - Take de-icing pads that OpenStreetMap lacks, as at Warsaw, from the official airport charts.
 
 ### Business
 
