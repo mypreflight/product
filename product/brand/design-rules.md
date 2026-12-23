@@ -2,7 +2,7 @@
 
 Rules that make dozens of views, modals and components look like one app.
 
-Last reviewed: 2026-12-20
+Last reviewed: 2026-12-23
 
 Colours, fonts and the logo live in `identity.md`.
 
@@ -191,6 +191,7 @@ Moved so far: the Crew card, on the Preflight briefing, the Operations loadsheet
 
 ## Maps
 
+- **MyPreflight Map (planned):** the airport map for finding your way on the ground has its own look, in [MyPreflight Map](../mypreflight-map.md). It isn't built yet, and it won't replace every map: flight tracking keeps the rules below. Where it does show, its colours, zoom levels and labels replace Airport labels, Progressive detail by zoom and Markers here, and its ground, taxiways, stands and gates replace those of Airport chart. The runway designators, lengths, ATIS colours, the flight's own runway and the pilot's own stand stay as Airport chart says.
 - **Colour roles:** indigo for the tracked flight's own elements (planned route, endpoint labels, airport boundary, aircraft) and the pilot's own stand; red for diversion endpoints. The airport itself is drawn as a chart, in the same colours on every map (see Airport chart). No other hues, apart from the ETOPS and oceanic track colours below.
 - **Airport labels:** indigo text on a crisp contrast halo (dark halo on dark tiles, light on light), no card, no anchor dot. IATA only until terminals and runways appear.
 - **Progressive detail by zoom:** boundary first, then terminals and runways, then gates and stands.

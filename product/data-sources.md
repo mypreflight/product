@@ -2,7 +2,7 @@
 
 Every dataset MyPreflight uses or plans to use, with licence and refresh method.
 
-Last reviewed: 2026-12-10
+Last reviewed: 2026-12-23
 
 ## Rules
 
@@ -17,6 +17,7 @@ Last reviewed: 2026-12-10
 | --- | --- | --- | --- | --- | --- |
 | Flight plans | Import, OFP, weights, times, runway, crew roster, waypoints, ETOPS points, the registration and type of an aircraft new to the fleet | SimBrief API (the pilot's own account) | SimBrief terms | Per import | Live |
 | Airports, runways, terminals, stands, gates, boundaries | Briefing, maps, automatic takeoff and landing detection | OpenStreetMap | ODbL, attribution required | On demand: operations pull a proposal per airport and apply the changes they accept. A new airport, created from its IATA code by operations or by a SimBrief import, gets OpenStreetMap's data in the background, unreviewed; nothing is removed that way. | Live |
+| Taxiways, holding points, aprons, de-icing pads, stand lines, jet bridges, airport buildings, approach lights, PAPI, windsocks, stopways, ILS antennas, VORs, areas under construction | [MyPreflight Map](mypreflight-map.md) | OpenStreetMap | ODbL, attribution required | {to decide} | Planned |
 | Basic airport records | Creating an airport: from its IATA code by operations, or when a SimBrief import mentions one we don't hold yet | SkyLink API | **Open:** confirm terms | Once, when the airport is created; OpenStreetMap data follows automatically in the background | Live |
 | Seat maps | Manifests, seating, cabin capacity | AeroLOPA | **Open:** confirm licence. **Open:** get access to seat positions, which AeroLOPA no longer publishes openly (noticed in November 2026) | Catalogue mirrored when operations sync it, and left as it is when AeroLOPA lists no layouts; seat data fetched on first use and stored as revisions, refreshed on request. AeroLOPA still publishes every seat with its number and class, so a layout stored since November 2026 seats passengers but has no cabin drawing; layouts stored before keep theirs, and a refresh that would drop it is refused. A flight on a layout whose seats can't be fetched at all is imported and loaded without a passenger manifest | Partial |
 | METAR, TAF | Weather briefing | aviationweather.gov | **Open:** confirm terms | While any flight using the airport is active (checked in through taxiing in) | Live (raw text) |
