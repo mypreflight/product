@@ -39,7 +39,7 @@ Last reviewed: 2026-12-23
 A public site at maps.mypreflight.io whose only job is to show an airport on MyPreflight Map. It has no accounts, no flights and nothing to edit.
 
 - **One full-screen map** with one panel over it. It opens on every airport we hold; picking one draws it. Each airport has its own link, such as maps.mypreflight.io/EPWA, and the IATA code works too.
-- **Flagship airports come first.** The list has two groups: the airports Operations grade Flagship, then the rest. On the map the first have a filled dot. The site shows the grade as its order only, and never says the others are worse.
+- **Flagship airports come first.** The list has two groups: the airports Operations grade Flagship, then the rest. On the map the first have a filled dot. The rest are headed More airports: the site never shows a High or Low grade.
 - **An airport without taxiways** is still drawn, from its runways, terminals, stands and gates, with a line saying the taxiways aren't in yet.
 - **The list follows the map:** it holds the airports in view. A search by name, city, country or code covers all of them.
 - **Switches** for runways, terminals, stands and gates, each with how many the airport has. Gates start switched off, which leaves stand numbers more room.
