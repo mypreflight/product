@@ -4,7 +4,7 @@ The airport map a pilot uses to find their way on the ground in the simulator: w
 
 Last reviewed: 2026-12-23
 
-**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand picker, and on Tracking when the pilot chooses it. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
+**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, and on Tracking when the pilot chooses it. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
 ## What it is for
 
@@ -19,7 +19,7 @@ Last reviewed: 2026-12-23
 
 **Open:** whether it also has to work on the globe. It is a flat map, so choosing Professional on Tracking leaves the globe, and choosing the globe goes back to Basic.
 
-**Open:** whether the runway picker, the live map and Operations' airport maps get it.
+**Open:** whether the live map gets it.
 
 **Open:** whether it shows the pilot's own aircraft while taxiing.
 
@@ -28,8 +28,10 @@ Last reviewed: 2026-12-23
 - **An airport's page in the Airports library:** the map is the page. It fills the whole view, and one panel lies over it with a tab each for Weather, ATIS, NOTAMs, Runways, Terminals, Stands and Gates. It opens on Weather. The airport is fitted beside the panel, never under it, and the map stays where the pilot left it while the tabs change. On a narrow screen the map stands above the panel.
 - **The pinned airport drawer:** beside the airport's weather, ATIS and NOTAMs.
 - **The parking stand picker:** the stands are their names on the map. The one picked is tagged, with its stand line, jet bridge and the taxiways around it.
+- **The runway picker:** the oval at a runway's end picks it. The runway picked is tinted as the flight's own and its oval turns indigo.
+- **Operations' airport pages:** beside the runways, terminals, stands, gates and NOTAMs.
 - **Tracking,** as Professional.
-- An airport without imported taxiways keeps the airport chart it had, except in the stand picker, which looks the same everywhere and shows what the airport has. Tracking shows only its name.
+- There is no second, plainer airport chart. Until the airport is ready to draw, the map shows none of it. An airport without imported ground detail is drawn the same way from its runways, terminals, stands and gates; Tracking shows only its name.
 
 ## Zoom
 
