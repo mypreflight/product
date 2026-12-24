@@ -49,6 +49,7 @@ A public site at maps.mypreflight.io whose only job is to show an airport on MyP
 - It shows the airport only: no runway in use, no weather, no NOTAMs and no flight.
 - It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only, and names its author beside the map credits.
 - **It is meant to be found.** Every airport has a page of its own that search engines can list, with its name, codes, runways and how many terminals, stands and gates it has. The ICAO address is the official one, and the IATA address counts as the same page. An airport added today gets its page overnight; its address opens the map straight away.
+- **It can be installed** like the main app, with its own icon, splash and tab icon. On a home screen it is called Maps.
 - **A shared link previews the airport:** its name and codes beside its map, always the light one, with the OpenStreetMap credit. The start page has a picture of its own.
 - **A change to an airport shows after about an hour.** The first visitor after that may still see the older map, for up to a day.
 
