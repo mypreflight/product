@@ -36,6 +36,8 @@ The two forms are not interchangeable. Never bold the whole logotype.
 
 **MyPreflight Maps has its own splash:** the end of runway 33 at Warsaw Chopin, drawn as MyPreflight Map draws it, with its red number and the logotype followed by "Maps". It fills the screen, in light and dark, instead of the Gray 50 ground below.
 
+The rest of how Maps looks and sounds is in [MyPreflight Maps brand](maps.md).
+
 The Maps icon comes from the mypreflight/maps-app repo, the others from mypreflight.io. The wordmark is live text in Noto Sans, not an image: set it with the weights above.
 
 The name, the logo and everything in `assets/` are not covered by this repo's CC BY 4.0 licence. All rights reserved.
