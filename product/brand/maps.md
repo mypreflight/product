@@ -115,7 +115,7 @@ The map in the app is MyPreflight Map, the same drawing the Tracker app uses. It
 - Every airport is its own dot, never grouped. A filled dot is a Flagship airport, a ring is any other.
 - Codes come first, names closer in, and then the drawing takes over from the dot.
 - Gates are off until someone turns them on.
-- The words "For flight simulation only" and the credit to OpenStreetMap contributors are always on screen.
+- The map always says it is for simulation only, and credits OpenStreetMap contributors.
 
 ## Preview pictures
 
@@ -128,13 +128,13 @@ Paste an airport's address into Discord and this is what appears: its name, its 
 - **Name**: Noto Sans 700, 56 px. 48 px above 20 letters, 42 px above 30
 - **Codes**: Roboto Mono 500, 34 px, Indigo 600
 - **Place**: Noto Sans 400, 24 px
-- **Logo**: 50 px pin, 30 px name
+- **Logo**: 48 px pin, 30 px name
 - **Airport**: Runways and aprons fit a box of 610 × 480 px
 
 - Words on the left, the airport on the right with north up, the logo at the bottom left.
 - Always the light colours, because the picture lands on pages we don't control.
 - A runway number that would cover another moves along its runway, or is left out.
-- The credit line stays at the bottom right.
+- The credit line stays at the bottom right, on a light plate.
 - An airport that can't be drawn shows the site's own picture instead of a half-finished one.
 
 ## Interface
@@ -162,5 +162,5 @@ Maps speaks like the rest of MyPreflight: calm, exact and short. It never sounds
 - Name the airport and count what it has. A number says more than "detailed".
 - Call it a map for flight simulation. Never suggest real-world navigation.
 - An error says what happened and what to do next.
-- No em dashes, no exclamation marks, no superlatives.
-- Changelog entries and Discord posts show the real app or a real preview picture, one change at a time.
+- No em dashes and no superlatives. An exclamation mark only in the bold first line of a Discord post.
+- Changelog entries and Discord posts show the real app or a real preview picture, one change at a time. Their slides carry the Maps logo at the top left.
