@@ -69,8 +69,9 @@ Both are version 1.0, effective 1 September 2026. They state exactly what data i
   - IP address, browser and device details, session identifiers, cookies and preferences, usage events, security and audit logs.
 - **Why:** to run and secure the account and its features, answer support, prevent abuse, diagnose faults and meet legal duties. Each purpose has its GDPR legal basis listed on the page.
 - **Email:** no promotional or marketing email. Operational messages only: account verification, security notices, password resets, service notifications and support replies.
-- **Providers named:** DigitalOcean (hosting), Google Sign-In, Discord login, Google reCAPTCHA, Leaflet and OpenStreetMap. Some process data outside the EEA under recognised safeguards such as Standard Contractual Clauses.
-- **Cookies:** necessary and preference cookies only, plus Google's when the user signs in with Google or meets a protected form. No advertising or analytics trackers.
+- **Providers named:** DigitalOcean (hosting), Google Sign-In, Discord login, Google reCAPTCHA, Leaflet and OpenStreetMap, Cloudflare Web Analytics (MyPreflight Maps only). Some process data outside the EEA under recognised safeguards such as Standard Contractual Clauses.
+- **Cookies:** necessary and preference cookies only, plus Google's when the user signs in with Google or meets a protected form. No advertising trackers, and no analytics in the app or on mypreflight.io.
+- **Counting visits:** MyPreflight Maps uses Cloudflare Web Analytics for page visits, referrers, countries and browser types. It sets no cookies and stores nothing on the device, so there is no consent banner. Google Analytics was turned down because it needs one.
 - **Retention:**
 
   | Data | Kept |
