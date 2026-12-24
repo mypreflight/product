@@ -142,6 +142,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 ## Taxiways
 
 - Real taxiways with their real letters, from OpenStreetMap.
+- **Taxilanes,** the routes between the stands, are taxiways like any other: the same line, width and letters. Pilots need them to find their stand.
 - **Width:** 23 m for a taxiway with a letter, 15 m for a connector without one, and never thinner than 1.5 px.
 - **Smooth:** bends are curves, and the inside corners of junctions are rounded, T-junctions and runway entries included. Straights don't wobble. Smoothing moves a line by 6 m at most.
 - **Centreline:** yellow, 0.9 m wide, curving out onto the runway as real paint does.
@@ -169,6 +170,7 @@ For the runway the pilot is approaching, the map draws the feather used on instr
 - **Stand number:** bold 12 px dark blue text on the line, 28 m behind the stop. When it doesn't fit, it slides along its own line, 8 m at a time, before it is left out.
 - **A stand an aircraft drives through** has a taxiway at both ends, so its number sits in the middle.
 - **Where a stand is** comes from its painted line, not from a separate point.
+- **A line two stands share** is not a stand. Vienna's "F04;H41" is the stretch both lines run over: the line is drawn, without a number.
 - **Main stands before their halves:** when there isn't room for all, 14 stays and 14L and 14R wait for a closer zoom.
 - **Gate:** a yellow plate with near-black bold 13 px text and no icon, like the signs in a terminal. The lettering is the kind used on airport signs, or the app's own font where that isn't available.
 - **Who gives way:** a stand number gives way to gates, apron names and terminal names.
@@ -349,7 +351,8 @@ What to know when reading it:
 These show wrongly on today's maps too:
 
 - **Displaced thresholds** are missing or measured from the wrong point. Runway 33 at Warsaw has one of 657 m and we hold none; runway 29 has 493 m and we hold 350 m. At Hong Kong 07L, 07C, 07R and 25R start at the displaced threshold, without the pavement before it.
-- **Stand positions** are wrong for some stands: at Warsaw 13, 13L, 13R, 14, 14L, 14R, 19 and 47, and at Frankfurt 64 of 276, most of which sit on the taxiway instead of at the stop.
+- **Stand positions** are wrong for some stands: at Warsaw 13, 13L, 13R, 14, 14L, 14R, 19 and 47, and at Frankfurt 64 of 276, most of which sit on the taxiway instead of at the stop. At New York JFK 27 of 240 did, because the taxilanes beside them were missing. Importing it again moves them; check H2, H3, H7, D3 and 29B, which end up further from the terminal.
+- **Stands that aren't stands:** ten at Vienna and one at Paris Charles de Gaulle are lines two stands share. They stay until Operations accept their removal in the review.
 - **Runway 18 at Frankfurt** is drawn at 180° instead of 179.62°, which puts its far end 27 m off.
 
 ## What is assumed
