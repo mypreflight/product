@@ -60,6 +60,6 @@ The one deliberate exception to "no generated content" is postcards: AI-generate
 | Transponder | Windows only |
 | Language | English |
 | mypreflight.io | Static homepage, product page, documentation, sign-in links |
-| app.mypreflight.io | The app |
-| maps.mypreflight.io | MyPreflight Maps: any airport on MyPreflight Map, without an account |
+| app.mypreflight.io | The app, called the Tracker app where it stands beside the Maps app and the Transponder, as in the changelog |
+| maps.mypreflight.io | MyPreflight Maps, the Maps app in the changelog: any airport on MyPreflight Map, without an account |
 | Licence | Open source; see `decisions.md` |
