@@ -30,7 +30,7 @@ The name is written in lowercase with "preflight" in bold, and Maps follows in a
 - **The drawing of an airport**: MyPreflight Map, without the s
 
 - The name is Gray 700 on light and white on dark. Maps is Gray 500 on light and Gray 400 on dark.
-- Large, as on the splash, the wordmark stands alone. In the app's panel and on a preview picture it has the pin.
+- Large, as on the splash, the wordmark stands alone. In the app, on a phone too, and on a preview picture it has the pin.
 - The pin is 1.6 times as tall as the type size, and the gap is 0.45 times the type size.
 - Leave free space of half the pin's height on every side.
 - The smallest logo has 16 px type. Below that, use the pin alone.
@@ -142,10 +142,13 @@ Paste an airport's address into Discord and this is what appears: its name, its 
 
 **One panel, and the map keeps the rest.**
 
-On a computer the panel sits at the top left. On a phone it sits at the bottom, where a thumb reaches it. Nothing else floats over the map except the zoom, the theme and the way to MyPreflight.
+On a computer the panel sits at the top left. On a phone the logo and the search stand at the top, and the panel is a sheet at the bottom, where a thumb reaches it. Nothing else floats over the map except the zoom, the theme, the credits, the way to MyPreflight and, while the map is turned, the compass.
 
 - Panels are flat: white or Gray 900, a 1 px border, 12 px corners, no shadow.
 - Buttons and fields have 8 px corners, and are at least 44 px tall on a touch screen.
+- On a phone the logo stands straight on the map, with a thin outline of the land around its letters so it reads over anything.
+- On a phone the map fades into the bar above it, which has the colour of the sheet, in a browser and on a home screen alike.
+- The compass needle is gray, because red belongs to runway numbers.
 - One indigo button at most. Open MyPreflight is a quiet one.
 - The dot fades out as the drawing fades in, over 300 ms. With reduced motion on, it just changes.
 - Every control shows a focus ring and can be reached with the keyboard.
