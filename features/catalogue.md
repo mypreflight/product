@@ -155,7 +155,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Account menu | Your name and email, Settings, the Discord community, the theme, What's new with your version, and Sign out behind the button with your initials, top right on a tablet or computer | Live | — |
 | Light and dark | Follows your system theme, or pick Light or Dark in the account menu | Live | Accessibility and theming |
 | Website | mypreflight.io marketing page with FAQ | Live | — |
-| Changelog | Every change a pilot will notice, newest first, with the screen before and after it | Live | — |
+| Changelog | Every change a pilot will notice, newest first, with the screen before and after it. The Tracker app, the Maps app and the Transponder each have their own | Live | — |
 
 ## In the brief, not built yet
 
