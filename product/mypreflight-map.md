@@ -209,6 +209,7 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 
 - **Closed if either says so.** One of the two is enough, and the map never decides between them. A runway the ATIS has in use while a NOTAM closes it is red.
 - **Red means certain:** closed now, for every aircraft, and a place the map can draw. Everything else is listed in words over the map as "closures not on the map": a closure for some aircraft only, one whose place the map can't find, and an ATIS or NOTAM that closes something in words we can't read. Nothing closed goes unsaid.
+- **Only a current ATIS counts.** One more than 6 hours old colours nothing, neither red nor green. NOTAMs still do.
 - **Closures have hours.** Many NOTAMs close a runway only for part of each day. Two of Frankfurt's in December 2026 read "DAILY 2200-0330 RWY 07L/25R CLSD" and "DAILY 2200-0400 RWY 18 CLSD". The runway is red in those hours, not for the whole period the NOTAM runs. A closure counts at this moment, not at the time the pilot will be there.
 - **Red always says why.** Pressing a closed runway or taxiway, its letter or its oval outlines it and opens a popup with every ATIS and NOTAM that closes it, their own words and, for a NOTAM, when it ends. In the Airports library and the pinned airport drawer each name leads to that ATIS or NOTAM. Tracking and Operations' maps show the popup without the links.
 - **Picking is never blocked.** The stand and runway pickers paint closures too, but a press there picks. The runway picker names who closes a runway, and it can still be picked.
