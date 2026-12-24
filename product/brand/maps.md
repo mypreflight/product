@@ -43,9 +43,10 @@ The pin tells Maps apart from the Tracker app at a glance. The Tracker app is th
 
 - On an icon the pin is white, the tile is Indigo 500, and the mark inside is the same indigo.
 - On a page or a picture the pin itself is Indigo 500 and the mark is white.
-- Below 48 px use the favicon file: the same pin, larger in its tile and without the shadow.
+- On an icon the pin stands in the middle and takes about 70% of the tile's height, so it never comes near the edge.
+- Below 48 px use the favicon file: the same pin, larger in its tile.
 - The pin is the logo, never a marker. On the map, airports are dots.
-- No gradients, no outlines, no other colours.
+- No gradients, no shadows, no outlines, no other colours.
 
 ## The runway
 
