@@ -29,9 +29,12 @@ The two forms are not interchangeable. Never bold the whole logotype.
 | `assets/mypreflight-mark.svg` | The mark, vector, indigo `#6875F5` |
 | `assets/mypreflight-icon-512.png` | App icon, 512 × 512 |
 | `assets/mypreflight-icon-180.png` | Touch icon, 180 × 180 |
+| `assets/mypreflight-maps-icon-512.png` | MyPreflight Maps icon, 512 × 512 |
 | `assets/mypreflight-social-card.png` | Social card, 1200 × 630: mark, logotype, headline and a live-map screenshot |
 
-All four were downloaded from mypreflight.io. The wordmark is live text in Noto Sans, not an image: set it with the weights above.
+**MyPreflight Maps has its own icon:** the mark in white on Indigo 500, with Warsaw Chopin's two runways behind it in Indigo 600. The main app has the mark in indigo on Gray 50, so the two are easy to tell apart. At tab size the runways are left out.
+
+The Maps icon comes from the mypreflight/maps-app repo, the others from mypreflight.io. The wordmark is live text in Noto Sans, not an image: set it with the weights above.
 
 The name, the logo and everything in `assets/` are not covered by this repo's CC BY 4.0 licence. All rights reserved.
 
@@ -42,7 +45,7 @@ The name, the logo and everything in `assets/` are not covered by this repo's CC
 | Primary accent | Indigo 500 | `#6875f5` |
 | Accent hover, pressed | Indigo 600 | `#5850ec` |
 | Accent tint | Indigo 50 | `#f0f5ff` |
-| Brand background (splash, icons) | Gray 50 | `#f9fafb` |
+| Brand background (splash, app icon) | Gray 50 | `#f9fafb` |
 | App shell background (light) | Gray 100 | `#f3f4f6` |
 | Dark background | Gray 950 | `#030712` |
 | Body text (light) | Gray 800 | `#1f2937` |
