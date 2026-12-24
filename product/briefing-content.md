@@ -174,7 +174,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
 ## NOTAMs
 
-- Read from the FAA for every airport we hold, worldwide, and kept up to date through the day. The list says when it was last checked. A cancelled or replaced NOTAM disappears.
+- Read from the FAA for every airport we hold, worldwide, and kept up to date through the day. The list says when it was last checked. A cancelled or replaced NOTAM disappears. The FAA's own test messages, such as "RWY 04R CLSD AUTOMATED TEST", are never shown.
 - Until an airport's NOTAMs are first read from the FAA, and when the FAA can't be read for 6 hours, they come from the imported SimBrief OFP, for every airport in it: departure, destination, the alternates and the ETOPS airports. Then an import replaces the NOTAMs of the airports in that plan only, and the list says they came with a flight plan.
 - NOTAMs for flight information regions aren't kept.
 - What a NOTAM closes, and in which hours, is read by fixed rules and shown on the airport map; see [MyPreflight Map](mypreflight-map.md#open-closed-and-too-narrow). The NOTAM's own text is always there to read.
