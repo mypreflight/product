@@ -114,7 +114,7 @@ Three rules follow from this order:
 - **Threshold bars** start 6 m in and are 30 m long. **Touchdown bars** are 22.5 m long, in groups of three, two, two, one and one, at 152, 457, 610, 762 and 914 m. The **aiming point** is 45 m long, 311 m from the threshold, on runways of 1,200 m and more.
 - The designator oval with the course at each runway end and the length in metres and feet follow Airport chart in [the design rules](brand/design-rules.md). The length never covers a painted number.
 
-- **A runway in use or yours** has the tint of Airport chart, green for the ATIS and orange for the flight's own, with a hairline outline in the same colour. The outline stays thin at every zoom.
+- **A runway in use or yours** has the tint of Airport chart, green for the ATIS and orange for the flight's own, with a hairline outline in the same colour. The outline stays thin at every zoom. A closed runway is red and has no outline, not even when it is the flight's own.
 
 - **Stopways** are grey with yellow chevrons every 30 m, and never look like runway.
 - **PAPI** is four small lights, two red and two white, at its real place beside the runway, with no label. The colours are the standard "on glide path" picture, not a live reading.
@@ -194,29 +194,26 @@ Solar farms and other things beside the runways aren't drawn.
 
 ## Open, closed and too narrow
 
-Planned to follow soon after the map itself: the map shows what the ATIS and the NOTAMs say, and what the pilot's own aircraft can use.
+The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft can use is planned.
 
-| What | How it shows |
-| --- | --- |
-| Runway closed by a NOTAM | Red |
-| Runway in use for arrivals | A green overlay |
-| Taxiway closed | Red |
-| Taxiway too narrow for the flight's aircraft, where its wingspan limit is mapped | Red |
-| ILS barb to a closed runway | Red, like the runway |
-| ILS barb to an open runway the ATIS lists for arrivals | Green |
+| What | How it shows | Status |
+| --- | --- | --- |
+| Runway closed by the ATIS or a NOTAM | Red, with no outline and its usual maroon ovals | Live |
+| Taxiway closed by the ATIS or a NOTAM, whole or between two points | Red, only the closed stretch | Live |
+| Runway in use | Its usual asphalt with 25% green, a green outline and green ovals | Live |
+| Taxiway too narrow for the flight's aircraft, where its wingspan limit is mapped | Red | Planned |
+| ILS barb to a closed runway | Red, like the runway | Planned |
+| ILS barb to an open runway the ATIS lists for arrivals | Green | Planned |
 
-- **Closures have hours.** Many NOTAMs close a runway only for part of each day. Two of Frankfurt's in December 2026 read "DAILY 2200-0330 RWY 07L/25R CLSD" and "DAILY 2200-0400 RWY 18 CLSD". The runway is red in those hours, not for the whole period the NOTAM runs.
+- **Closed if either says so.** One of the two is enough, and the map never decides between them. A runway the ATIS has in use while a NOTAM closes it is red.
+- **Red means certain:** closed now, for every aircraft, and a place the map can draw. Everything else is listed in words over the map as "closures not on the map": a closure for some aircraft only, one whose place the map can't find, and an ATIS or NOTAM that closes something in words we can't read. Nothing closed goes unsaid.
+- **Closures have hours.** Many NOTAMs close a runway only for part of each day. Two of Frankfurt's in December 2026 read "DAILY 2200-0330 RWY 07L/25R CLSD" and "DAILY 2200-0400 RWY 18 CLSD". The runway is red in those hours, not for the whole period the NOTAM runs. A closure counts at this moment, not at the time the pilot will be there.
+- **Red always says why.** Pressing a closed runway or taxiway, its letter or its oval outlines it and opens a popup with every ATIS and NOTAM that closes it, their own words and, for a NOTAM, when it ends. In the Airports library and the pinned airport drawer each name leads to that ATIS or NOTAM. Tracking and Operations' maps show the popup without the links.
+- **Picking is never blocked.** The stand and runway pickers paint closures too, but a press there picks. The runway picker names who closes a runway, and it can still be picked.
+- The live map and MyPreflight Maps show no closures.
 - More of the same kind will follow. These are the first.
 
-**Open:** what shows when two rules meet, such as a runway the ATIS has in use while a NOTAM closes it.
-
-**Open:** how a taxiway that is closed only in part shows. Frankfurt's "TWY W SOUTH OF DP2 CLSD" names a stretch, not a whole taxiway.
-
 **Open:** how to tell closed from too narrow, since both are red.
-
-**Open:** whether a closure counts at this moment or at the time the pilot will be there.
-
-**Open:** a fresher source of NOTAMs. Today they come with the SimBrief plan and don't change after the import.
 
 **Open:** where each aircraft's wingspan comes from. We don't hold it yet.
 
@@ -271,6 +268,7 @@ The pilot can switch off four layers: runways, terminals, stands and gates. Taxi
 | Stopway | `#77818a` | `#3b444b` |
 | Far-out label, code | `#2f3840` | `#e2e8ed` |
 | Far-out label, name | `#4b5560` | `#b4bec7` |
+| Closed runway or taxiway | `#f71365` | `#e9155f` |
 | ILS barb, line | `#c96a17` | `#ef8f3c` |
 | ILS barb, shaded half | `#ef8f3c` at 45% | `#ef8f3c` at 35% |
 | ILS barb, label | `#3f4a54` | `#cbd5dd` |
@@ -287,6 +285,7 @@ The same in light and dark:
 | De-icing pad name | `#143a50` |
 | Runway paint | `#f8fafc` |
 | Stopway chevrons | `#facc15` |
+| Runway in use | 25% `#37f632` over the asphalt |
 | Red lights, white lights | `#ff2b3a`, `#ffffff`, both edged `#1f2b33` |
 
 ## Where the data comes from
