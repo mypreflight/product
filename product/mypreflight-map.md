@@ -47,6 +47,7 @@ A public site at maps.mypreflight.io whose only job is to show an airport on MyP
 - **The list follows the map:** it holds the airports in view. A search by name, city, country or code covers all of them.
 - **Switches** for runways, terminals, stands and gates, each with how many the airport has. Gates start switched off, which leaves stand numbers more room.
 - It shows the airport only: no runway in use, no weather, no NOTAMs and no flight.
+- **It is on the homepage.** A section of mypreflight.io shows the live map close up on a stand area, with five airports to switch between and a field that opens any other on MyPreflight Maps. The map there shows one airport with its zoom buttons and credits, and follows the homepage's theme. It is a picture until the visitor asks to explore it, and on a phone the picture opens MyPreflight Maps. Visits are counted on MyPreflight Maps only, never on the homepage.
 - It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only, and names its author beside the map credits.
 - **It is meant to be found.** Every airport has a page of its own that search engines can list, with its name, codes, runways and how many terminals, stands and gates it has. The ICAO address is the official one, and the IATA address counts as the same page. An airport added today gets its page overnight; its address opens the map straight away.
 - **It can be installed** like the main app, with its own icon, splash and tab icon. On a home screen it is called Maps.
