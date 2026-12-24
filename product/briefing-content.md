@@ -155,11 +155,13 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Raw ATIS, METAR and TAF per airport and per source: aviationweather.gov (METAR, TAF) and SayIntentions (ATIS, METAR, TAF). Each pilot picks one of these two as their default source.
 - Three more sources give ATIS only: the FAA's real digital ATIS for US airports, real digital ATIS that aircraft requested over datalink worldwide (atis.guru), and VATSIM controllers' ATIS. An airport with a separate arrival and departure ATIS keeps both, and each ATIS carries the time its source published it. An ATIS a source stops publishing disappears, such as when a VATSIM controller logs off.
 - Each ATIS, from any source, carries the runways in use for arrivals and for departures, always runways the airport has. A runway the ATIS names only as closed, out of service, for holding short, for the wind or in its NOTAMs doesn't count. A runway put in use without saying for what counts for both on a combined ATIS, and for its own side on a separate arrival or departure ATIS. METAR and TAF carry no runways.
-- Pilots pick the ATIS from SayIntentions or Real. Real is the newer of the FAA's and atis.guru's ATIS for that airport and end, so it isn't a third choice of its own. Each pilot sets a default in Settings, next to the weather source, and can switch in the briefing and the runway picker. VATSIM ATIS is collected but not offered.
+- Pilots pick the ATIS from SayIntentions or Real. Where the ATIS stands beside a map, the switch changes the map too. Real is the newer of the FAA's and atis.guru's ATIS for that airport and end, so it isn't a third choice of its own. Each pilot sets a default in Settings, next to the weather source, and can switch in the briefing and the runway picker. VATSIM ATIS is collected but not offered.
 - Each ATIS also says what it closes: runways and taxiways, whole or in part. A closure in words the rules can't read is never guessed; the pilot is pointed to the ATIS instead.
 - The ATIS information letter is read from the ATIS text, such as "information Kilo" or "INFO K".
 - METAR and TAF are kept without the METAR or TAF word in front, which only repeats what the report is. A SPECI, and an amendment or correction marker, stay.
 - An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others. Reports stay when monitoring ends: an airport no flight is using keeps its last reports, unrefreshed, until a flight uses it again.
+- A new airport gets its weather and ATIS as soon as it is created, and its ATIS is read again once OpenStreetMap has given it runways, because an ATIS names runways.
+- **An ATIS more than 6 hours old no longer says what is in use or closed.** Its text, time and age still show, but no map, runway list or chip goes by it.
 - Weather is public. An airport with nothing stored shows an empty list, not an error.
 
 ## Airport, stand and runway
@@ -175,6 +177,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 ## NOTAMs
 
 - Read from the FAA for every airport we hold, worldwide, and kept up to date through the day. The list says when it was last checked. A cancelled or replaced NOTAM disappears. The FAA's own test messages, such as "RWY 04R CLSD AUTOMATED TEST", are never shown.
+- A new airport's NOTAMs are read from the FAA as soon as it is created. Importing a flight, or accepting a newer plan for one, reads what the FAA changed at once, for every airport in the plan and all others. The FAA allows one read every 3 minutes, so either may wait its turn: a new airport goes next, and other airports are never more than about 10 minutes behind.
 - Until an airport's NOTAMs are first read from the FAA, and when the FAA can't be read for 6 hours, they come from the imported SimBrief OFP, for every airport in it: departure, destination, the alternates and the ETOPS airports. Then an import replaces the NOTAMs of the airports in that plan only, and the list says they came with a flight plan.
 - NOTAMs for flight information regions aren't kept.
 - What a NOTAM closes, and in which hours, is read by fixed rules and shown on the airport map; see [MyPreflight Map](mypreflight-map.md#open-closed-and-too-narrow). The NOTAM's own text is always there to read.
