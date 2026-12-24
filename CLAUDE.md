@@ -20,6 +20,7 @@ Reading this by URL? Every path below resolves under `https://raw.githubusercont
 | Adding or refreshing data (airports, aircraft, weather, procedures) | `product/data-sources.md`, `product/platform-rules.md` |
 | Working on how the product looks | `product/brand/design-rules.md`, `product/brand/identity.md` |
 | Working on the airport map for finding your way on the ground | `product/mypreflight-map.md`, `product/brand/design-rules.md` (Maps) |
+| Working on how MyPreflight Maps, the public airport map, looks or sounds | `product/brand/maps.md`, `product/brand/identity.md` |
 | Touching accounts, privacy, emails or moderation | `product/accounts-and-privacy.md` |
 | Working on pricing, competitors or the launch | `product/business.md`, `product/competition.md`, `product/launch.md` |
 | Writing a social post, release note, changelog entry or marketing copy | `product/brand/voice.md`, `product/brand/marketing.md`, `product/brand/screenshots.md`, `features/catalogue.md` |
