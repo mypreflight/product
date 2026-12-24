@@ -32,7 +32,9 @@ The two forms are not interchangeable. Never bold the whole logotype.
 | `assets/mypreflight-maps-icon-512.png` | MyPreflight Maps icon, 512 × 512 |
 | `assets/mypreflight-social-card.png` | Social card, 1200 × 630: mark, logotype, headline and a live-map screenshot |
 
-**MyPreflight Maps has its own icon:** the mark in white on Indigo 500, with Warsaw Chopin's two runways behind it in Indigo 600. The main app has the mark in indigo on Gray 50, so the two are easy to tell apart. At tab size the runways are left out.
+**MyPreflight Maps has its own icon:** a white map pin on Indigo 500 with the mark inside, in indigo. The main app has the mark in indigo on Gray 50, so the two are easy to tell apart.
+
+**MyPreflight Maps has its own splash:** the end of runway 33 at Warsaw Chopin, drawn as MyPreflight Map draws it, with its red number and the logotype followed by "Maps". It fills the screen, in light and dark, instead of the Gray 50 ground below.
 
 The Maps icon comes from the mypreflight/maps-app repo, the others from mypreflight.io. The wordmark is live text in Noto Sans, not an image: set it with the weights above.
 
