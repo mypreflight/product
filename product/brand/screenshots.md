@@ -2,7 +2,7 @@
 
 Which screens to capture for which feature, in what state.
 
-Last reviewed: 2026-12-19
+Last reviewed: 2026-12-25
 
 ## Rules
 
@@ -24,25 +24,29 @@ The demo flights are dated January and June 2026. Captured on today's date, ever
 
 The demo Pacific and North Atlantic tracks follow the real clock instead: whatever today is, every track of both systems, in both directions, is in force from a few hours ago until about half a day ahead. With the browser's clock moved to a demo flight's day, none of them is in force and the map shows no tracks, so capture them on today's clock.
 
-## Before and after graphics
+## Release slides
 
-Release posts about a redesign compare the previous release with the new one:
+The picture in a Discord release post shows the new part of the product, close up, beside the feature's name:
 
-- One change per graphic, at 1920×1080: a claim headline, two or three lines of explanation, a Before and an After line, then the two crops side by side.
-- Both crops are real captures. Run the previous release next to the new one against the same demo data, with the same clock, theme and viewport.
-- The graphic stands on a background drawn from what shipped, never on the flat page colour: the airport with its runways in use for an airport feature, the route or the fuel along it for a flight plan, the sky over the city at that hour for a place. A change with none of its own takes the flight or the airport its crops show. It comes from the same demo data as the crops, so it shows nothing the app doesn't, and it fades under the headline and the explanation so the words read first.
-- A dashed amber ring marks what changed in the Before crop, a solid indigo ring in the After crop.
-- When a crop shows a value typed for the shot, the footer says so, and that nothing was submitted. Open dialogs and cancel; never move a demo flight on.
-- Alternate light and dark across the set.
+- The product, its version and its date run across the top, so it reads as a release. Then the feature's name, one sentence, and a real capture large enough to read in the channel without opening it.
+- One slide per post is the norm. Add another only for a part of the feature the first can't show.
+- Text is mid-sized: about 22 px for the name and 11 px for the sentence at the width Discord shows it.
+- No drawn background and no before and after pair. Slides are pictures, not video.
+- **A slide on a flat colour is only for the biggest releases, and Oskar is asked every time before one is made.** The colour comes from the feature, such as the red of a closed runway.
+- Every slide says it's for flight simulation only. One that shows a demo flight says so, and one that shows a map credits OpenStreetMap.
+- When a capture shows a value typed for the shot, the slide says so, and that nothing was submitted. Open dialogs and cancel; never move a demo flight on.
+
+Why: on 25 December 2026 Oskar called the backgrounds pointless and the text too small, and picked the close-up out of three directions.
 
 ## Changelog entries
 
-The website's changelog uses the captures behind the before and after graphics, not the rendered slides:
+The website's changelog is where before and after are compared. It uses raw captures, not release slides:
 
 - The same before and after pair, cropped to the part of the screen that changed, so a reader can switch between them in place. Both crops are the same region, at 2× scale.
 - Both themes, one file each.
 - A new screen with nothing before it shows only the after. A change with nothing to see gets no screenshot.
-- Unlike the graphics, an entry says nothing about demo data or the shifted clock. It notes only a value typed for the shot or a cancelled dialog.
+- Both are real captures: the previous release and the new one, against the same demo data, with the same clock, theme and viewport.
+- Unlike the slides, an entry says nothing about demo data or the shifted clock. It notes only a value typed for the shot or a cancelled dialog.
 
 ## Shot list
 
