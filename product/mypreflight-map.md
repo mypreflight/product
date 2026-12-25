@@ -62,7 +62,7 @@ A public site at maps.mypreflight.io whose only job is to show an airport on MyP
 
 ## Zoom
 
-Zooming is smooth: the wheel and the trackpad glide and stop anywhere, never in steps. As the pilot zooms in, the airport builds up in five stages.
+Zooming is smooth: the wheel and the trackpad glide to a stop anywhere, never in steps (see Zooming under Maps in the [design rules](brand/design-rules.md)). As the pilot zooms in, the airport builds up in five stages.
 
 1. **Far out:** only the runways, in one contrasting grey, and the airport's label.
 2. **Closer:** the airport's shape fades in and the label fades out.
@@ -233,6 +233,7 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 - Dragging the map brings in new ground and new labels as it moves, not when the pilot lets go.
 - Nothing is redrawn, moved or flashed when the pilot lets go.
 - Dragging and zooming stay smooth at the largest airports. Frankfurt, with about 600 taxiway pieces, 440 stand lines and 1,360 approach lights, is the measure.
+- During a zoom the drawing comes first. Taxiway names, stand names and airport codes may follow a moment later, so that the zoom never waits for them.
 - An airport shows at once when its map is opened. Waiting for the airport is never acceptable.
 - Labels never overlap. One that doesn't fit is left out until there is room.
 - It works at phone width.
