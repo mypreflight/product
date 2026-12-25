@@ -46,7 +46,7 @@ The pin tells Maps apart from the Tracker app at a glance. The Tracker app is th
 - On a page or a picture the pin itself is Indigo 500 and the mark is white.
 - On an icon the pin stands in the middle and takes about 70% of the tile's height, so it never comes near the edge.
 - Below 48 px use the favicon file: the same pin, larger in its tile.
-- The pin is the logo, never a marker. On the map, airports are dots.
+- The pin is the logo, never a marker. On the map, airports have icons of their own.
 - No gradients, no shadows, no outlines, no other colours.
 
 ## The runway
@@ -115,8 +115,9 @@ The map in the app is MyPreflight Map, the same drawing the Tracker app uses. It
 - **The simple drawing**: On the splash and the preview pictures: boundary, aprons, taxiways, terminals and runways, drawn wider so they read when small.
 
 - The basemap is pale gray in light and near black in dark, with few labels, so the airport is the only thing with contrast.
-- Every airport is its own dot, never grouped. A filled dot is a Flagship airport, a ring is any other.
-- Codes come first, names closer in, and then the drawing takes over from the dot.
+- Every airport has its own icon, never grouped. The shape is its type: a ring with a filled centre for an international hub, a filled circle for a commercial airport, a small ring for a local one, a diamond for business jets. The busiest are larger.
+- Icons are gray, in the ink of the map. Only the one under the pointer turns indigo.
+- Codes come first, names closer in, and then the drawing takes over from the icon.
 - Gates are off until someone turns them on.
 - The map always says it is for simulation only, and credits OpenStreetMap contributors.
 
@@ -156,7 +157,7 @@ The search bar, with the pin in it, stands at the top: at the left on a computer
 - On a phone the map fades into the bar above it, which has the colour of the sheet, in a browser and on a home screen alike.
 - The compass needle is gray, because red belongs to runway numbers.
 - One indigo button at most. Open MyPreflight is a quiet one.
-- The dot fades out as the drawing fades in, over 300 ms. With reduced motion on, it just changes.
+- The icon fades out as the drawing fades in, over 300 ms. With reduced motion on, it just changes.
 - Every control shows a focus ring and can be reached with the keyboard.
 
 ## Words
