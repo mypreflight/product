@@ -1,0 +1,8 @@
+# By default, the backs team reviews every change
+*                         @mypreflight/backs
+
+# Files and directories required to be reviewed by the admins
+/.github/                 @mypreflight/admins
+/.gitignore               @mypreflight/admins
+/.markdownlint-cli2.jsonc @mypreflight/admins
+/CLAUDE.md                @mypreflight/admins
