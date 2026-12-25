@@ -2,7 +2,7 @@
 
 The airport map a pilot uses to find their way on the ground in the simulator: what it shows, how it looks, when each thing appears, and what the data can't give us.
 
-Last reviewed: 2026-12-24
+Last reviewed: 2026-12-25
 
 **Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Tracking when the pilot chooses it, on the live map when a visitor asks for an airport, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
@@ -53,7 +53,7 @@ A public site at maps.mypreflight.io whose only job is to show an airport on MyP
 - It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only, and names its author beside the map credits.
 - **It is meant to be found.** Every airport has a page of its own that search engines can list, with its name, codes, runways and how many terminals, stands and gates it has. The ICAO address is the official one, and the IATA address counts as the same page. An airport added today gets its page overnight; its address opens the map straight away.
 - **It can be installed** like the main app, with its own icon, splash and tab icon. On a home screen it is called Maps.
-- **A shared link previews the airport:** its name and codes beside a simplified drawing of the airport in the colours of the splash, always the light ones, with the OpenStreetMap credit. The start page has a picture of its own, with runway 33 at Warsaw Chopin.
+- **A shared link previews the airport:** its ICAO code and its name, set large enough to read in a chat, beside a simplified drawing of the airport in the colours of the splash, always the light ones. The picture is an illustration, so it carries no credit; the page it opens does. The start page has a picture of its own, with runway 33 at Warsaw Chopin.
 - **A change to an airport shows after about an hour.** The first visitor after that may still see the older map, for up to a day.
 
 ## Zoom

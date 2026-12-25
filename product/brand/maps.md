@@ -2,7 +2,7 @@
 
 How MyPreflight Maps, the public airport map, looks and sounds.
 
-Last reviewed: 2026-12-24
+Last reviewed: 2026-12-25
 
 The illustrated version, with the files to download, is the brandbook at [mypreflight.io/brand/maps](https://mypreflight.io/brand/maps). It lives on the website for now. The two say the same: change them together. What Maps does is in [MyPreflight Map](../mypreflight-map.md).
 
@@ -71,7 +71,7 @@ Indigo marks the pin and what you can press. Words are gray. Everything else is 
 | Name | Light | Dark | Use |
 | --- | --- | --- | --- |
 | Indigo 500 | `#6875f5` | `#6875f5` | The pin, the icon tile, the focus ring |
-| Indigo 600 | `#5850ec` | `#5850ec` | The one main button, airport codes on a preview picture |
+| Indigo 600 | `#5850ec` | `#5850ec` | The one main button, the plate behind the code on a preview picture |
 | Name | `#374151` | `#ffffff` | The name in the logo and body text |
 | Maps | `#6b7280` | `#9ca3af` | The word Maps in the logo |
 
@@ -99,8 +99,8 @@ Indigo marks the pin and what you can press. Words are gray. Everything else is 
 Two typefaces, the same two as the rest of MyPreflight. Anything a pilot would read out letter by letter is in Roboto Mono, so codes line up in a list.
 
 - Noto Sans in 400 and 700. The interface also uses 600 for an airport's name.
-- Roboto Mono in 500 for airport codes and counts, in 700 for runway numbers.
-- Write codes in capitals, ICAO first, then a middle dot, then IATA.
+- Roboto Mono in 500 for airport codes and counts, in 700 for runway numbers and the code on a preview picture.
+- Write codes in capitals, ICAO first, then a middle dot, then IATA. A preview picture shows the ICAO code alone.
 - Sentence case for every label and heading. Only codes are in capitals.
 
 ## The map
@@ -122,20 +122,23 @@ The map in the app is MyPreflight Map, the same drawing the Tracker app uses. It
 
 **Every airport has its own picture when its link is shared.**
 
-Paste an airport's address into Discord and this is what appears: its name, its codes and its own runways on the ground colours of the splash. The build draws them all, so nobody draws one by hand.
+Paste an airport's address into Discord and this is what appears: its ICAO code, its name and its own runways on the ground colours of the splash. A chat shows the picture at about a third of its size, so every word is set large. The build draws them all, so nobody draws one by hand.
 
 - **Size**: 1200 × 630 px, JPEG
-- **Words**: A column 400 px wide, 60 px from the left edge
-- **Name**: Noto Sans 700, 56 px. 48 px above 20 letters, 42 px above 30
-- **Codes**: Roboto Mono 500, 34 px, Indigo 600
-- **Place**: Noto Sans 400, 24 px
-- **Logo**: 48 px pin, 30 px name
-- **Airport**: Runways and aprons fit a box of 610 × 480 px
+- **Words**: A column 568 px wide, 56 px from the left edge
+- **Code**: Roboto Mono 700, 150 px, white on an Indigo 600 plate 172 px tall with 18 px corners
+- **Name**: Noto Sans 700, 84 px, or the largest size that fits without breaking a word
+- **Place**: Noto Sans 400, 40 px
+- **Logo**: 64 px pin, 40 px name
+- **Runway numbers**: Roboto Mono 700, 31 px, down to 22 px at a dense airport
+- **Airport**: Runways and aprons fit a box of 420 × 498 px
 
-- Words on the left, the airport on the right with north up, the logo at the bottom left.
+- The logo at the top left, the words below it at the bottom left, the airport on the right with north up.
+- The ICAO code only, white on an indigo plate. The IATA code is in the link's title.
+- The city is left out when the airport's name already says it.
 - Always the light colours, because the picture lands on pages we don't control.
-- A runway number that would cover another moves along its runway, or is left out.
-- The credit line stays at the bottom right, on a light plate.
+- Runway numbers are as large as the airport has room for. One that would cover another moves along its runway, or is left out.
+- No credit line and no simulation notice: the picture is an illustration, and the page it opens has both.
 - An airport that can't be drawn shows the site's own picture instead of a half-finished one.
 
 ## Interface
