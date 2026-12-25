@@ -2,7 +2,7 @@
 
 What the briefing contains today and the rules it follows.
 
-Last reviewed: 2026-12-23
+Last reviewed: 2026-12-25
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -176,8 +176,8 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 
 ## NOTAMs
 
-- Read from the FAA for every airport we hold, worldwide, and kept up to date through the day. The list says when it was last checked. A cancelled or replaced NOTAM disappears. The FAA's own test messages, such as "RWY 04R CLSD AUTOMATED TEST", are never shown.
-- An airport new to us gets its NOTAMs from the FAA at once when a flight plan brings it, and first in line when any flight goes there. One that no flight uses gets them with the daily read of every airport, so within a day: reading each by itself would hold up everyone else's. Importing a flight, or accepting a newer plan for one, reads what the FAA changed at once, for every airport in the plan and all others. The FAA allows one read every 3 minutes, so either may wait its turn: the flight's new airport goes next, and other airports are never more than about 10 minutes behind.
+- Read from the FAA, worldwide, and kept up to date through the day: always for international hubs, commercial airports and airports without a type yet, and for [local and business airports](platform-rules.md#airport-data) only while a flight that isn't closed or cancelled uses them. There are many of those and few are flown to on a given day. Once no flight uses one, its NOTAMs are dropped rather than left to go out of date. An airport not followed says that it has no NOTAMs on record and that this means unknown, never that nothing is in force. The list says when it was last checked. A cancelled or replaced NOTAM disappears. The FAA's own test messages, such as "RWY 04R CLSD AUTOMATED TEST", are never shown.
+- An airport new to us gets its NOTAMs from the FAA at once when a flight plan brings it, and first in line when any flight goes there. A followed one that no flight uses gets them with the daily read, so within a day: reading each by itself would hold up everyone else's. Importing a flight, or accepting a newer plan for one, reads what the FAA changed at once, for every airport followed. The FAA allows one read every 3 minutes, so either may wait its turn: the flight's new airport goes next, and other followed airports are never more than about 10 minutes behind.
 - Until an airport's NOTAMs are first read from the FAA, and when the FAA can't be read for 6 hours, they come from the imported SimBrief OFP, for every airport in it: departure, destination, the alternates and the ETOPS airports. Then an import replaces the NOTAMs of the airports in that plan only, and the list says they came with a flight plan.
 - NOTAMs for flight information regions aren't kept.
 - What a NOTAM closes, and in which hours, is read by fixed rules and shown on the airport map; see [MyPreflight Map](mypreflight-map.md#open-closed-and-too-narrow). The NOTAM's own text is always there to read.
