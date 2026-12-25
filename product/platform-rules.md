@@ -169,7 +169,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 - An airport has a type that says how significant it is: **international hub**, **commercial**, **local** or **business** (used mostly by business jets). The type says nothing about how complete the airport's data is, and the grade says nothing about how much the airport matters. As a guide, a hub has 20 million passengers a year or more and flights to 30 or more countries, a commercial airport 1 million passengers or more, and a local one fewer. Operations decide, and can set a type that the numbers alone wouldn't give.
 - An airport can hold its passengers a year, always with the year and the source, so both can be shown beside the number. Without a published count there is none; it is never estimated. A new airport starts without a type and without a count.
 - The first types and counts were filled in for every airport in December 2026. They aren't in the airports' history and didn't move the date of their data.
-- Operations' airport list opens on the Low-grade airports on every continent, which is the enrichment backlog, and shows how many airports hold each grade. A search looks through every airport whatever grade is picked, so an airport is never hidden because it's already done.
+- Operations' airport list opens on the Low-grade airports, which is the enrichment backlog, and shows how many airports hold each grade. Starting a search looks through every airport whatever grade was picked, so an airport is never hidden because it's already done. A grade picked during the search narrows it again.
 
 ## Data change proposals
 
