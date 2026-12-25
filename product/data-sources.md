@@ -2,7 +2,7 @@
 
 Every dataset MyPreflight uses or plans to use, with licence and refresh method.
 
-Last reviewed: 2026-12-23
+Last reviewed: 2026-12-25
 
 ## Rules
 
@@ -52,7 +52,7 @@ Last reviewed: 2026-12-23
 | Airframe types | Aircraft records, freighter vs passenger | Curated | With product releases | Live |
 | Countries | Country of every airport, passport stamps | ISO 3166-1 alpha-2 list, curated | With product releases | Live |
 | Crew | A plausible roster around the pilot (first officer, purser, cabin crew) | Imported from the SimBrief roster; they never sign in | Per import | Live |
-| Postcards | Collectibles | AI-generated artwork, one per city, with the OpenAI image API | Once per new city; operations can redraw | Live |
+| Postcards | Collectibles | AI-generated artwork, one per city, with the OpenAI image API | Once per city, when the first flight to it is planned; operations can redraw | Live |
 
 ## Searched, nothing usable yet
 
