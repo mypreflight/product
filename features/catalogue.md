@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-24
+Last reviewed: 2026-12-25
 
 ## How to read this
 
@@ -114,7 +114,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Airport library | Look up any airport: runways, terminals, stands, gates, weather, NOTAMs. An airport's page is its map, with all of that in one panel over it. Search every airport by name, city or code. Your current flight's airports, or between flights your next flight's, alternates included, come first, each drawn with its runways. Then the airports you pin, which also sit in the bar at the bottom of every page and stay pinned in the browser you pinned them in, not across devices. A flight's airports are pinned for you when it becomes your current flight. Then the ten airports nearest you: from the airport you're at, or in the air from your aircraft | Live | Airports |
 | Pinned airport drawer | Your pinned airports sit in a bar at the bottom of every page. Open one for its weather in plain words with the METAR and TAF, its ATIS with the runways in use and their wind, its NOTAMs and an airport chart: runway ends, lengths and paint as on a Jeppesen chart, the ATIS's runways in green and yours in orange, your stand pinned. Set your stand or runway from the chart at your departure or destination | Live | Airports |
 | MyPreflight Map | An airport map for finding your way on the ground, drawn like an airport chart: taxiways with their letters, where to hold short, stands, gates, aprons and the ILS of the runway you're approaching. It is in the pinned airport drawer, fills the airport's page in the Airports library, is where you pick your parking stand, shows on Tracking with Map options' Type set to Professional, and on the live map for an airport you ask for. Airports whose taxiways aren't imported yet keep the simpler chart | Live | Tracking, maps and flight pages |
-| MyPreflight Maps | A public site at maps.mypreflight.io that shows any airport on MyPreflight Map, with a search, a link for each airport and Flagship airports listed first. No account needed | Live | Tracking, maps and flight pages |
+| MyPreflight Maps | A public site at maps.mypreflight.io that shows any airport on MyPreflight Map, on a globe or a flat map, with a search and a link for each airport. No account needed | Live | Tracking, maps and flight pages |
 | Closures on the map | On MyPreflight Map, runways and taxiways the ATIS or a NOTAM closes are red within their hours. Press one to read what closes it, in the ATIS's or NOTAM's own words. What can't be drawn is listed over the map | Live | Tracking, maps and flight pages |
 | Taxiways too narrow for your aircraft | On MyPreflight Map, the taxiways your aircraft's wingspan doesn't fit, in red | Planned | Tracking, maps and flight pages |
 | Airport ground detail | Taxiways, holding points, aprons and other ground elements come from OpenStreetMap with the rest of an airport. Operations move any of them by hand and put them back | Live | Airports |

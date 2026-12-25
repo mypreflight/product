@@ -34,7 +34,7 @@ The two forms are not interchangeable. Never bold the whole logotype.
 
 **MyPreflight Maps has its own icon:** a white map pin on Indigo 500 with the mark inside, in indigo. The main app has the mark in indigo on Gray 50, so the two are easy to tell apart.
 
-**MyPreflight Maps has its own splash:** the end of runway 33 at Warsaw Chopin, drawn as MyPreflight Map draws it, with its red number and the logotype followed by "Maps". It fills the screen, in light and dark, instead of the Gray 50 ground below.
+**MyPreflight Maps has its own splash:** the end of runway 33 at Warsaw Chopin, drawn as MyPreflight Map draws it, with its red number and the logotype followed by "Maps". It fills the screen, in light and dark, instead of the Gray 50 ground below. It shows on phones and tablets only.
 
 The rest of how Maps looks and sounds is in [MyPreflight Maps brand](maps.md).
 
