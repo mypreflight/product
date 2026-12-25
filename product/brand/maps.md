@@ -173,5 +173,5 @@ Maps speaks like the rest of MyPreflight: calm, exact and short. It never sounds
 - Name the airport and count what it has. A number says more than "detailed".
 - Call it a map for flight simulation. Never suggest real-world navigation.
 - An error says what happened and what to do next.
-- No em dashes and no superlatives. An exclamation mark only in the bold first line of a Discord post.
-- Changelog entries and Discord posts show the real app or a real preview picture, one change at a time. Their slides carry the Maps logo at the top left.
+- No em dashes and no superlatives. No exclamation marks.
+- Changelog entries and Discord posts show the real app or a real preview picture, one change at a time. Discord slides carry the Maps logo at the top left.
