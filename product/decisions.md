@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-24
+Last reviewed: 2026-12-25
 
 ## SimBrief import and briefing
 
@@ -120,7 +120,7 @@ Last reviewed: 2026-12-24
 
 ## Collectibles
 
-- One postcard per city, shared by every pilot who reaches it, with nothing personal drawn into it. The drawing cost then grows with the cities we hold, not with pilots or flights, and each city is drawn when its first airport arrives, long before anyone lands there.
+- One postcard per city, shared by every pilot who reaches it, with nothing personal drawn into it. The drawing cost then grows with the cities pilots fly to, not with pilots, flights or the airports we hold. A city is drawn when the first flight to it is planned, which leaves time for the art before anyone lands there, and holding many more airports costs nothing in art.
 - A pilot's collection shows only what they've earned and how many exist, so it stays a set of gaps to fill rather than a list of destinations.
 
 ## Notifications and comms
