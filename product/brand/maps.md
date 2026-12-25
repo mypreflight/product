@@ -30,7 +30,8 @@ The name is written in lowercase with "preflight" in bold, and Maps follows in a
 - **The drawing of an airport**: MyPreflight Map, without the s
 
 - The name is Gray 700 on light and white on dark. Maps is Gray 500 on light and Gray 400 on dark.
-- Large, as on the splash, the wordmark stands alone. In the app, on a phone too, and on a preview picture it has the pin.
+- Large, as on the splash, the wordmark stands alone. On a preview picture and a slide it has the pin.
+- In the app the pin stands alone, inside the search bar, which says "Search MyPreflight Maps".
 - The pin is 1.6 times as tall as the type size, and the gap is 0.45 times the type size.
 - Leave free space of half the pin's height on every side.
 - The smallest logo has 16 px type. Below that, use the pin alone.
@@ -56,7 +57,7 @@ The splash is the end of a real runway, with its number in red and the grass, ap
 
 - It fills the whole screen, in light and dark, with the runway end near the middle so any screen can crop it.
 - The name stands at the bottom left, clear of the runway and its number.
-- A computer has no splash: it shows the panel straight away, and the map comes up behind it.
+- A computer has no splash: it shows the search bar straight away, and the map comes up behind it.
 - A page without a map, such as Page not found, stands on the same runway with its message on a card.
 - The site's own preview picture shows it too.
 - Don't redraw it with another airport, tilt it or put anything else on the runway.
@@ -72,7 +73,7 @@ Indigo marks the pin and what you can press. Words are gray. Everything else is 
 | Name | Light | Dark | Use |
 | --- | --- | --- | --- |
 | Indigo 500 | `#6875f5` | `#6875f5` | The pin, the icon tile, the focus ring |
-| Indigo 600 | `#5850ec` | `#5850ec` | The one main button, airport codes on a preview picture |
+| Indigo 600 | `#5850ec` | `#5850ec` | The one main button, the plate behind the code on a preview picture |
 | Name | `#374151` | `#ffffff` | The name in the logo and body text |
 | Maps | `#6b7280` | `#9ca3af` | The word Maps in the logo |
 
@@ -100,8 +101,8 @@ Indigo marks the pin and what you can press. Words are gray. Everything else is 
 Two typefaces, the same two as the rest of MyPreflight. Anything a pilot would read out letter by letter is in Roboto Mono, so codes line up in a list.
 
 - Noto Sans in 400 and 700. The interface also uses 600 for an airport's name.
-- Roboto Mono in 500 for airport codes and counts, in 700 for runway numbers.
-- Write codes in capitals, ICAO first, then a middle dot, then IATA.
+- Roboto Mono in 500 for airport codes and counts, in 700 for runway numbers and the code on a preview picture.
+- Write codes in capitals, ICAO first, then a middle dot, then IATA. A preview picture shows the ICAO code alone.
 - Sentence case for every label and heading. Only codes are in capitals.
 
 ## The map
@@ -123,31 +124,35 @@ The map in the app is MyPreflight Map, the same drawing the Tracker app uses. It
 
 **Every airport has its own picture when its link is shared.**
 
-Paste an airport's address into Discord and this is what appears: its name, its codes and its own runways on the ground colours of the splash. The build draws them all, so nobody draws one by hand.
+Paste an airport's address into Discord and this is what appears: its ICAO code, its name and its own runways on the ground colours of the splash. A chat shows the picture at about a third of its size, so every word is set large. The build draws them all, so nobody draws one by hand.
 
 - **Size**: 1200 × 630 px, JPEG
-- **Words**: A column 400 px wide, 60 px from the left edge
-- **Name**: Noto Sans 700, 56 px. 48 px above 20 letters, 42 px above 30
-- **Codes**: Roboto Mono 500, 34 px, Indigo 600
-- **Place**: Noto Sans 400, 24 px
-- **Logo**: 48 px pin, 30 px name
-- **Airport**: Runways and aprons fit a box of 610 × 480 px
+- **Words**: A column 568 px wide, 56 px from the left edge
+- **Code**: Roboto Mono 700, 150 px, white on an Indigo 600 plate 172 px tall with 18 px corners
+- **Name**: Noto Sans 700, 84 px, or the largest size that fits without breaking a word
+- **Place**: Noto Sans 400, 40 px
+- **Logo**: 64 px pin, 40 px name
+- **Runway numbers**: Roboto Mono 700, 31 px, down to 22 px at a dense airport
+- **Airport**: Runways and aprons fit a box of 420 × 498 px
 
-- Words on the left, the airport on the right with north up, the logo at the bottom left.
+- The logo at the top left, the words below it at the bottom left, the airport on the right with north up.
+- The ICAO code only, white on an indigo plate. The IATA code is in the link's title.
+- The city is left out when the airport's name already says it.
 - Always the light colours, because the picture lands on pages we don't control.
-- A runway number that would cover another moves along its runway, or is left out.
-- The credit line stays at the bottom right, on a light plate.
+- Runway numbers are as large as the airport has room for. One that would cover another moves along its runway, or is left out.
+- No credit line and no simulation notice: the picture is an illustration, and the page it opens has both.
 - An airport that can't be drawn shows the site's own picture instead of a half-finished one.
 
 ## Interface
 
-**One panel, and the map keeps the rest.**
+**One search bar, and the map keeps the rest.**
 
-On a computer the panel sits at the top left. On a phone the logo and the search stand at the top, and the panel is a sheet at the bottom, where a thumb reaches it. Nothing else floats over the map except the zoom, the theme, the credits, the way to MyPreflight and, while the map is turned, the compass.
+The search bar, with the pin in it, stands at the top: at the left on a computer, across the screen on a phone. An open airport has a card, under the search on a computer and as a sheet at the bottom of a phone, where a thumb reaches it. Nothing else floats over the map except the zoom, the switch between globe and flat, the theme, the credits, the way to MyPreflight and, while the map is turned, the compass.
 
-- Panels are flat: white or Gray 900, a 1 px border, 12 px corners, no shadow.
-- Buttons and fields have 8 px corners, and are at least 44 px tall on a touch screen.
-- On a phone the logo stands straight on the map, with a thin outline of the land around its letters so it reads over anything.
+- Everything over the map is flat: white or Gray 900, a 1 px border, no shadow.
+- Shapes are round. The search bar, the buttons and the zoom have fully round ends, the card and the sheet have corners of 26 to 28 px, and the boxes in them 16 px.
+- Anything pressed is at least 44 px tall on a touch screen.
+- What the map shows is switched with large boxes, each with its count. One that is on is tinted indigo and ticked.
 - On a phone the map fades into the bar above it, which has the colour of the sheet, in a browser and on a home screen alike.
 - The compass needle is gray, because red belongs to runway numbers.
 - One indigo button at most. Open MyPreflight is a quiet one.
