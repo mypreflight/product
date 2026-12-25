@@ -2,7 +2,7 @@
 
 How MyPreflight Maps, the public airport map, looks and sounds.
 
-Last reviewed: 2026-12-24
+Last reviewed: 2026-12-25
 
 The illustrated version, with the files to download, is the brandbook at [mypreflight.io/brand/maps](https://mypreflight.io/brand/maps). It lives on the website for now. The two say the same: change them together. What Maps does is in [MyPreflight Map](../mypreflight-map.md).
 
@@ -50,12 +50,13 @@ The pin tells Maps apart from the Tracker app at a glance. The Tracker app is th
 
 ## The runway
 
-**Runway 33 at Warsaw Chopin opens the app.**
+**Runway 33 at Warsaw Chopin opens the app on a phone or tablet.**
 
 The splash is the end of a real runway, with its number in red and the grass, aprons and taxiways around it. Warsaw is one of the airports the map was first worked out on.
 
 - It fills the whole screen, in light and dark, with the runway end near the middle so any screen can crop it.
 - The name stands at the bottom left, clear of the runway and its number.
+- A computer has no splash: it shows the panel straight away, and the map comes up behind it.
 - A page without a map, such as Page not found, stands on the same runway with its message on a card.
 - The site's own preview picture shows it too.
 - Don't redraw it with another airport, tilt it or put anything else on the runway.

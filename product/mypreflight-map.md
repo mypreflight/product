@@ -2,7 +2,7 @@
 
 The airport map a pilot uses to find their way on the ground in the simulator: what it shows, how it looks, when each thing appears, and what the data can't give us.
 
-Last reviewed: 2026-12-24
+Last reviewed: 2026-12-25
 
 **Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Tracking when the pilot chooses it, on the live map when a visitor asks for an airport, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
@@ -47,12 +47,13 @@ A public site at maps.mypreflight.io whose only job is to show an airport on MyP
 - **The map opens airports by itself.** From level 10 the airport nearest the middle opens, within 12 NM, one at a time. Zooming out or moving on closes it. The map never moves on its own when it does this; it moves only when someone picks an airport.
 - **An airport without taxiways** is still drawn, from its runways, terminals, stands and gates, with a line saying the taxiways aren't in yet.
 - **The list follows the map:** it holds the airports in view. A search by name, city, country or code covers all of them.
+- **A search that finds nothing suggests what was meant.** A small drawing of a map with a gap in it stands over up to five airports. For a code they are the ones with a single letter different, that letter in bold, and a key beside the typed one on the keyboard comes first. For a name they are the closest spellings. With nothing close, it says how many airports Maps has so far and offers to clear the search. Maps can't tell a mistyped code from an airport it doesn't have, so it only ever says the code isn't on the map.
 - **Switches** for runways, terminals, stands and gates, each with how many the airport has. Gates start switched off, which leaves stand numbers more room.
 - It shows the airport only: no runway in use, no weather, no NOTAMs and no flight.
 - **It is on the homepage.** A section of mypreflight.io shows the live map close up on a stand area, with five airports to switch between and a field that opens any other on MyPreflight Maps. The map there shows one airport with its zoom buttons and credits, always with north up, and follows the homepage's theme. It is a picture until the visitor asks to explore it, and on a phone the picture opens MyPreflight Maps. Visits are counted on MyPreflight Maps only, never on the homepage.
 - It looks like the app, in light and dark and at phone width, with a button that opens the app. It says it is for flight simulation only, and names its author beside the map credits.
 - **It is meant to be found.** Every airport has a page of its own that search engines can list, with its name, codes, runways and how many terminals, stands and gates it has. The ICAO address is the official one, and the IATA address counts as the same page. An airport added today gets its page overnight; its address opens the map straight away.
-- **It can be installed** like the main app, with its own icon, splash and tab icon. On a home screen it is called Maps.
+- **It can be installed** like the main app, with its own icon, splash and tab icon. The splash shows on phones and tablets only. A computer goes straight to the panel, and the map comes up behind it. On a home screen it is called Maps.
 - **A shared link previews the airport:** its name and codes beside a simplified drawing of the airport in the colours of the splash, always the light ones, with the OpenStreetMap credit. The start page has a picture of its own, with runway 33 at Warsaw Chopin.
 - **A change to an airport shows after about an hour.** The first visitor after that may still see the older map, for up to a day.
 
