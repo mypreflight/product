@@ -49,7 +49,7 @@ Every item in this section is labelled **Idea**.
 
 ### From the talk on 26 December 2026
 
-Oskar liked each of these. None is scheduled.
+Oskar liked each of these. None is scheduled. Where one changes how a screen looks, the design still has to be worked out: he approves it only after seeing a mock-up.
 
 - **The flight is the navigation.** Six views in the order a crew lives them: departure briefing, taxi with the map, en route, arrival briefing, arrival taxi, debrief. The app moves to the next by itself, as it already does at off-block, and the pilot can always go back to any of them. **Open:** what counts as the start of the arrival briefing, the planned top of descent or the first real descent.
 - **Changed since you briefed.** The arrival briefing opens with a strip saying what is different since departure, such as a landing runway that is now closed. No alert is sent: crews brief again before descent anyway.
