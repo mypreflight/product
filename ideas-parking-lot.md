@@ -85,6 +85,8 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
   - The list needn't be complete. The FAA publishes one of about 100 airports that need special captain qualification (2015, since updated), among them Kathmandu, Quito, La Paz, Tegucigalpa, Hong Kong and Aspen. In Europe airlines call them Category C: Innsbruck, Madeira and London City are the best known.
 - **Month in flights.** A picture for each month, and one for the year: flights, hours, new countries, the longest flight. Made to share. It takes in the yearly recap under Claude's suggestions.
 - **No logbook export.** Suggested and turned down: it helps pilots leave, and few would print it.
+- **Shortened runways** (suggested by Claude, Oskar hasn't answered yet). Many NOTAMs don't close a runway but shorten it, through works at one end or a moved threshold. The map would grey out the part that can't be used, and the briefing would say beside the planned runway how much less there is today and to check the performance. It never works out the performance itself. The wording varies a lot, so what the rules can't read is shown as text.
+- **A friend as dispatcher** (suggested by Claude, Oskar hasn't answered yet). A pilot invites a friend to run operations for one flight: plan it, issue the loadsheet, and later help with missing passengers or a diversion. The friend can touch that flight only, never airports or aircraft.
 - **Take-off slots.** Parked, with strong doubts. A simulated slot clashes with VATSIM and SayIntentions, and MyPreflight briefs; it doesn't control traffic.
 - **On-time performance.** A turnaround timeline runs against the scheduled off-block, and the pilot builds up an on-time rate, per airline and per aircraft. Only the off-block counts; a late start of boarding is a hint.
   - The targets below are by size of aircraft. We don't try to predict GSX.
@@ -110,6 +112,10 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
 - Yearly postcard editions, so pilots revisit cities to collect the new one.
 - Physical postcards mailed to subscribers.
 - Theme that follows daylight at the aircraft's position (bright while flying over LA, even when it's night at home). Build it, ship it, ask users.
+
+### Pricing
+
+- A subscription of about one dollar a month once there are many pilots, say 10,000. With few pilots and well over a thousand airports, anything that costs money for each airport doesn't pay for itself.
 
 ### MyPreflight Maps
 
