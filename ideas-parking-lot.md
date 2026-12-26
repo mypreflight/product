@@ -85,8 +85,8 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
   - The list needn't be complete. The FAA publishes one of about 100 airports that need special captain qualification (2015, since updated), among them Kathmandu, Quito, La Paz, Tegucigalpa, Hong Kong and Aspen. In Europe airlines call them Category C: Innsbruck, Madeira and London City are the best known.
 - **Month in flights.** A picture for each month, and one for the year: flights, hours, new countries, the longest flight. Made to share. It takes in the yearly recap under Claude's suggestions.
 - **No logbook export.** Suggested and turned down: it helps pilots leave, and few would print it.
-- **Shortened runways** (suggested by Claude, Oskar hasn't answered yet). Many NOTAMs don't close a runway but shorten it, through works at one end or a moved threshold. The map would grey out the part that can't be used, and the briefing would say beside the planned runway how much less there is today and to check the performance. It never works out the performance itself. The wording varies a lot, so what the rules can't read is shown as text.
-- **A friend as dispatcher** (suggested by Claude, Oskar hasn't answered yet). A pilot invites a friend to run operations for one flight: plan it, issue the loadsheet, and later help with missing passengers or a diversion. The friend can touch that flight only, never airports or aircraft.
+- **Shortened runways.** Many NOTAMs don't close a runway but shorten it, through works at one end or a moved threshold. The map would grey out the part that can't be used, and the briefing would say beside the planned runway how much less there is today and to check the performance. It never works out the performance itself. The wording varies a lot, so what the rules can't read is shown as text.
+- **A friend as dispatcher.** Suggested and turned down: nobody would use it.
 - **Take-off slots.** Parked, with strong doubts. A simulated slot clashes with VATSIM and SayIntentions, and MyPreflight briefs; it doesn't control traffic.
 - **On-time performance.** A turnaround timeline runs against the scheduled off-block, and the pilot builds up an on-time rate, per airline and per aircraft. Only the off-block counts; a late start of boarding is a hint.
   - The targets below are by size of aircraft. We don't try to predict GSX.
@@ -106,12 +106,57 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
 
   Only some of this is published. American Airlines boards for 35 minutes on the A319 and A320 and for 40 on the 737, the A321 and every widebody. EUROCONTROL's scheduled turnaround in 2019 averaged 49 minutes for medium and 92 for heavy aircraft. Airbus's own shortest full turnarounds are 52 minutes for the A321, 55 for the A330-300, 62 for the A350-900 and 90 for the A380. The other figures are estimates for Oskar to correct.
 
+#### Winter and weather
+
+- **A winter operations card** in the briefing, there only when it matters:
+  - **De-icing.** The weather says when it is likely. The holdover time, how long the fluid protects the aircraft, comes from the FAA's published tables for the weather and the fluid, and the whole table can be read. GSX names the fluid types.
+  - A timer runs from the de-icing. It isn't always at the gate, so the map shows the de-icing pads.
+  - A section explains de-icing, because most flight simmers have never learned it.
+  - **Runway condition codes** from SNOWTAMs, 6 for dry down to 0, for each third of the runway, in the arrival briefing and as colours on the map. Oskar wants this one before the launch. **Open:** whether the FAA's NOTAMs carry SNOWTAMs for airports outside the US.
+  - **Every NOTAM about de-icing** at the airport gathered in one place, such as Oslo's.
+  - De-icing comes before the launch or as the first feature after it.
+- **Turbulence on the way.** "Expect moderate turbulence over Greenland", with the flight levels, in the briefing and on the map, from SIGMETs and forecasts, beside the weather charts SimBrief puts in the plan. Briefing only: a real EFB can't see the seatbelt sign, and pilots sleep over the Atlantic.
+- **Crosswind guidance.** The wind across each runway is already shown. Add a guideline per aircraft type and mark a runway beyond it as dangerous. It is guidance, not a limit, because limits depend on the airline and the state of the runway.
+- **Landing aids out of service.** NOTAMs that put an ILS, the approach lights or a PAPI out of service, on the arrival briefing beside the planned runway and on the map. The sim's own ILS may still work.
+- **Weather check of the alternates.** Turned down: SimBrief does it.
+
+#### Route and dispatch
+
+- **Conflict zones and closed airspace** on the map and in the briefing, with the reason. Some airspace is closed to everyone or avoided by most. Some depends on the airline: Lufthansa can't cross Russia, a Chinese airline can. EASA publishes its bulletins as documents, so a short list kept by hand may be enough. **Open:** whether an API exists.
+- **Reasons for extra fuel:** weather, ATC delays, tankering, the captain's own judgement. The debrief looks at each in its own way. **Open:** fuel prices by airport aren't public, so what tankering saves would be a rough figure.
+
+#### Career and events, all switched on by the pilot
+
+- **Crew rest.** After a long flight the crew rests before the next one, and "Where to next?" follows it.
+- **Events in flight,** such as a medical emergency, with the choice to divert. The pilot picks which kinds can happen. Low priority, after the launch.
+- **Captain's announcement.** A short text to read out, filled from the flight: time, weather, turbulence, delay. Each airline has its own way of saying it, which needs research: Lufthansa, British Airways, American, Delta and JetBlue first. Niche, but nice.
+
+#### Gamification
+
+- **Ranks** shown as stripes, from hours and from what the pilot controls. Never from lateness, which usually isn't the pilot's fault.
+- **Certificates for sets of airports:** every demanding airport in Europe, all European capitals, all Scandinavian capitals. They stand beside the postcards.
+- **Points for each flight:** 100 for a flight, rising to about 140 with its length, so two short flights still earn more than one long one. More for following procedures, such as the right flaps for takeoff or the cabin signs before landing. **Open:** whether points are only ever added. The scoring rules have a repositioning fee and a penalty for unfinished flights.
+- **A gentle rhythm:** a streak of weeks, never of days, and small weekly challenges such as landing somewhere new.
+- **Seasonal events:** ski season in the Alps, summer to the Greek islands, Christmas in Rovaniemi. Each ends in a postcard or a certificate and gives us something to post.
+- **Friends' flights** on the dashboard. Far future.
+- **Turned down:** personal bests per route, and milestones for an aircraft, because the postcard stamps are enough.
+
+#### Money
+
+- **A supporter tier, not a paywall.** Everything core stays free. Supporters get what costs money each time it is used, such as plain-language NOTAMs, and extras such as a badge or special postcards.
+- **Working with add-on developers:** feature a new airport or aircraft in "Where to next?", later with a referral link that earns a share and says so. **Open:** how this fits "No ads".
+
+#### Turned down
+
+- **Tips written by pilots about an airport.** They need moderating, and pilots fly different scenery of the same airport, so a tip that is right for one is wrong for another.
+- **Translations,** until there is a very large community and people who can write each language natively. Good English beats a poor translation.
+- **A theme that follows daylight at the aircraft.** The pilot sits in a dark room at home, not over Dallas. Following the device is right.
+
 ### Collectibles and profile
 
-- Virtual type ratings: a short course per aircraft type (e.g. 10 sentences on operating the 777, then about 5 questions; a few hundred questions in total), shown as a certificate or badge on the profile. Content from AI, checked by airline experts or the community. Alternatively earned by experience, e.g. 25 flights on type.
+- Virtual type ratings: a certificate, never a lock on an aircraft. A few types cover most pilots: the A320 family, 737, A330 and A340, A350, and 777. Quality comes first. A short course per aircraft type (e.g. 10 sentences on operating the 777, then about 5 questions; a few hundred questions in total), shown as a certificate or badge on the profile. Content from AI, checked by airline experts or the community. Alternatively earned by experience, e.g. 25 flights on type.
 - Yearly postcard editions, so pilots revisit cities to collect the new one.
 - Physical postcards mailed to subscribers.
-- Theme that follows daylight at the aircraft's position (bright while flying over LA, even when it's night at home). Build it, ship it, ask users.
 
 ### Pricing
 
