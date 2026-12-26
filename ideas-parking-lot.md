@@ -47,6 +47,46 @@ Every item in this section is labelled **Idea**.
   - The figures are GSX's own and are for display only. They never count towards points, and a flight flown without GSX simply has no bill.
   - So far only the jetway charge has been seen. What refuelling, catering and the other services charge still has to be checked on a full turnaround.
 
+### From the talk on 26 December 2026
+
+Oskar liked each of these. None is scheduled.
+
+- **The flight is the navigation.** Six views in the order a crew lives them: departure briefing, taxi with the map, en route, arrival briefing, arrival taxi, debrief. The app moves to the next by itself, as it already does at off-block, and the pilot can always go back to any of them. **Open:** what counts as the start of the arrival briefing, the planned top of descent or the first real descent.
+- **Changed since you briefed.** The arrival briefing opens with a strip saying what is different since departure, such as a landing runway that is now closed. No alert is sent: crews brief again before descent anyway.
+- **Connections at risk.** Some passengers and some cargo have an onward flight. A late flight shows how many connections are at risk, and the debrief says how many were missed. It is the captain's view of their passengers, not catering or announcements.
+- **What the delay cost.** The debrief adds up missed connections, spoiled cargo and the compensation an airline would owe under EU rules.
+  - More than three hours late on arrival: €250 up to 1,500 km, €400 for longer flights inside the EU and others up to 3,500 km, €600 beyond.
+  - Over 3,500 km the airline may halve it when the delay is no more than four hours. So 280 passengers arriving in New York 3 hours 20 minutes late could cost €84,000, not €168,000.
+  - It covers flights leaving the EU, and flights into it by an EU airline. Causes outside the airline's control, such as weather, are exempt.
+  - The figure is for display and never touches points.
+- **Where to next?** Between flights, the dashboard shows real flights leaving soon from the airport the pilot is at, instead of only "import from SimBrief".
+  - The pilot keeps a hangar of the aircraft and liveries they own, and flights they can fly realistically come first. That also gets them a real registration.
+  - "Plan in SimBrief" opens SimBrief with the flight filled in. When the pilot comes back with a matching plan, MyPreflight offers to brief it.
+  - **Open:** where the schedules come from, and on what terms.
+- **The captain's extra fuel.** Before or during boarding the pilot asks for extra fuel. SimBrief makes a new plan with it, everything else unchanged, and it comes in as the next F-PLN revision. The passengers and crew stay as they are.
+  - The debrief says whether it was needed and what carrying it cost.
+  - The fuel used can be entered any time after on-block, not only when closing the flight. It stays typed by hand, as on a real EFB.
+  - If the figure is far from the aircraft's own, the debrief says so. No penalty: people misread.
+  - **Open:** whether SimBrief lets us make the new plan for the pilot, or the pilot does it there.
+- **Technical log with consequences,** for pilots who turn it on. A firm landing is a note in the log; a very hard one takes the pilot's copy of the aircraft out of service for an inspection. Deferred defects appear in the departure briefing, such as an APU that doesn't work. It builds on the technical logbook under From the backlog, which says nothing blocks dispatch. **Open:** which of the two holds.
+- **On-time performance.** A turnaround timeline runs against the scheduled off-block, and the pilot builds up an on-time rate, per airline and per aircraft. Only the off-block counts; a late start of boarding is a hint.
+  - The targets below are by size of aircraft. We don't try to predict GSX.
+  - **Open:** what is on time. The industry counts a departure less than 16 minutes late.
+  - **Open:** whether it applies to every flight or only to one flown on a real schedule.
+
+  | Aircraft | Boarding starts | Doors closed | Turnaround |
+  | --- | --- | --- | --- |
+  | Turboprop airliner, such as the ATR 72 | 25 min before | 5 min before | 30 min |
+  | Regional jet, such as the E190 | 30 min | 10 min | 35 min |
+  | Narrowbody up to the A320 | 35 min | 10 min | 45 min |
+  | Larger narrowbody, such as the 737-800 and A321 | 40 min | 10 min | 50 min |
+  | Widebody, such as the A350 and 777 | 45 min | 10 min | 90 min |
+  | A380 and 747 | 50 min | 10 min | 120 min |
+  | Freighter | — | 10 min | 90 min |
+  | Business jet | 15 min | 5 min | — |
+
+  Only some of this is published. American Airlines boards for 35 minutes on the A319 and A320 and for 40 on the 737, the A321 and every widebody. EUROCONTROL's scheduled turnaround in 2019 averaged 49 minutes for medium and 92 for heavy aircraft. Airbus's own shortest full turnarounds are 52 minutes for the A321, 55 for the A330-300, 62 for the A350-900 and 90 for the A380. The other figures are estimates for Oskar to correct.
+
 ### Collectibles and profile
 
 - Virtual type ratings: a short course per aircraft type (e.g. 10 sentences on operating the 777, then about 5 questions; a few hundred questions in total), shown as a certificate or badge on the profile. Content from AI, checked by airline experts or the community. Alternatively earned by experience, e.g. 25 flights on type.
