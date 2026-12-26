@@ -2,7 +2,7 @@
 
 Undecided ideas and Claude's unconfirmed suggestions. **Nothing in this file is decided.**
 
-Last reviewed: 2026-12-22
+Last reviewed: 2026-12-26
 
 Add ideas from chats, GitHub issues and notes here. Move an item into `product/` only when Oskar decides it.
 
@@ -31,6 +31,8 @@ Every item in this section is labelled **Idea**.
 ### Tracking and events
 
 - "Track any flight" mode: tracking only, no briefing, for aircraft outside the scope. Low priority.
+- Write down the taxi clearance after landing, such as "17A via A, W, B, hold short 22L", and see the way drawn on the map. After the launch.
+- Import a pilot's flight history from Volanta. Far future.
 - Automatic matching of flights to VATSIM events, once there are enough users.
 - After a diversion, prompt the pilot to continue onward or ferry back.
 - Bonus for landing at the declared diversion airport or making a good emergency landing.
@@ -47,6 +49,10 @@ Every item in this section is labelled **Idea**.
 - Yearly postcard editions, so pilots revisit cities to collect the new one.
 - Physical postcards mailed to subscribers.
 - Theme that follows daylight at the aircraft's position (bright while flying over LA, even when it's night at home). Build it, ship it, ask users.
+
+### MyPreflight Maps
+
+- Pin airport maps and share the pins, as another reason to have an account.
 
 ### Platform
 
@@ -147,7 +153,10 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 - Read each ETOPS diversion airport's planning minima from the plan's printed ETOPS table, so the briefing could say whether the forecast meets them. SimBrief publishes the minima only as text.
 - Show SIGMETs on the briefing map once a source publishes their areas as shapes. SimBrief describes them only in words, as bearings and distances from navaids.
 - Something for returning to a city, such as a milestone postcard on a 10th landing. Each pilot's visit count per city is already recorded.
+- Setup screens: three or four at most, and ticked beforehand where the Transponder can already tell, such as GSX being installed.
 - MyPreflight Map:
+  - Say when an airport's taxiway wingspan limits aren't known, so a taxiway without orange is never taken as wide enough.
+  - Collect taxiway wingspan limits from the text of national AIPs with the AIP analyzer, starting with airports the A380 and 777 fly to, each reviewed by a person.
   - Draw the pilot's taxi route on it, such as P to GG, ending at the holding point in red.
   - Paint a displaced threshold with white arrows instead of yellow chevrons. On real runways chevrons mark pavement nobody may use, while an aircraft may taxi and take off on a displaced part.
   - Take de-icing pads that OpenStreetMap lacks, as at Warsaw, from the official airport charts.

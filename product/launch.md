@@ -2,7 +2,7 @@
 
 Where MyPreflight stands, what's left before launch, and how we'll measure the beta.
 
-Last reviewed: 2026-11-03
+Last reviewed: 2026-12-26
 
 ## Status
 
@@ -16,21 +16,22 @@ No launch until the features are satisfying, onboarding exists, and top-level ma
 
 | When | What |
 | --- | --- |
-| Mid-December 2026 | Quiet open beta: small shares in Discords and Facebook groups to catch the Christmas flying crowd (simmers fly more over the holidays) |
-| Christmas break | Fix what the beta finds; lots of development time |
-| January 2027 | Full, polished launch |
-| First event | Christmas cargo |
+| Christmas break | Lots of development time; bring MyPreflight Maps and the app together |
+| January 2027 | Launch, open to everyone: anyone can sign up. There is no closed test group and no separate quiet beta first |
 
-The website says "late 2026" for the premiere; moving to early 2027 has no consequence.
+It was planned for the end of 2026. Moving it has no consequence, and nothing ships over the holidays just to meet a date.
 
 Order of work: polish, then a round of first-user feedback, then new features.
 
 ## Before launch
 
-- [ ] Onboarding
+- [ ] Onboarding, with setup screens after sign-up
+- [ ] Accounts on MyPreflight Maps, with NOTAMs and closures behind sign-in
+- [ ] Each pilot's own copy of an aircraft; see `decisions.md`
+- [ ] FAA production access for NOTAMs: asked for in December 2026, expected after the New Year
 - [ ] Transponder download page
 - [ ] Security audit (Oskar does it himself). Already in place: everything MyPreflight and the Transponder are built from is checked every day for known security issues, and updates are reviewed before they ship.
-- [ ] UI polish: one consistent look across dozens of views, modals and components; high-value information shown well (e.g. cargo types and cold-chain details are currently shown poorly); mobile improvements in places; small, easy sign-up bugs
+- [ ] UI polish: one consistent look across dozens of views, modals and components; high-value information shown well (e.g. cargo types and cold-chain details are currently shown poorly); the look of MyPreflight Maps brought to the maps in the app; mobile improvements in places; small, easy sign-up bugs
 - [ ] Outstanding map history (faster) and flight page
 - [ ] In-flight live view
 - [ ] Licence change
@@ -39,10 +40,11 @@ Order of work: polish, then a round of first-user feedback, then new features.
 ## Onboarding flow
 
 1. Sign up.
-2. Import from SimBrief.
-3. Get briefing materials right away and be impressed.
-4. Trust us enough to download the Transponder.
-5. Track a flight.
+2. Set up the experience, the way Windows does on a new computer: a few short screens to choose the tools the pilot flies with, the GSX integration among them. Every screen can be skipped.
+3. Import from SimBrief.
+4. Get briefing materials right away and be impressed.
+5. Trust us enough to download the Transponder.
+6. Track a flight.
 
 Trust on the first screens is critical: users have to run a local app on their sim PC, and without it half the tracking features are lost.
 

@@ -2,7 +2,7 @@
 
 Every MyPreflight feature and its build status, taken from what's actually built, not from the brief.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-26
 
 ## How to read this
 
@@ -66,6 +66,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Actual fuel at fixes | While in cruise, report the fuel on board at any fix from the fix card, the nav log's AFOB field or the briefing's Oceanic or En route tab, with the time it was read, and read it against the plan, with a warning below the minimum. The fuel card lists every report | Live | Flight lifecycle |
 | Transponder | One portable .exe that feeds your position from MSFS 2024 | Live | Transponder |
 | Auto standby | The Transponder switches on at boarding and off at on-block | Live | Transponder |
+| Connection alerts | A push notification when your Transponder goes silent. Your flight stays open | Planned | Flight monitoring alerts |
 | Transponder status on the flight page | With the GSX integration on, see under AOC and ADS-B whether your Transponder is running and whether it's connected to the simulator and to GSX | Live | Transponder |
 | Turnaround progress from GSX | With the GSX integration on, watch boarding and deboarding in the briefing as GSX counts them: passengers, bags and cargo per hold, with an estimate of when each finishes, read live from the Transponder when the browser runs on the same computer | Live | Passengers and cargo |
 | GSX services in the activity log | With the GSX integration on, refuelling, catering, the jetway, stairs, ground power, de-icing, water, toilet service, cleaning and pushback show in the activity log as GSX requests, starts, finishes or skips them | Live | Transponder |
@@ -102,6 +103,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Statistics | Hours, records, types, airports and a flying-days heatmap | Live | Social and public profile |
 | Aircraft history | Every airframe you've captained, once each by airline, with the routes, block time, when you first and last flew it and where it is now | Live | Aircraft and airframe continuity |
 | Travel log | Where you've been, including dead-head trips | Live | Aircraft and airframe continuity |
+| Your own copy of an aircraft | Fly any real airframe with a history of its own, whoever else flies the same registration | Planned | Aircraft and airframe continuity |
 | Airframe continuity | Repositioning recorded when a tail departs from elsewhere | Partial (no points) | Aircraft and airframe continuity |
 | Passport stamps | One stamp per country you land in | Partial (no screens yet) | — |
 | Postcards | A postcard for every city you reach | Live | Core spirit (overview) |
@@ -116,7 +118,10 @@ Before advertising anything, check its status here. Only **Live** features go in
 | MyPreflight Map | An airport map for finding your way on the ground, drawn like an airport chart: taxiways with their letters, where to hold short, stands, gates, aprons and the ILS of the runway you're approaching. It is in the pinned airport drawer, fills the airport's page in the Airports library, is where you pick your parking stand, shows on Tracking with Map options' Type set to Professional, and on the live map for an airport you ask for. Airports whose taxiways aren't imported yet keep the simpler chart | Live | Tracking, maps and flight pages |
 | MyPreflight Maps | A public site at maps.mypreflight.io that shows any airport on MyPreflight Map, on a globe or a flat map, with a search and a link for each airport. No account needed | Live | Tracking, maps and flight pages |
 | Closures on the map | On MyPreflight Map, runways and taxiways the ATIS or a NOTAM closes are red within their hours. Press one to read what closes it, in the ATIS's or NOTAM's own words. What can't be drawn is listed over the map | Live | Tracking, maps and flight pages |
-| Taxiways too narrow for your aircraft | On MyPreflight Map, the taxiways your aircraft's wingspan doesn't fit, in red | Planned | Tracking, maps and flight pages |
+| Accounts on MyPreflight Maps | Sign up free on Maps and see NOTAMs, closed runways and taxiways, and your own flight. The same account opens the app | Planned | Tracking, maps and flight pages |
+| Search on the airport map | Type a stand, gate or taxiway and the map takes you there; after landing, make it your arrival stand | Planned | Tracking, maps and flight pages |
+| Your aircraft while taxiing | See your aircraft move along the taxiways on MyPreflight Map | Planned | Tracking, maps and flight pages |
+| Taxiways too narrow for your aircraft | On MyPreflight Map, the taxiways your aircraft's wingspan doesn't fit, in orange | Planned | Tracking, maps and flight pages |
 | Airport ground detail | Taxiways, holding points, aprons and other ground elements come from OpenStreetMap with the rest of an airport. Operations move any of them by hand and put them back | Live | Airports |
 | Airports from imports | Airports in your plan are created automatically, and their runways, terminals, stands and gates follow from OpenStreetMap in the background | Live | Airports |
 | Airport from an IATA code | Operations type an IATA code and get the airport, its runways, terminals, stands, gates and boundary read from OpenStreetMap in the background, and see when that read fails | Live | Airports |
@@ -135,6 +140,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 
 | Feature | In user language | Status | Decision |
 | --- | --- | --- | --- |
+| Setup after sign-up | A few short screens to choose the tools you fly with | Planned | — |
 | Email and password sign-in | Sign in with your email and password | Live | — |
 | Google sign-in | Sign in with Google once linked | Live | — |
 | Discord sign-in and link | Pilots sign in with Discord once linked; join the server while linking | Live | — |

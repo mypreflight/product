@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-26
 
 ## SimBrief import and briefing
 
@@ -45,7 +45,7 @@ Last reviewed: 2026-12-25
 - No warnings for now when what GSX reports disagrees with the flight. GSX is too unreliable for a warning to help.
 - The airline issues the loadsheet and the pilot confirms or corrects it. At finish-boarding the pilot accepts Operations' latest loadsheet as the final one or edits it. The weights a pilot planned survive: regenerating the passenger manifest never changes the loadsheet's figures, and a plan with more passengers than seats keeps its weights while the passenger list stops at the seats. Such a loadsheet isn't accepted as the final one, though: the pilot edits it, because accepting marks Operations' revision as the final exactly as it was issued.
 - Loadsheets are loosely modelled on Lufthansa's. There's no industry standard; Lufthansa itself uses about five formats across its systems. Airline-specific layouts (the way SimBrief offers LIDO-style per-airline flight plans) would need format input and are low value for now.
-- **Open:** confirm AeroLOPA's licence terms for our use, and get access to seat positions. As of November 2026 AeroLOPA no longer publishes them openly, so a layout we haven't stored yet can't be drawn, though its passengers are still seated and listed.
+- **Open:** confirm AeroLOPA's licence terms for our use, and get access to seat positions. We are in touch with AeroLOPA and expect to settle both in January 2027. As of November 2026 AeroLOPA no longer publishes seat positions openly, so a layout we haven't stored yet can't be drawn, though its passengers are still seated and listed.
 
 ## Aircraft and airframe continuity
 
@@ -53,6 +53,8 @@ Last reviewed: 2026-12-25
 - Only real aircraft, current or historic, with real markings. Historic airlines such as Pan Am and US Airways count; so does a KLM 747 for the Maho Beach approach.
 - The sim livery and callsign don't have to match the selected registration. The Transponder does nothing on a mismatch.
 - Each pilot has a per-airframe history, so continuity matters. If a tail's next departure isn't where it last landed (landed in Zurich, next flight departs Frankfurt), the pilot pays a points fee for the implied repositioning flight, because that ferry flight is a loss for the airline. Realistic continuity is rewarded.
+- **Every pilot flies their own copy of an aircraft** (December 2026, not built yet, needed before launch). The real aircraft is a template. Each pilot who flies it gets a copy with its own history and its own place in the world. Today everyone shares one: if one pilot flies D-ABIW from Munich to New York and another flies it to Singapore, its history makes no sense. The copy is what the aircraft pages and the pilot's history show.
+- **Open:** how to get pilots to choose a real registration. It comes from SimBrief, and most pilots don't know they can change the default there or why it matters. Correcting it in SimBrief and accepting the newer plan works, but it is a workaround.
 - Missing registrations are requested through the data-request feature. This is a known weak spot.
 - An imported plan whose registration isn't in the fleet adds the aircraft to the plan's airline, with the aircraft type from SimBrief, marked unconfirmed. Operations check it and confirm it with a separate "Confirm correctness" action. Pilots import their own plans, so most new aircraft arrive this way.
 - A plan that flies a registration already in the fleet as a different type is refused, because the registration in SimBrief is typed in by the pilot.
@@ -78,13 +80,15 @@ Last reviewed: 2026-12-25
 - METAR and TAF are translated deterministically into plain language and icons (temperature, pressure and so on), with the raw report always shown with the reading.
 - NOTAMs come from the FAA, which holds them for airports worldwide, and are read again through the day. Until an airport's are first read, or when the FAA can't be reached for 6 hours, the ones in the SimBrief plan stand in.
 - **Closed if either says so** (December 2026): a runway or taxiway counts as closed when the ATIS or a NOTAM closes it, and the pilot always sees which, in its own words. Fixed rules read both, never AI. What the rules can't read is shown as text, never guessed.
-- Plain-language NOTAM translation is wanted: "RWY 14 CLSD" becomes "Runway 14 is closed". NOTAMs are free-form human shorthand, so deterministic rules can't cover them all; it needs AI and would be a paid add-on because of token cost. It's core to what pilots brief, so its priority may rise.
+- Plain-language NOTAM translation is wanted: "RWY 14 CLSD" becomes "Runway 14 is closed". NOTAMs are free-form human shorthand, so deterministic rules can't cover them all; it needs AI and would be a paid add-on because of token cost. It's core to what pilots brief, so its priority may rise. Each NOTAM is translated once and shown to everyone, so the cost follows the number of NOTAMs, not of pilots. With few pilots and many airports that is still too much to do everywhere, so it is tried at about twenty of the busiest airports first, to see whether anyone reads it.
 - Each ATIS says which of the airport's runways are in use for arrivals and which for departures. Fixed rules read the ATIS text first. Only an ATIS the rules can't settle goes to a small AI model, which may pick only from the airport's own runways. On the live feeds in November 2026 that was about 1 ATIS in 25. Oskar decided this exception to determinism first in November 2026: ATIS is free-form controller shorthand, so rules alone get the odd one wrong. Asking only about the unclear ones costs cents a day. Each ATIS is read once, so its runways don't change while the ATIS stays the same.
-- **Open:** a free METAR source, and how high to prioritise NOTAM translation.
+- How often an airport's NOTAMs are read follows its size, so that we don't burden the FAA: international and commercial airports through the day, small ones only while a flight uses them. Opening a small airport on a map doesn't count as a flight.
+- Real-world ATIS outside the US stays as it is for now. If its source disappears, we look for another. VATSIM's ATIS, and VATSIM in general, come after the launch.
+- **Open:** a free METAR source.
 
 ## SIDs, STARs and procedures
 
-- No SIDs or STARs before launch. They add a few map points for a lot of development; it's a post-launch feature request.
+- No SIDs or STARs before launch. They add a few map points for a lot of development; it's a post-launch feature request. Free coded procedures exist for Germany as well as the US (found December 2026); see [data sources](data-sources.md). We don't draw our own instrument charts.
 - Why it's hard: SimBrief gives a SID and departure runway at import, but on VATSIM or in changing weather the runway, and so the SID, often changes on the go.
 - No points for changed SIDs. We only know SIDs from imported data and can't detect a change unless the flight is re-imported.
 - A direct line from the airport to the first route fix is better than showing an incorrect SID.
@@ -104,7 +108,18 @@ Last reviewed: 2026-12-25
 - Public flight page: flight-tracker layout with the map in the centre and a data panel overlaid on the left. Shows departure and arrival airports, scheduled vs actual off-block (the distinction matters), and current position. While the flight is in the air the path follows the live position; once it has landed the page shows the whole path the flight flew, as flight history does. Great-circle line and the route through flight-plan fixes are in progress. Wanted: richer route and flight content, maybe the cargo.
 - Visitors see everything on a public flight. Some resources still don't show to visitors; that's a known bug. A link-only flight's path is no longer one of them: anyone with the link sees the path it flew.
 - **MyPreflight Map** is our own airport map for pilot navigation: taxiways with their letters, holding points, stands, gates and aprons, drawn like an airport chart. Not every map becomes one. It is irrelevant to flight tracking, and above all to third-person tracking, so those maps stay as they are. It also shows what the ATIS and the NOTAMs say: closed runways and taxiways in red within their hours, runways in use in green. Taxiways too narrow for the aircraft follow later. See [MyPreflight Map](mypreflight-map.md).
-- **MyPreflight Maps** is a site of its own at maps.mypreflight.io: any airport on MyPreflight Map, open to anyone, with no account. It does nothing else. It opens on the globe, like every route map, and has no list of airports, because the list only repeated the map. An airport's icon shows its type and how many passengers it has a year, and search results are grouped the same way, busiest types first, because that is what a pilot looks for. The grade Operations give an airport's data used to decide both, and made well-known airports look minor. Gates start switched off. A button leads to the app.
+- **MyPreflight Maps** is a site of its own at maps.mypreflight.io: any airport on MyPreflight Map, open to anyone, with no account. It opens on the globe, like every route map, and has no list of airports, because the list only repeated the map. An airport's icon shows its type and how many passengers it has a year, and search results are grouped the same way, busiest types first, because that is what a pilot looks for. The grade Operations give an airport's data used to decide both, and made well-known airports look minor. Gates start switched off. A button leads to the app.
+- **MyPreflight Maps gets free accounts** (December 2026, not built yet):
+
+  | Visitor | Sees |
+  | --- | --- |
+  | Without an account | The map as it is today: runways, taxiways, stands, gates and the rest |
+  | Signed in | Also the NOTAMs, the closures drawn from them and from the ATIS, and their own flight |
+
+  NOTAMs and closures always go together, because a closure is a NOTAM read and drawn. They are the reason to sign up, and everyone who does also has a MyPreflight account.
+- **Search on the map** (not built yet): type a stand, gate or taxiway and the map goes there and picks it out. It knows the moment of the flight: after landing, "B24" means the gate or stand before a taxiway of the same name, and a button makes it the flight's arrival stand.
+- **The taxi view is redesigned** around MyPreflight Map (not built yet), so it can fill a large screen while the pilot taxis, with their own aircraft moving on it.
+- What concerns the map belongs on the map of the flight's summary, visible at first glance. A NOTAM that doesn't apply at the time of the flight is listed but not drawn.
 - Map flight history is the flagship feature. The list holds every flight the pilot flew to the end, never a cancelled one, and sits over a globe that draws the path flown of the latest 30 flights and adds each older one as the list scrolls to it, keeping every route it has drawn, so a long history builds up only as far as the pilot reads; a flight with no path recorded draws nothing rather than a straight line it never flew. Opening one flies the globe to it as its page arrives. The list groups the flights by the month they were flown, with each month's block time, finds a flight by its number, an airport or a city, and filters by airline; switching airline fades the list and the globe's routes out and back in. A stamp marks the flight that was the pilot's first landing in a city, the one that sent its postcard. A finished flight opens like the Tracking view stopped at on-block, and says plainly that it is in the past: the list it came from, the date it was flown and that it is closed. Its History view is the map with the track flown over the filed route, each block time against schedule, block and air time, the fuel burned against the planned trip, and a vertical profile of altitude and ground speed with the planned altitude. Pointing at the profile puts the aircraft where it was at that moment. Its Documents view holds the briefing the flight was flown on: route, fuel and crew, passengers, cargo, OFP, runway analysis, events and the delay report. It must still load faster.
 - The live map shows every public flight at once, from check-in to on-block, with every airport we hold. Its panel lists the flights in view by phase, in the order a flight goes through them, each with its airline's tail fin. A picked flight is pinned at the top of the panel with its aircraft's drawing. It opens on the globe, and its switch reads "Globe | Mercator", never "Flat"; every other map lists Mercator first.
 - How much the live map shows follows how many flights are in view, not how many fly: at 60 or fewer each flight gets a row, and a label on the map where it fits; above 80 the panel sums them up and the map shows plain aircraft symbols. Between the two it keeps what it showed, so it doesn't flicker as flights move in and out of view.
@@ -115,8 +130,9 @@ Last reviewed: 2026-12-25
 - Pilots will be able to follow each other (not designed yet).
 - No likes on flights or landings. Show view counts instead: how many people opened the flight or saw it on the map.
 - Public pilot info: name and surname, hours flown (already collected), types flown, stats. Profiles are private today; shareable public profiles with aggregated history (aircraft types, registrations) are planned, maybe not for launch.
-- **Open:** profile pictures. Leaning no: uploads mean moderating spam and ad images.
-- **Open:** display names and nicknames. Only acceptable with moderation: blocklists for scam and spam domains, forbidden words and swearing, and no offensive or meme names (e.g. Polish Pope jokes). The platform should feel open and welcoming. Nicknames must also not be confusable with registrations (a pilot called "SPLRC" looks like the aircraft SP-LRC).
+- **Open:** profile pictures. Leaning towards an avatar to pick or generate instead of an upload, because uploads mean moderating spam and ad images. To be decided in January 2027.
+- Real names are encouraged, because they are printed on the documents we simulate, and nicknames are allowed (December 2026). A YouTuber can fly under the name their viewers know.
+- **Open:** how nicknames are moderated. They need blocklists for scam and spam domains, forbidden words and swearing, and no offensive or meme names (e.g. Polish Pope jokes). The platform should feel open and welcoming. Nicknames must also not be confusable with registrations (a pilot called "SPLRC" looks like the aircraft SP-LRC).
 
 ## Collectibles
 
@@ -142,6 +158,8 @@ Last reviewed: 2026-12-25
   3. **SMS** last, if ever, because it costs money and work.
 - No native apps. PWA only. Native would mean store fees (Google about $25 once, Apple about $99 a year), separate apps to build and app reviews; far future at most.
 
+**A lost connection never ends a flight** (December 2026). When the Transponder goes silent, the pilot gets a push notification that it is down, because the sim may have crashed, the PC restarted or the internet dropped. The flight stays open for them to come back to. Tidying up flights left behind for about a day is unchanged; see [flight lifecycle](flight-lifecycle.md).
+
 ## Discord bot
 
 - One-way, like a real flight dispatcher: it delivers manifests and loadsheets as messages.
@@ -165,4 +183,6 @@ Last reviewed: 2026-12-25
 
 - Currently The Unlicense (public domain). Switch to a protective licence before users and contributors arrive, after a quick legal check.
 - The aim is to stop someone copying MyPreflight and rebranding it as a competing platform. The risk is very low but not zero.
-- **Open:** which licence.
+- **Open:** which licence. Oskar is weighing two ways (December 2026):
+  - The code stays public and anyone may run it privately, but nobody may host it for others, commercially or not, without his written permission. That is called source-available, not open source, so MyPreflight would stop calling itself open source.
+  - Full open source, for the community's sake.

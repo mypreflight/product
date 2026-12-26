@@ -2,15 +2,16 @@
 
 Pricing, what's free, what's paid, and the rules money never breaks.
 
-Last reviewed: 2026-10-20
+Last reviewed: 2026-12-26
 
 ## Model
 
 - Free during the beta.
-- Later a licence-based SaaS. **Today's features stay free.** Future depth features are paid:
+- Later a licence-based SaaS. **Today's features stay free,** as long as the data behind them stays free for us. Future depth features are paid:
   - cargo history and aircraft history;
   - deeper cargo context, e.g. salmon with a 12-hour cold-chain limit on an 8-hour flight, and what a delay does to it;
   - plain-language NOTAMs.
+- NOTAMs and closures on MyPreflight Maps are free with an account for now. Paying for them later isn't ruled out, so never promise that they stay free forever.
 - Price: a symbolic **€5/month or €50/year** (two months free). A buy-me-a-coffee link alone was rejected: it isn't stable revenue.
 - Payments: Stripe, the simplest first integration.
 
