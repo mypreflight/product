@@ -51,7 +51,7 @@ Every item in this section is labelled **Idea**.
 
 Oskar liked each of these. None is scheduled. Where one changes how a screen looks, the design still has to be worked out: he approves it only after seeing a mock-up.
 
-- **The flight is the navigation.** Six views in the order a crew lives them: departure briefing, taxi with the map, en route, arrival briefing, arrival taxi, debrief. The app moves to the next by itself, as it already does at off-block, and the pilot can always go back to any of them. **Open:** what counts as the start of the arrival briefing, the planned top of descent or the first real descent.
+- **The flight is the navigation.** Six views in the order a crew lives them: departure briefing, taxi with the map, en route, arrival briefing, arrival taxi, debrief. The app moves to the next by itself, as it already does at off-block, and the pilot can always go back to any of them. The Arrival briefing already opens at the planned top of descent. **Open:** whether a real descent before that should open it too.
 - **Changed since you briefed.** The arrival briefing opens with a strip saying what is different since departure, such as a landing runway that is now closed. No alert is sent: crews brief again before descent anyway.
 - **Connections at risk.** Some passengers and some cargo have an onward flight. A late flight shows how many connections are at risk, and the debrief says how many were missed. It is the captain's view of their passengers, not catering or announcements.
 - **What the delay cost.** The debrief adds up missed connections, spoiled cargo and the compensation an airline would owe under EU rules.
@@ -69,6 +69,23 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
   - If the figure is far from the aircraft's own, the debrief says so. No penalty: people misread.
   - **Open:** whether SimBrief lets us make the new plan for the pilot, or the pilot does it there.
 - **Technical log with consequences,** for pilots who turn it on. A firm landing is a note in the log; a very hard one takes the pilot's copy of the aircraft out of service for an inspection. Deferred defects appear in the departure briefing, such as an APU that doesn't work. It builds on the technical logbook under From the backlog, which says nothing blocks dispatch. **Open:** which of the two holds.
+- **Better diversions.** Diversions work today, but no real flight has tested them; test them first.
+  - A diversion is a situation handled well, like a go-around, never a failure. The debrief says so, a medical one above all.
+  - While the pilot decides, every view helps: the closest suitable airports, each with its weather, NOTAMs and closed runways. The ETOPS airports' weather and NOTAMs are already followed; airports outside the plan aren't.
+  - Afterwards the debrief tells what it meant for the passengers and the cargo, and "Where to next?" offers the onward flight with the same aircraft and passengers.
+- **Passengers missing at the gate,** for pilots who turn it on. As boarding is about to end, the airline says three passengers have checked in but aren't at the gate: wait, or go without them?
+  - Going means finding their bags in the hold, which takes time too. Either way it touches the on-time rate.
+  - The moment comes from GSX's live boarding progress. GSX itself still boards everyone, so MyPreflight counts them as no-shows on the final loadsheet and says so. No new SimBrief plan is needed.
+- **Passenger reviews.** After landing, a few passengers by name and seat say how it was: the landing, the turbulence, the delay, the missed connection. Each comes from something that was recorded, never made up.
+  - They are put together from a few hundred short pieces written by hand, so they rarely repeat. Letting AI write them would need a decision first.
+- **A NOTOC in two layers.** The full form and its PDF exist. Above them would sit only what needs the captain to act, such as "hold heating on, live animals", accepted with one press; the whole form stays below for those who enjoy it. **Open:** the design, which needs a mock-up.
+- **First time here?** Before a pilot's first flight into a demanding airport, the briefing shows what makes it special: terrain, an unusual approach, curfews, places on the ground where crews take a wrong turn.
+  - A first landing there earns a certificate, such as Madeira's, to show off beside the postcards.
+  - "Want a challenge?" suggests flights to them, such as London to Innsbruck or to Madeira.
+  - The list needn't be complete. The FAA publishes one of about 100 airports that need special captain qualification (2015, since updated), among them Kathmandu, Quito, La Paz, Tegucigalpa, Hong Kong and Aspen. In Europe airlines call them Category C: Innsbruck, Madeira and London City are the best known.
+- **Month in flights.** A picture for each month, and one for the year: flights, hours, new countries, the longest flight. Made to share. It takes in the yearly recap under Claude's suggestions.
+- **No logbook export.** Suggested and turned down: it helps pilots leave, and few would print it.
+- **Take-off slots.** Parked, with strong doubts. A simulated slot clashes with VATSIM and SayIntentions, and MyPreflight briefs; it doesn't control traffic.
 - **On-time performance.** A turnaround timeline runs against the scheduled off-block, and the pilot builds up an on-time rate, per airline and per aircraft. Only the off-block counts; a late start of boarding is a hint.
   - The targets below are by size of aircraft. We don't try to predict GSX.
   - **Open:** what is on time. The industry counts a departure less than 16 minutes late.
