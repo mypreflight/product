@@ -33,6 +33,10 @@ Every item in this section is labelled **Idea**.
 - "Track any flight" mode: tracking only, no briefing, for aircraft outside the scope. Low priority.
 - Write down the taxi clearance after landing, such as "17A via A, W, B, hold short 22L", and see the way drawn on the map. After the launch.
 - Import a pilot's flight history from Volanta. Far future.
+- **Flight card to share** (low priority). After a flight, one picture to post on Discord or social media: the route on the map, the aircraft's registration, what was carried and the touchdown figures, with a link to the flight. Pilots who share it bring others in, at no cost.
+  - Only the captain can make one, because the debrief is theirs alone.
+  - It shows figures, not a verdict on the landing.
+  - **Open:** what the link does on a private flight.
 - Automatic matching of flights to VATSIM events, once there are enough users.
 - After a diversion, prompt the pilot to continue onward or ferry back.
 - Bonus for landing at the declared diversion airport or making a good emergency landing.
