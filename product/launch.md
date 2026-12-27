@@ -26,7 +26,7 @@ Order of work: polish, then a round of first-user feedback, then new features.
 ## Before launch
 
 - [ ] Onboarding, with setup screens after sign-up
-- [ ] Accounts on MyPreflight Maps, with weather, NOTAMs and closures behind sign-in. On its Weather and NOTAMs tabs, sign-up takes the place of the date it opens
+- [ ] Signing up on MyPreflight Maps. Signing in is built, with the weather, NOTAMs and closures behind it. On its Weather, ATIS and NOTAMs tabs, sign-up takes the place of the date it opens
 - [ ] Each pilot's own copy of an aircraft; see `decisions.md`
 - [ ] Passengers on every imported flight, with the cabin layout found from the aircraft type; see `decisions.md`
 - [ ] FAA production access for NOTAMs: asked for in December 2026, expected after the New Year

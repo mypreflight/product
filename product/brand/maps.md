@@ -90,7 +90,7 @@ Indigo marks the pin and what you can press. Words are gray. Everything else is 
 | Runway number | `#a61b22` | `#a61b22` | The red oval, with white figures and a white edge |
 
 - Indigo covers at most a tenth of a screen or a picture.
-- Red belongs to runway numbers. It is never a decoration, and an error always comes with words.
+- Red belongs to runway numbers and, for someone signed in, to what is closed, in a red of its own (see [MyPreflight Map](../mypreflight-map.md)). It is never a decoration, and an error always comes with words.
 - White text goes on Indigo 600 or on the red, never on Indigo 500: it reaches only 3.85:1 there.
 - Light and dark are equals. The app follows the device until someone picks one.
 
@@ -148,14 +148,14 @@ Paste an airport's address into Discord and this is what appears: its ICAO code,
 
 **One search bar, and the map keeps the rest.**
 
-The search bar, with the pin in it, stands at the top: at the left on a computer, across the screen on a phone. An open airport has a card, under the search on a computer and as a sheet at the bottom of a phone, where a thumb reaches it. Nothing else floats over the map except the filters, the zoom, the switch between globe and flat, the theme, the credits, the way to sign in to MyPreflight and, while the map is turned, the compass.
+The search bar, with the pin in it, stands at the top: at the left on a computer, across the screen on a phone. An open airport has a card, under the search on a computer and as a sheet at the bottom of a phone, where a thumb reaches it. Nothing else floats over the map except the filters, the zoom, the switch between globe and flat, the theme, the credits, the way to sign in, or your initials once you have, and, while the map is turned, the compass.
 
 - Everything over the map is flat: white or Gray 900, a 1 px border, no shadow.
 - Shapes are round. The search bar, the buttons and the zoom have fully round ends, the card and the sheet have corners of 26 to 28 px, and the boxes in them 16 px.
 - Anything pressed is at least 44 px tall on a touch screen.
 - What the map shows is switched with large boxes, each with its count. One that is on is tinted indigo and ticked.
 - On a phone the map fades into the bar above it, which has the colour of the sheet, in a browser and on a home screen alike.
-- The compass needle is gray, because red belongs to runway numbers.
+- The compass needle is gray, because red belongs to runway numbers and closures.
 - An airport's card has underlined tabs. Everything in Info is laid out the same way: an icon, a bold title and its value underneath. A title holds no value and no middle dot.
 - On a phone a half circle on the sheet's edge hides it. It stands in one line with the round buttons above it and is as wide.
 - One indigo button at most. Sign in to mypreflight, at the top right, is a quiet one, with the name set as in the logo.

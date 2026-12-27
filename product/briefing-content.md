@@ -159,10 +159,10 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Each ATIS also says what it closes: runways and taxiways, whole or in part. A closure in words the rules can't read is never guessed; the pilot is pointed to the ATIS instead.
 - The ATIS information letter is read from the ATIS text, such as "information Kilo" or "INFO K".
 - METAR and TAF are kept without the METAR or TAF word in front, which only repeats what the report is. A SPECI, and an amendment or correction marker, stay.
-- An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others. Reports stay when monitoring ends: an airport no flight is using keeps its last reports, unrefreshed, until a flight uses it again.
+- An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others. Reports stay when monitoring ends: an airport no flight is using keeps its last reports until a flight uses it again or someone opens it on MyPreflight Maps, which refreshes it then and every 5 minutes while it stays open.
 - A new airport gets its weather and ATIS as soon as it is created, and its ATIS is read again once OpenStreetMap has given it runways, because an ATIS names runways.
-- **An ATIS more than 6 hours old no longer says what is in use or closed.** Its text, time and age still show, but no map, runway list or chip goes by it.
-- Weather is public. An airport with nothing stored shows an empty list, not an error.
+- **An ATIS more than 6 hours old no longer says what is in use or closed.** Its text, time and age still show, but no map, runway list or chip goes by it. MyPreflight Maps leaves out an ATIS more than 4 hours old altogether.
+- Weather is for signed-in users only, in the app, on MyPreflight Maps and in the API. An airport with nothing stored shows an empty list, not an error.
 
 ## Airport, stand and runway
 
@@ -181,7 +181,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Until an airport's NOTAMs are first read from the FAA, and when the FAA can't be read for 6 hours, they come from the imported SimBrief OFP, for every airport in it: departure, destination, the alternates and the ETOPS airports. Then an import replaces the NOTAMs of the airports in that plan only, and the list says they came with a flight plan.
 - NOTAMs for flight information regions aren't kept.
 - What a NOTAM closes, and in which hours, is read by fixed rules and shown on the airport map; see [MyPreflight Map](mypreflight-map.md#open-closed-and-too-narrow). The NOTAM's own text is always there to read.
-- Served publicly per airport, newest first: every NOTAM that hasn't expired, including one that starts later, so a pilot can brief it in advance.
+- For signed-in users only, and so is what they close: in the app, on MyPreflight Maps and in the API. Per airport, newest first: every NOTAM that hasn't expired, including one that starts later, so a pilot can brief it in advance.
 
 ## Crew
 
