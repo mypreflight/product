@@ -4,14 +4,14 @@ The airport map a pilot uses to find their way on the ground in the simulator: w
 
 Last reviewed: 2026-12-27
 
-**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Tracking when the pilot chooses it, on the live map when a visitor asks for an airport, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
+**Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Taxi out and Taxi in with the pilot's own aircraft, on In cruise and Oceanic when the pilot chooses it, on the live map when a visitor asks for an airport, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
 ## What it is for
 
 - MyPreflight Map is for pilot navigation: which taxiway leads where, where to hold short, where the stand and the gate are, which way the runway lies.
-- Not every map becomes one. It is irrelevant to flight tracking, and above all to third-person tracking. The maps that follow a flight show the airport's name, the route and the aircraft, and nothing of the airport itself: no outline, runways, terminals, stands or gates.
+- Not every map becomes one. It is for the ground. The maps of a route show the airport as a dot with its code, the route and the aircraft, and nothing else of the airport: no outline, runways, terminals, stands or gates.
 - There are two exceptions, and both only on request: either the full map or no airport, with nothing in between.
-  - **Tracking:** Map options has a Type switch. Basic, the default, is the map above; Professional draws MyPreflight Map at the flight's airport in view, under the route and the aircraft.
+  - **In cruise and Oceanic:** the Filters have a Type switch. Basic, the default, is the map above; Professional draws MyPreflight Map at the flight's airport in view, under the route and the aircraft.
   - **The live map:** it shows airports as well as flights, each by its outline. "Show runways, gates and stands" on an airport's card draws that airport as MyPreflight Map, under the aircraft.
 - It looks like a printed airport chart: flat, quiet colours, black runways, yellow paint. No glows, no shine, nothing decorative.
 - A symbol beats a label. Text appears only where it helps and only where it fits.
@@ -19,9 +19,9 @@ Last reviewed: 2026-12-27
 - What OpenStreetMap doesn't hold is left out, never guessed. A missing de-icing pad never means "no de-icing here".
 - Like everything in MyPreflight, it is for flight simulation only.
 
-**Open:** whether Tracking also has to show it on the globe. There, choosing Professional leaves the globe, and choosing the globe goes back to Basic. The live map shows it on the globe too, because an airport is small enough to look flat there.
+**Open:** whether In cruise and Oceanic also have to show it on the globe. There, choosing Professional leaves the globe, and choosing the globe goes back to Basic. The live map shows it on the globe too, because an airport is small enough to look flat there.
 
-It will show the pilot's own aircraft moving while they taxi, live from the Transponder (decided December 2026, not built yet). That is when closed and too-narrow taxiways matter most.
+On Taxi out and Taxi in it shows the pilot's own aircraft moving, live from the Transponder, and the way it has taxied. The trail is wider than the painted centre line and lies over the runways too, so it is always seen. The map follows the aircraft until the pilot moves it, and Follow brings it back.
 
 ## Where it shows
 
@@ -30,10 +30,11 @@ It will show the pilot's own aircraft moving while they taxi, live from the Tran
 - **The parking stand picker:** the stands are their names on the map. The one picked is tagged, with its stand line, jet bridge and the taxiways around it.
 - **The runway picker:** the oval at a runway's end picks it. The runway picked is tinted as the flight's own and its oval turns indigo.
 - **Operations' airport pages:** beside the runways, terminals, stands, gates and NOTAMs.
-- **Tracking,** as Professional.
+- **Taxi out and Taxi in,** with the aircraft on it.
+- **In cruise and Oceanic,** as Professional.
 - **The live map,** for an airport the visitor asks for, on the globe and on Mercator. The airport is framed under its card and stays drawn until hidden, even once the card is closed. Aircraft and the picked flight's path lie above it, and pressing the airport brings its card back. One airport is drawn at a time, the one nearest the middle of the view. It shows the airport only: no runway in use and no closures.
 - **MyPreflight Maps,** at maps.mypreflight.io: the map on its own, open to anyone. See below.
-- There is no second, plainer airport chart. Until the airport is ready to draw, the map shows none of it. An airport without imported ground detail is drawn the same way from its runways, terminals, stands and gates; Tracking shows only its name.
+- There is no second, plainer airport chart. Until the airport is ready to draw, the map shows none of it. An airport without imported ground detail is drawn the same way from its runways, terminals, stands and gates; In cruise and Oceanic show only its dot and code.
 
 ## MyPreflight Maps
 
@@ -56,7 +57,7 @@ A public site at maps.mypreflight.io that shows an airport on MyPreflight Map. I
 - **An airport without taxiways** is still drawn, from its runways, terminals, stands and gates, with a line saying the taxiways aren't in yet.
 - **There is no list of airports.** It only repeated what the map shows. Airports are listed as search results, once something is typed. The search covers every airport by name, city, country or code, wherever the map is.
 - **A search that finds nothing suggests what was meant.** A small drawing of a map with a gap in it stands over up to five airports. For a code they are the ones with a single letter different, that letter in bold, and a key beside the typed one on the keyboard comes first. For a name they are the closest spellings. With nothing close, it says how many airports Maps has so far and offers to clear the search. Maps can't tell a mistyped code from an airport it doesn't have, so it only ever says the code isn't on the map.
-- **Filters** for runways, terminals, stands and gates: four large boxes, each with how many the airport has, behind a button over the zoom buttons. On a computer they open beside the button and stay open while the map is used. On a phone they take the airport's place in the sheet, so they cover no more of the map. Gates start switched off, which leaves stand numbers more room.
+- **Filters** for runways, terminals, stands and gates: four large boxes, each with how many the airport has, behind a button over the zoom buttons. On a computer they open beside the button and stay open while the map is used. On a phone they take the airport's place in the sheet, so they cover no more of the map. Gates start switched off, which leaves stand numbers more room. Someone signed in also has **NOTAM closures**, on at first. Turning them off leaves what the ATIS closes, a runway a hidden NOTAM closes never turns green as one in use, and they are on again at the next airport, so closed ground never stays hidden unnoticed. The app's airport map has the same switch.
 - It draws the airport only: no runway in use, no weather, no NOTAMs and no flight.
 - **It is on the homepage.** A section of mypreflight.io shows the live map close up on a stand area, with five airports to switch between and a field that opens any other on MyPreflight Maps. The map there shows one airport with its zoom buttons and credits, always with north up, and follows the homepage's theme. It is a picture until the visitor asks to explore it, and on a phone the picture opens MyPreflight Maps. Visits are counted on MyPreflight Maps only, never on the homepage.
 - It looks like the app, in light and dark and at phone width, with a button that signs in with the same account. It says it is for flight simulation only, and names its author beside the map credits.
@@ -225,7 +226,7 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 - **Red means certain:** closed now, for every aircraft, and a place the map can draw. Everything else is listed in words over the map, or under the tabs on MyPreflight Maps, as "closures not on the map": a closure for some aircraft only, one whose place the map can't find, and an ATIS or NOTAM that closes something in words we can't read. Nothing closed goes unsaid.
 - **Only a current ATIS counts.** One more than 6 hours old, or 4 hours on MyPreflight Maps, colours nothing, neither red nor green. NOTAMs still do.
 - **Closures have hours.** Many NOTAMs close a runway only for part of each day. Two of Frankfurt's in December 2026 read "DAILY 2200-0330 RWY 07L/25R CLSD" and "DAILY 2200-0400 RWY 18 CLSD". The runway is red in those hours, not for the whole period the NOTAM runs. A closure counts at this moment, not at the time the pilot will be there.
-- **Red always says why.** Pressing a closed runway or taxiway, its letter or its oval outlines it and opens a popup with every ATIS and NOTAM that closes it, their own words and, for a NOTAM, when it ends. In the Airports library, the pinned airport drawer and MyPreflight Maps each name leads to that ATIS or NOTAM. Tracking and Operations' maps show the popup without the links.
+- **Red always says why.** Pressing a closed runway or taxiway, its letter or its oval outlines it and opens a popup with every ATIS and NOTAM that closes it, their own words and, for a NOTAM, when it ends. In the Airports library, the pinned airport drawer and MyPreflight Maps each name leads to that ATIS or NOTAM. Operations' maps show the popup without the links.
 - **Picking is never blocked.** The stand and runway pickers paint closures too, but a press there picks. The runway picker names who closes a runway, and it can still be picked.
 - The live map shows no closures. MyPreflight Maps shows them, and the runways in use, only to someone signed in.
 - More of the same kind will follow. These are the first.
@@ -250,7 +251,7 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 
 Because some letters are hidden far out, the pilot needs another way to find them.
 
-**Not built yet:** a search on the map for taxiways, stands and gates, which works at any zoom and shows the one picked even when its label would be hidden. After landing a gate or stand comes before a taxiway of the same name, with a button to make it the arrival stand.
+**Search** on Taxi out and Taxi in finds a taxiway, stand or gate at any zoom and shows the one picked even when its label would be hidden. Each result has a Show button. On Taxi in a stand also has Select, which makes it the arrival stand; a gate can be shown but not selected. **Not built yet:** the same search on the other maps.
 
 **Open:** whether the search also finds VORs.
 

@@ -2,7 +2,7 @@
 
 What the briefing contains today and the rules it follows.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-27
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -48,7 +48,7 @@ This file describes what is built. The decisions behind it live in `decisions.md
 
 ## ETOPS and oceanic crossing
 
-- On an ETOPS flight the en-route briefing shows the ETOPS plan: the rule time, with the rule and threshold rings on the map when the plan publishes them; the entry, exit and equal-time points, the airports each would divert to and the condition assumed; and which point is critical for fuel. Each diversion airport shows the window it must be usable for, its planned runway, and the ceiling and visibility forecast for that window.
+- On an ETOPS flight the Oceanic view shows the ETOPS plan: the rule time, with the threshold and the rule's limit on the map when the plan publishes them; the entry, exit and equal-time points, the airports each would divert to and the condition assumed; and which point is critical for fuel. Each diversion airport shows the window it must be usable for, its planned runway, and the ceiling and visibility forecast for that window.
 - The briefing never says whether a diversion airport meets its minima. The forecast is shown as a forecast, not a verdict.
 - The diversion airports' current weather is their own, monitored from check-in like every other airport on the flight. None is copied from the plan.
 - The crossing says how the flight relates to the North Atlantic tracks published with its plan: filed on a track; following a track's waypoints but filed as individual waypoints, so not cleared on the track (as when the track isn't in force at the crossing); or randomly routed.

@@ -51,8 +51,8 @@ Every item in this section is labelled **Idea**.
 
 Oskar liked each of these. None is scheduled. Where one changes how a screen looks, the design still has to be worked out: he approves it only after seeing a mock-up.
 
-- **The flight is the navigation.** Six views in the order a crew lives them: departure briefing, taxi with the map, en route, arrival briefing, arrival taxi, debrief. The app moves to the next by itself, as it already does at off-block, and the pilot can always go back to any of them. It moves once for each event: a pilot who then opens something else isn't pulled back. If they touched the screen in the last few seconds, a small bar such as "Arrival briefing ready" shows instead. The Arrival briefing already opens at the planned top of descent. **Open:** whether a real descent before that should open it too.
-- **Changed since you briefed.** The arrival briefing opens with a strip saying what is different since departure, such as a landing runway that is now closed. No alert is sent: crews brief again before descent anyway.
+- **Descent before the plan's.** The page opens Approach at the planned top of descent. **Open:** whether a real descent before that should open it too.
+- **Changed since you briefed.** Approach opens with a strip saying what is different since departure, such as a landing runway that is now closed. No alert is sent: crews brief again before descent anyway.
 - **Connections at risk.** Some passengers and some cargo have an onward flight. A late flight shows how many connections are at risk, and the debrief says how many were missed. It is the captain's view of their passengers, not catering or announcements.
 - **What the delay cost.** The debrief adds up missed connections, spoiled cargo and the compensation an airline would owe under EU rules.
   - More than three hours late on arrival: €250 up to 1,500 km, €400 for longer flights inside the EU and others up to 3,500 km, €600 beyond.
