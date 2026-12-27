@@ -2,7 +2,7 @@
 
 Sign-up, visibility, deletion, bans, emails and moderation.
 
-Last reviewed: 2026-12-26
+Last reviewed: 2026-12-27
 
 ## Sign-up
 
@@ -13,7 +13,13 @@ Last reviewed: 2026-12-26
 
 ## One account for the app and Maps
 
-MyPreflight Maps gets accounts (decided December 2026, not built yet). There is one account for both: signing up on Maps creates a MyPreflight account, and the other way round. It is free. What each visitor sees is in `decisions.md`.
+There is one account for both, and it is free. What each visitor sees is in `decisions.md`.
+
+- **Signing in on Maps goes through the app** (December 2026). Maps has no sign-in form: it sends the person to the app and gets them back on the same airport and tab. Someone already signed in to the app only passes through.
+- **Any account can sign in on Maps,** a pilot's, Operations' or an admin's.
+- **The two stay signed in separately.** Signing out of one leaves the other signed in. Maps is listed with the other signed-in devices on the account page and can be signed out there.
+- **Maps keeps only what signing in needs** on the device: the session and the person's name. A visitor who doesn't sign in still leaves only their choice of theme and map.
+- **Signing up on Maps isn't built yet.** It will create a MyPreflight account, and the other way round.
 
 ## Names
 
