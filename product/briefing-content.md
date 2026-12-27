@@ -159,7 +159,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Each ATIS also says what it closes: runways and taxiways, whole or in part. A closure in words the rules can't read is never guessed; the pilot is pointed to the ATIS instead.
 - The ATIS information letter is read from the ATIS text, such as "information Kilo" or "INFO K".
 - METAR and TAF are kept without the METAR or TAF word in front, which only repeats what the report is. A SPECI, and an amendment or correction marker, stay.
-- An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others. Reports stay when monitoring ends: an airport no flight is using keeps its last reports, unrefreshed, until a flight uses it again.
+- An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others. Reports stay when monitoring ends: an airport no flight is using keeps its last reports until a flight uses it again or someone opens it on MyPreflight Maps, which refreshes it then and every 5 minutes while it stays open.
 - A new airport gets its weather and ATIS as soon as it is created, and its ATIS is read again once OpenStreetMap has given it runways, because an ATIS names runways.
 - **An ATIS more than 6 hours old no longer says what is in use or closed.** Its text, time and age still show, but no map, runway list or chip goes by it.
 - Weather is for signed-in users only, in the app, on MyPreflight Maps and in the API. An airport with nothing stored shows an empty list, not an error.
