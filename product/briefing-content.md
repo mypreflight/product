@@ -162,7 +162,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - An airport is monitored from check-in until on-block of any flight using it, and refreshed on a schedule. A failure at one source doesn't affect the others. Reports stay when monitoring ends: an airport no flight is using keeps its last reports, unrefreshed, until a flight uses it again.
 - A new airport gets its weather and ATIS as soon as it is created, and its ATIS is read again once OpenStreetMap has given it runways, because an ATIS names runways.
 - **An ATIS more than 6 hours old no longer says what is in use or closed.** Its text, time and age still show, but no map, runway list or chip goes by it.
-- Weather is public. An airport with nothing stored shows an empty list, not an error.
+- Weather is for signed-in users only, in the app, on MyPreflight Maps and in the API. An airport with nothing stored shows an empty list, not an error.
 
 ## Airport, stand and runway
 
@@ -181,7 +181,7 @@ The rule behind it all: cargo comes from the departure's context, never at rando
 - Until an airport's NOTAMs are first read from the FAA, and when the FAA can't be read for 6 hours, they come from the imported SimBrief OFP, for every airport in it: departure, destination, the alternates and the ETOPS airports. Then an import replaces the NOTAMs of the airports in that plan only, and the list says they came with a flight plan.
 - NOTAMs for flight information regions aren't kept.
 - What a NOTAM closes, and in which hours, is read by fixed rules and shown on the airport map; see [MyPreflight Map](mypreflight-map.md#open-closed-and-too-narrow). The NOTAM's own text is always there to read.
-- Served publicly per airport, newest first: every NOTAM that hasn't expired, including one that starts later, so a pilot can brief it in advance.
+- For signed-in users only, and so is what they close: in the app, on MyPreflight Maps and in the API. Per airport, newest first: every NOTAM that hasn't expired, including one that starts later, so a pilot can brief it in advance.
 
 ## Crew
 
