@@ -2,7 +2,7 @@
 
 Channels, cadence, post types and release comms.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-26
 
 ## Starting point
 
@@ -18,6 +18,8 @@ Oskar has no social media or app marketing experience and wants a researched, do
 ## Channels
 
 - **Organic first, no or low budget:** Facebook groups, MSFS forums, flight-sim and add-on Discords (VATSIM included). Subtle peeks, such as sharing a real flight page, not ads.
+- **Always say it's ours.** In someone else's community Oskar writes as the maker, "I built this map", never "I found this map". Flight simmers like a solo developer and spot hidden advertising.
+- **New airport, same day:** when a developer releases an airport, such as Paris Charles de Gaulle, share our map of it that day. Every airport on MyPreflight Maps has its own link.
 - **Official profiles:** Instagram, Facebook, probably TikTok. Stories are automated by agents and must be high-quality and engaging.
 - **Later:** YouTuber outreach, not on day one. Twitch and YouTube are new territory.
 - **Paid ads** only once subscriptions can fund them.
