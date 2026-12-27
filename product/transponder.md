@@ -2,7 +2,7 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-12-23
+Last reviewed: 2026-12-26
 
 ## Name and idea
 
@@ -41,7 +41,7 @@ The Debrief page shows the captain how they flew the takeoff and the landing, dr
 - The sink rate is the sim's own touchdown value, or worked out from the altitude when there is none. The sim's vertical speed isn't used for it, because it trails behind what the aircraft is doing.
 - The taxiways and the exit show only at airports whose ground detail we hold. Elsewhere the runway is drawn alone.
 - A flight with no recording says so and draws nothing in its place.
-- **Open:** whether the debrief rates a landing or a flare, as some trackers do ("flare quality: good"). Today it rates nothing. Nothing is judged on data we can't trust.
+- The debrief shows the figures and gives no verdict such as "flare quality: good". Nothing is judged on data we can't trust.
 
 ## Footprint
 
@@ -121,8 +121,9 @@ Direction:
 
 - **Sim crash:** the Transponder detects it and sends a specific, urgent message: "check your flight sim immediately". Not built yet.
 - **Short drop:** a grace period, no panic, because the connection may recover.
-- **Can't recover:** tell the pilot as soon as possible.
-- **Open:** grace period length, somewhere between 2 and 5 minutes, decided after testing on Oskar's PC. It may depend on the phase of flight.
+- **Can't recover:** tell the pilot as soon as possible, with a push notification on their phone or tablet.
+- **The flight never ends because of it.** A lost connection only raises the alarm.
+- **Open:** how long to wait before the notification, somewhere between 2 and 5 minutes, decided after testing on Oskar's PC. It may depend on the phase of flight.
 
 ## Debug mode
 
@@ -175,7 +176,7 @@ With the switches on, the Transponder starts boarding when the pilot requests it
 
 Pilots change the switches on their account page. The integration starts off, so nobody gets the automatic steps without asking for them. Only pilots see and change these switches.
 
-- **Open:** whether the integration starts on or off for a new pilot. It starts off for now, because not every pilot flies with GSX.
+- A new pilot chooses it in the setup screens after sign-up (December 2026). Until those exist, and for a pilot who skips them, it starts off, because not every pilot flies with GSX.
 
 ### Turnaround progress
 

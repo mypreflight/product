@@ -2,7 +2,7 @@
 
 Sign-up, visibility, deletion, bans, emails and moderation.
 
-Last reviewed: 2026-10-20
+Last reviewed: 2026-12-26
 
 ## Sign-up
 
@@ -10,6 +10,16 @@ Last reviewed: 2026-10-20
 - Google can be linked to an account later, and Discord to a pilot account.
 - Maybe Facebook later; not needed at the start.
 - No SimBrief or Navigraph login; it might need an official agreement.
+
+## One account for the app and Maps
+
+MyPreflight Maps gets accounts (decided December 2026, not built yet). There is one account for both: signing up on Maps creates a MyPreflight account, and the other way round. It is free. What each visitor sees is in `decisions.md`.
+
+## Names
+
+Pilots are encouraged to use their real name, because it is printed on the documents we simulate. A nickname is fine for those who prefer one, such as a YouTuber known by it.
+
+There is one name field. Whatever the pilot writes there, a real name, a nickname or a channel's name, appears on the documents and on everything they share. The choice is theirs.
 
 ## Flight visibility
 
@@ -39,7 +49,7 @@ By email hash and by IP. IP bans are expected to be rare.
 
 - Mandatory transactional: bans, password recovery and similar.
 - Flight-progress updates: e.g. "you haven't finished your flight, something may be off".
-- No newsletter yet. Preference switches and opt-ins exist.
+- No newsletter yet. One would need an opt-in and a change to the privacy policy first, because the policy promises no marketing email. Preference switches and opt-ins exist.
 
 ## Legal pages
 

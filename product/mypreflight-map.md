@@ -2,7 +2,7 @@
 
 The airport map a pilot uses to find their way on the ground in the simulator: what it shows, how it looks, when each thing appears, and what the data can't give us.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-26
 
 **Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Tracking when the pilot chooses it, on the live map when a visitor asks for an airport, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
@@ -21,7 +21,7 @@ Last reviewed: 2026-12-25
 
 **Open:** whether Tracking also has to show it on the globe. There, choosing Professional leaves the globe, and choosing the globe goes back to Basic. The live map shows it on the globe too, because an airport is small enough to look flat there.
 
-**Open:** whether it shows the pilot's own aircraft while taxiing.
+It will show the pilot's own aircraft moving while they taxi, live from the Transponder (decided December 2026, not built yet). That is when closed and too-narrow taxiways matter most.
 
 ## Where it shows
 
@@ -37,7 +37,7 @@ Last reviewed: 2026-12-25
 
 ## MyPreflight Maps
 
-A public site at maps.mypreflight.io whose only job is to show an airport on MyPreflight Map. It has no accounts, no flights and nothing to edit.
+A public site at maps.mypreflight.io that shows an airport on MyPreflight Map. Today it has no accounts, no flights and nothing to edit. Free accounts are decided and not built yet: signed-in visitors will also see NOTAMs, closures and their own flight. See [decisions](decisions.md).
 
 - **One full-screen map** with a search bar at the top left. It opens on every airport we hold. Zooming in on an airport opens and draws it, and so does picking one, and a card under the search then names the airport and holds its switches. A round button on the card closes it. The card also says what [type](platform-rules.md#airport-data) of airport it is, under the icon the map gives it, and how many passengers it has a year, rounded, with the year and the source. An airport without a published count says nothing about passengers. Each airport has its own link, such as maps.mypreflight.io/EPWA, and the IATA code works too.
 - **It opens on the globe.** A button switches to a flat map and back, and the browser remembers the choice. The globe flattens as the pilot zooms in, so it is flat by the time an airport opens, and nothing jumps. The button is hidden while an airport is open. The globe always fills most of the screen, as on route maps, so on a phone its edge shows only when zoomed all the way out. A browser that can't draw the globe gets the flat map without the button, and the map on the homepage is always flat.
@@ -211,7 +211,7 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 | Runway closed by the ATIS or a NOTAM | Red, with no outline and its usual maroon ovals | Live |
 | Taxiway closed by the ATIS or a NOTAM, whole or between two points | Red, only the closed stretch | Live |
 | Runway in use | Its usual asphalt with 25% green, a green outline and green ovals | Live |
-| Taxiway too narrow for the flight's aircraft, where its wingspan limit is mapped | Red | Planned |
+| Taxiway too narrow for the flight's aircraft, where its wingspan limit is known | Orange | Planned |
 | ILS barb to a closed runway | Red, like the runway | Planned |
 | ILS barb to an open runway the ATIS lists for arrivals | Green | Planned |
 
@@ -224,7 +224,11 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 - The live map and MyPreflight Maps show no closures.
 - More of the same kind will follow. These are the first.
 
-**Open:** how to tell closed from too narrow, since both are red.
+- **Closed and too narrow never look alike** (December 2026). Closed is red, and gets a cross-hatch once too-narrow taxiways are shown. Too narrow is orange, because the taxiway is open, only not to this aircraft.
+
+**Open:** the new colour of the flight's own runway, which is orange today and will change to make room. The ILS barb and some painted taxiways are orange too.
+
+**Open:** where more taxiway wingspan limits come from. OpenStreetMap has few: 33 pieces at Frankfurt, none at Warsaw or Hong Kong. Some national AIPs print them as text.
 
 **Open:** where each aircraft's wingspan comes from. We don't hold it yet.
 
@@ -240,7 +244,9 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 
 Because some letters are hidden far out, the pilot needs another way to find them.
 
-**Open:** a search on the map for taxiways, stands, gates and VORs, which works at any zoom and shows the one picked even when its label would be hidden.
+**Not built yet:** a search on the map for taxiways, stands and gates, which works at any zoom and shows the one picked even when its label would be hidden. After landing a gate or stand comes before a taxiway of the same name, with a button to make it the arrival stand.
+
+**Open:** whether the search also finds VORs.
 
 The pilot can switch off four layers: runways, terminals, stands and gates. Taxiways and the rest always show.
 
