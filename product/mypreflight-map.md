@@ -216,6 +216,7 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 | Runway closed by the ATIS or a NOTAM | Red, with no outline and its usual maroon ovals | Live |
 | Taxiway closed by the ATIS or a NOTAM, whole or between two points | Red, only the closed stretch | Live |
 | Runway in use | Its usual asphalt with 25% green, a green outline and green ovals | Live |
+| Direction of the traffic on a runway in use | Green chevrons in a straight line, 5 NM long: pointing in to the start of a runway used for arrivals, and out from the far end of one used for departures. A closed runway has none | Live on MyPreflight Maps |
 | Taxiway too narrow for the flight's aircraft, where its wingspan limit is known | Orange | Planned |
 | ILS barb to a closed runway | Red, like the runway | Planned |
 | ILS barb to an open runway the ATIS lists for arrivals | Green | Planned |
