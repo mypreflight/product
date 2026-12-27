@@ -123,7 +123,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 
 - Every aircraft and every pilot has a last-known airport.
 - When a flight departs from somewhere else, an automatic dead-head reposition is recorded at check-in, with its distance. Operations can also record an aircraft reposition by hand, and pilots their own travel.
-- When Operations delete a flight plan, its aircraft takes the state its remaining flights give it: still Planned when another flight is planned on it, Idle when none is.
+- When a flight is planned, closed, cancelled or deleted, its aircraft takes the state all its flights give it: in the air first, then checked in, then Planned, and Idle when none of these applies. So planning a flight doesn't change an aircraft that is flying another, and one whose flight is closed or cancelled stays Planned while another is planned on it.
 - No points are attached yet.
 
 ## Rotations
