@@ -2,7 +2,7 @@
 
 How MyPreflight Maps, the public airport map, looks and sounds.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-27
 
 The illustrated version, with the files to download, is the brandbook at [mypreflight.io/brand/maps](https://mypreflight.io/brand/maps). It lives on the website for now. The two say the same: change them together. What Maps does is in [MyPreflight Map](../mypreflight-map.md).
 
@@ -148,7 +148,7 @@ Paste an airport's address into Discord and this is what appears: its ICAO code,
 
 **One search bar, and the map keeps the rest.**
 
-The search bar, with the pin in it, stands at the top: at the left on a computer, across the screen on a phone. An open airport has a card, under the search on a computer and as a sheet at the bottom of a phone, where a thumb reaches it. Nothing else floats over the map except the zoom, the switch between globe and flat, the theme, the credits, the way to MyPreflight and, while the map is turned, the compass.
+The search bar, with the pin in it, stands at the top: at the left on a computer, across the screen on a phone. An open airport has a card, under the search on a computer and as a sheet at the bottom of a phone, where a thumb reaches it. Nothing else floats over the map except the filters, the zoom, the switch between globe and flat, the theme, the credits, the way to sign in to MyPreflight and, while the map is turned, the compass.
 
 - Everything over the map is flat: white or Gray 900, a 1 px border, no shadow.
 - Shapes are round. The search bar, the buttons and the zoom have fully round ends, the card and the sheet have corners of 26 to 28 px, and the boxes in them 16 px.
@@ -156,7 +156,9 @@ The search bar, with the pin in it, stands at the top: at the left on a computer
 - What the map shows is switched with large boxes, each with its count. One that is on is tinted indigo and ticked.
 - On a phone the map fades into the bar above it, which has the colour of the sheet, in a browser and on a home screen alike.
 - The compass needle is gray, because red belongs to runway numbers.
-- One indigo button at most. Open MyPreflight is a quiet one.
+- An airport's card has underlined tabs. Everything in Info is laid out the same way: an icon, a bold title and its value underneath. A title holds no value and no middle dot.
+- On a phone a half circle on the sheet's edge hides it. It stands in one line with the round buttons above it and is as wide.
+- One indigo button at most. Sign in to mypreflight, at the top right, is a quiet one, with the name set as in the logo.
 - The icon fades out as the drawing fades in, over 300 ms. With reduced motion on, it just changes.
 - Every control shows a focus ring and can be reached with the keyboard.
 
