@@ -19,6 +19,8 @@ MyPreflight Maps gets accounts (decided December 2026, not built yet). There is 
 
 Pilots are encouraged to use their real name, because it is printed on the documents we simulate. A nickname is fine for those who prefer one, such as a YouTuber known by it.
 
+There is one name field. Whatever the pilot writes there, a real name, a nickname or a channel's name, appears on the documents and on everything they share. The choice is theirs.
+
 ## Flight visibility
 
 Private, link-only or public. See `decisions.md`.

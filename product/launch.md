@@ -28,6 +28,7 @@ Order of work: polish, then a round of first-user feedback, then new features.
 - [ ] Onboarding, with setup screens after sign-up
 - [ ] Accounts on MyPreflight Maps, with NOTAMs and closures behind sign-in
 - [ ] Each pilot's own copy of an aircraft; see `decisions.md`
+- [ ] Passengers on every imported flight, with the cabin layout found from the aircraft type; see `decisions.md`
 - [ ] FAA production access for NOTAMs: asked for in December 2026, expected after the New Year
 - [ ] Transponder download page
 - [ ] Security audit (Oskar does it himself). Already in place: everything MyPreflight and the Transponder are built from is checked every day for known security issues, and updates are reviewed before they ship.

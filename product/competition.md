@@ -40,7 +40,7 @@ Checked in December 2026 from the products' own pages and the flight-sim press, 
   - It shortens an airport's NOTAMs into a simple briefing.
 - **The paid extra, Pro:** AI reads all of an airport's notices, and published plans and news, and works out what is likely being built behind a closure that gives no reason. These objects are marked as estimates.
 - **What it doesn't mention:** a SimBrief import or a briefing for one flight, passengers, cargo, or flight tracking. It has a map of the objects it placed, not an airport chart for finding the way.
-- **MSFS 2024 on a PC only.**
+- **MSFS 2024 on a PC only.** We also cover MSFS 2020.
 - **The two could work side by side:** ours tells the pilot about a closure before the flight, theirs shows it on arrival.
 
 ## What to watch

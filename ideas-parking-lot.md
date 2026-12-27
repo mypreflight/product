@@ -51,7 +51,7 @@ Every item in this section is labelled **Idea**.
 
 Oskar liked each of these. None is scheduled. Where one changes how a screen looks, the design still has to be worked out: he approves it only after seeing a mock-up.
 
-- **The flight is the navigation.** Six views in the order a crew lives them: departure briefing, taxi with the map, en route, arrival briefing, arrival taxi, debrief. The app moves to the next by itself, as it already does at off-block, and the pilot can always go back to any of them. The Arrival briefing already opens at the planned top of descent. **Open:** whether a real descent before that should open it too.
+- **The flight is the navigation.** Six views in the order a crew lives them: departure briefing, taxi with the map, en route, arrival briefing, arrival taxi, debrief. The app moves to the next by itself, as it already does at off-block, and the pilot can always go back to any of them. It moves once for each event: a pilot who then opens something else isn't pulled back. If they touched the screen in the last few seconds, a small bar such as "Arrival briefing ready" shows instead. The Arrival briefing already opens at the planned top of descent. **Open:** whether a real descent before that should open it too.
 - **Changed since you briefed.** The arrival briefing opens with a strip saying what is different since departure, such as a landing runway that is now closed. No alert is sent: crews brief again before descent anyway.
 - **Connections at risk.** Some passengers and some cargo have an onward flight. A late flight shows how many connections are at risk, and the debrief says how many were missed. It is the captain's view of their passengers, not catering or announcements.
 - **What the delay cost.** The debrief adds up missed connections, spoiled cargo and the compensation an airline would owe under EU rules.
@@ -67,7 +67,7 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
   - The debrief says whether it was needed and what carrying it cost.
   - The fuel used can be entered any time after on-block, not only when closing the flight. It stays typed by hand, as on a real EFB.
   - If the figure is far from the aircraft's own, the debrief says so. No penalty: people misread.
-  - **Open:** whether SimBrief lets us make the new plan for the pilot, or the pilot does it there.
+  - **Open:** whether SimBrief lets us make the new plan for the pilot. We have no permission for that yet. Without it, a button takes the pilot to SimBrief to do it there: less convenient, but it works.
 - **Technical log with consequences,** for pilots who turn it on. A firm landing is a note in the log; a very hard one takes the pilot's copy of the aircraft out of service for an inspection. Deferred defects appear in the departure briefing, such as an APU that doesn't work. It builds on the technical logbook under From the backlog, which says nothing blocks dispatch. **Open:** which of the two holds.
 - **Better diversions.** Diversions work today, but no real flight has tested them; test them first.
   - A diversion is a situation handled well, like a go-around, never a failure. The debrief says so, a medical one above all.
@@ -113,6 +113,7 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
   - A timer runs from the de-icing. It isn't always at the gate, so the map shows the de-icing pads.
   - A section explains de-icing, because most flight simmers have never learned it.
   - **Runway condition codes** from SNOWTAMs, 6 for dry down to 0, for each third of the runway, in the arrival briefing and as colours on the map. Oskar wants this one before the launch. **Open:** whether the FAA's NOTAMs carry SNOWTAMs for airports outside the US.
+  - The codes would come from the first of these that has them: the SNOWTAM, the text of the real-world ATIS, then the runway state in the METAR, which gives the deposit, depth and braking but not the codes. In September 2021 the FAA said its system couldn't store other countries' SNOWTAMs in the new format; we haven't checked whether it can now.
   - **Every NOTAM about de-icing** at the airport gathered in one place, such as Oslo's.
   - De-icing comes before the launch or as the first feature after it.
 - **Turbulence on the way.** "Expect moderate turbulence over Greenland", with the flight levels, in the briefing and on the map, from SIGMETs and forecasts, beside the weather charts SimBrief puts in the plan. Briefing only: a real EFB can't see the seatbelt sign, and pilots sleep over the Atlantic.
@@ -135,7 +136,7 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
 
 - **Ranks** shown as stripes, from hours and from what the pilot controls. Never from lateness, which usually isn't the pilot's fault.
 - **Certificates for sets of airports:** every demanding airport in Europe, all European capitals, all Scandinavian capitals. They stand beside the postcards.
-- **Points for each flight:** 100 for a flight, rising to about 140 with its length, so two short flights still earn more than one long one. More for following procedures, such as the right flaps for takeoff or the cabin signs before landing. **Open:** whether points are only ever added. The scoring rules have a repositioning fee and a penalty for unfinished flights.
+- **Points for each flight:** 100 for a flight, rising to about 140 with its length, so two short flights still earn more than one long one. That is on purpose, and flying many short hops for points is fine: twenty short flights teach more about landings and the aircraft than one long one, most of which is watching the autopilot. More for following procedures, such as the right flaps for takeoff or the cabin signs before landing. **Open:** whether points are only ever added. The scoring rules have a repositioning fee and a penalty for unfinished flights.
 - **A gentle rhythm:** a streak of weeks, never of days, and small weekly challenges such as landing somewhere new.
 - **Seasonal events:** ski season in the Alps, summer to the Greek islands, Christmas in Rovaniemi. Each ends in a postcard or a certificate and gives us something to post.
 - **Friends' flights** on the dashboard. Far future.
@@ -151,6 +152,23 @@ Oskar liked each of these. None is scheduled. Where one changes how a screen loo
 - **Tips written by pilots about an airport.** They need moderating, and pilots fly different scenery of the same airport, so a tip that is right for one is wrong for another.
 - **Translations,** until there is a very large community and people who can write each language natively. Good English beats a poor translation.
 - **A theme that follows daylight at the aircraft.** The pilot sits in a dark room at home, not over Dallas. Following the device is right.
+
+#### From Claude's criticism of the product
+
+Oskar asked Claude to criticise the product and answered each point. What he decided is in `product/`; these are the ideas he liked.
+
+- **What MyPreflight is, in one sentence.** Oskar's: one complete briefing solution, from pre-flight through detailed taxi maps to the Transponder that tracks the flight. He was also fine with "the most realistic briefing for flight simmers". What efbX can't match, in his view, is the maps: how real they look, and NOTAMs drawn on them. **Open:** the final wording.
+- **Challenges and rewards are never pushed.** A pilot who only wants to fly just flies.
+  - A switch in the setup screens shows or hides them.
+  - The app learns: those who join in see more of them, those who skip them see fewer.
+- **Features appear one by one.** A new pilot isn't told about postcards before the first flight. After it: "By the way, we give out postcards, and you just received one."
+- **The Transponder starts with the simulator.** Someday. **Open:** how this fits "no installer, registers nothing"; it would need an entry in the simulator's own start list.
+- **Points for a landing,** if they are ever built. Today the debrief only shows the figures. Oskar's ideal is about 300 ft a minute at touchdown, a slightly firm landing, so the softest one isn't the best.
+- **VATSIM's ATIS on the map,** after the launch. Controllers usually follow the real NOTAMs, but the runways in use can differ from the real airport's.
+- **Where to next?** should be able to change where its flights come from.
+- **SimBrief as a risk.** Oskar isn't worried: we read plans the same public way as every add-on, so closing it to us would close it to everyone.
+- **How pilots hear about the launch.** **Open:** to be researched.
+- **Turned down:** listing which features stay free forever. What depends on others can't be promised, and he finds what we say today clear enough.
 
 ### Collectibles and profile
 
@@ -239,6 +257,19 @@ Every item in this section is labelled **Claude suggestion** and is not decided.
 - Nickname guards: reject URLs, multilingual blocklists (Polish included), block registration-shaped names, a report button.
 - An unticked marketing opt-in at sign-up.
 - Automated CSAM scanning for any uploads (e.g. Cloudflare's tool).
+
+### From the criticism of the product
+
+Added by Claude while Oskar answered; he hasn't confirmed them.
+
+- Use the registration, when it is known, to pick the right cabin among an airline's several.
+- A hint beside the name field: "This shows on anything you share."
+- When a pilot flies on VATSIM, its ATIS wins over the real-world one.
+- For pilots who want career realism, their aircraft stays where they left it.
+- Points count only for a real takeoff and landing, with no slewing in between.
+- On the first flight, show only the essentials of the briefing, and details such as the NOTOC after a few flights.
+- Make the Transponder easy to forget: it updates itself and stays out of sight.
+- Virtual type ratings: decide where the lessons come from, because aircraft and add-on manuals are copyrighted.
 
 ### Product and data
 

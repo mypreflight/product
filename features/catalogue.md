@@ -64,7 +64,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Tidying up | A flight not boarded within a day, or left unfinished, is cancelled for you; one never closed is closed for you | Live | Flight lifecycle |
 | Fuel check | In cruise, the latest fuel report against the plan, the trend across reports, the landing fuel it projects and its margin over alternate and final reserve, and the next 10° check on an oceanic crossing | Live | Flight lifecycle |
 | Actual fuel at fixes | While in cruise, report the fuel on board at any fix from the fix card, the nav log's AFOB field or the briefing's Oceanic or En route tab, with the time it was read, and read it against the plan, with a warning below the minimum. The fuel card lists every report | Live | Flight lifecycle |
-| Transponder | One portable .exe that feeds your position from MSFS 2024 | Live | Transponder |
+| Transponder | One portable .exe that feeds your position from MSFS 2020 or MSFS 2024 | Live | Transponder |
 | Auto standby | The Transponder switches on at boarding and off at on-block | Live | Transponder |
 | Connection alerts | A push notification when your Transponder goes silent. Your flight stays open | Planned | Flight monitoring alerts |
 | Transponder status on the flight page | With the GSX integration on, see under AOC and ADS-B whether your Transponder is running and whether it's connected to the simulator and to GSX | Live | Transponder |
@@ -179,7 +179,6 @@ None of these is built. Don't advertise them.
 | In-flight fuel trend warnings | `../product/flight-lifecycle.md` → Live view |
 | Mid-flight monitoring alerts (sim crash, tracking lost) | `../product/decisions.md` → Flight monitoring alerts |
 | Web Push notifications | `../product/decisions.md` → Flight monitoring alerts |
-| MSFS 2020 support in the Transponder (it reads MSFS 2024 only) | `../product/overview.md` |
 | Transponder download page | `../product/transponder.md` |
 | A rating of the landing or the flare in the debrief | `../product/transponder.md` → Debrief |
 | Public pilot profiles, following, view counts | `../product/decisions.md` → Social |
