@@ -2,7 +2,7 @@
 
 The rules the built platform follows outside the briefing: roles, the flight's states, automatic detection, delays, data review, Discord, accounts and collectibles.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-27
 
 This file describes what is built. The decisions behind it live in `decisions.md`; where the two disagree, the decision wins and the gap is a bug or open work.
 
@@ -123,6 +123,7 @@ Created → Ready → Checked in → Boarding started → Boarding finished → 
 
 - Every aircraft and every pilot has a last-known airport.
 - When a flight departs from somewhere else, an automatic dead-head reposition is recorded at check-in, with its distance. Operations can also record an aircraft reposition by hand, and pilots their own travel.
+- When Operations delete a flight plan, its aircraft takes the state its remaining flights give it: still Planned when another flight is planned on it, Idle when none is.
 - No points are attached yet.
 
 ## Rotations
