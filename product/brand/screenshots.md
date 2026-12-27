@@ -2,7 +2,7 @@
 
 Which screens to capture for which feature, in what state.
 
-Last reviewed: 2026-12-25
+Last reviewed: 2026-12-27
 
 ## Rules
 
@@ -52,24 +52,24 @@ The website's changelog is where before and after are compared. It uses raw capt
 
 | Feature | View | State to set up | Device | Theme |
 | --- | --- | --- | --- | --- |
-| Passengers card | Flight page, Briefing, Preflight | Wide-body after finish-boarding, with a few no-shows and a late joiner, so the final shows both kinds of change | Desktop | Light |
+| Passengers card | Flight page, Preflight | Wide-body after finish-boarding, with a few no-shows and a late joiner, so the final shows both kinds of change | Desktop | Light |
 | Passenger manifest | Flight page, PIL | Seated wide-body, a few SSR passengers (infant, wheelchair, unaccompanied minor), a couple of no-shows after finish-boarding | Tablet | Light |
 | Seat maps | Flight page, PIL (cabin drawing beside the list) | Layout whose geometry matches; premium cabins visible | Tablet | Dark |
 | Cargo manifest | Flight page, Cargo | Belly cargo with a perishable shipment (salmon out of Keflavik, or tulips out of Amsterdam in season), containers in positions | Tablet | Light |
 | Cold chain | Flight page, Briefing, Preflight loadsheet | A temperature-controlled shipment with a connection, so the risk reason reads in full | Phone | Dark |
 | Cargo in the hold | Flight page, Cargo (hold drawing) | Containerised wide-body, some positions empty | Desktop | Light |
 | NOTOC | Briefing, NOTOC side panel, and its downloaded PDF | At least one dangerous goods consignment, dry ice, a notifiable load and a special category passenger | Desktop | Light |
-| Fuel ladder | Flight page, Briefing, Preflight | SimBrief fuel breakdown with an ETOPS or extra-fuel addition | Phone | Light |
-| Loadsheet | Flight page, Briefing, Preflight | Preliminary and final both present | Tablet | Dark |
-| OFP viewer | Flight page, Briefing, OFP | SimBrief OFP, first page visible | Tablet | Light |
-| Runway analysis | Flight page, Briefing, Runway analysis | SimBrief flight | Tablet | Dark |
-| Briefing by phase | Flight page, Briefing, Preflight | A long-haul flight over a North Atlantic track, checked in, with the departure airport's weather loaded | Desktop | Light |
-| Flight progress | Flight page, Briefing (phase card: lifecycle track and next-step panel) | Boarding finished or taxiing out, automatic detection available | Phone | Dark |
+| Fuel ladder | Flight page, Preflight | SimBrief fuel breakdown with an ETOPS or extra-fuel addition | Phone | Light |
+| Loadsheet | Flight page, Preflight | Preliminary and final both present | Tablet | Dark |
+| OFP viewer | Flight page, OFP | SimBrief OFP, first page visible | Tablet | Light |
+| Runway analysis | Flight page, Runway analysis | SimBrief flight | Tablet | Dark |
+| Briefing by phase | Flight page, Preflight | A long-haul flight over a North Atlantic track, checked in, with the departure airport's weather loaded | Desktop | Light |
+| Flight progress | Flight page, Taxi out (runway, map and next step) | Taxiing out, automatic detection available | Phone | Dark |
 | GSX switches | Account page, GSX section | Integration on, both drawings mid-loop | Phone | Dark |
 | Automatic detection | Flight page, Activity log | After takeoff, with automatic off-block and takeoff shown in the timeline | Tablet | Light |
-| Live map tracking | Flight page, Tracking | In cruise with the whole route fitted between the cards and the vertical profile, the plan's descent still ahead of the flown line | Tablet | Dark |
-| Fix card | Flight page, Tracking | A planned oceanic route with the card open on an oceanic fix, so the FIR reads in full | Desktop | Dark |
-| Actual fuel at fixes | Flight page, Tracking (fix card), and Briefing, Oceanic (position and fuel reports) | In cruise, fuel reported at a few fixes: one below the plan, one above it and one below the minimum | Desktop | Dark |
+| Live map tracking | Flight page, In cruise | In cruise with the departure and the aircraft in view, the landing and next waypoints beside the map | Tablet | Dark |
+| Fix card | Flight page, Oceanic | A planned oceanic route with the card open on an oceanic fix, so the FIR reads in full | Desktop | Dark |
+| Actual fuel at fixes | Flight page, In cruise (next waypoints and fix card) | In cruise, fuel reported at a few fixes: one below the plan, one above it and one below the minimum | Desktop | Dark |
 | Globe maps | Flight history, one flight, Documents (route) | A closed long-haul ETOPS flight with its filed route and ETP rings on the globe | Desktop | Dark |
 | Live flight map | Live map | Public flights in every phase, listed by phase in the panel, with one flight pinned | Desktop | Dark |
 | Public flight page | Public map, one flight | A public flight in cruise, scheduled vs actual off-block visible | Phone | Light |

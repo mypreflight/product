@@ -2,7 +2,7 @@
 
 The Windows connector that streams flight data from the sim: what it does, how it updates, and how connection problems are shown.
 
-Last reviewed: 2026-12-26
+Last reviewed: 2026-12-27
 
 ## Name and idea
 
@@ -33,7 +33,7 @@ For the debrief, the Transponder also records each takeoff and landing in detail
 
 ### Debrief
 
-The Debrief page shows the captain how they flew the takeoff and the landing, drawn from the recording. It sits under Tracking in the flight's menu, where it opens at takeoff, and as a view of its own on a finished flight.
+The Debrief page shows the captain how they flew the takeoff and the landing, drawn from the recording. It is Flight debrief, the last view in the flight's menu, where it opens at takeoff, and as a view of its own on a finished flight.
 
 - The takeoff shows the runway with the path over it, the lift-off point, the roll and its share of the runway, the speed at lift-off, the rotation and the climb.
 - The landing shows where the aircraft touched down, the rollout and the exit it took, the sink rate at touchdown, the approach and the flare.
