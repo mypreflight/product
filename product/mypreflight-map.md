@@ -2,7 +2,7 @@
 
 The airport map a pilot uses to find their way on the ground in the simulator: what it shows, how it looks, when each thing appears, and what the data can't give us.
 
-Last reviewed: 2026-12-27
+Last reviewed: 2026-12-28
 
 **Live** in the pinned airport drawer, on an airport's page in the Airports library, in the parking stand and runway pickers, beside an airport's records for Operations, on Taxi out and Taxi in with the pilot's own aircraft, on In cruise and Oceanic when the pilot chooses it, on the live map when a visitor asks for an airport, and for anyone at maps.mypreflight.io. Every other map follows Maps in [the design rules](brand/design-rules.md). The look was worked out on Warsaw (EPWA), Frankfurt (EDDF) and Hong Kong (VHHH). What isn't built yet says so.
 
@@ -25,7 +25,7 @@ On Taxi out and Taxi in it shows the pilot's own aircraft moving, live from the 
 
 ## Where it shows
 
-- **An airport's page in the Airports library:** the map is the page. It fills the whole view, and one panel lies over it with a tab each for Weather, ATIS, NOTAMs, Runways, Terminals, Stands and Gates. It opens on Weather. The airport is fitted beside the panel, never under it, and the map stays where the pilot left it while the tabs change. On a narrow screen the map stands above the panel.
+- **An airport's page in the Airports library:** the map is the page. It fills the whole view, and one panel lies over it with a tab each for Info, Weather, ATIS, NOTAMs, Runways, Terminals, Stands and Gates. It opens on Weather. Info says what [type](platform-rules.md#airport-data) of airport it is, its passengers a year with the year and the source, and today's sunrise and sunset, as on MyPreflight Maps; the local time is in the panel's header. The airport is fitted beside the panel, never under it, and the map stays where the pilot left it while the tabs change. On a narrow screen the map stands above the panel.
 - **The pinned airport drawer:** beside the airport's weather, ATIS and NOTAMs.
 - **The parking stand picker:** the stands are their names on the map. The one picked is tagged, with its stand line, jet bridge and the taxiways around it.
 - **The runway picker:** the oval at a runway's end picks it. The runway picked is tinted as the flight's own and its oval turns indigo.
@@ -34,6 +34,7 @@ On Taxi out and Taxi in it shows the pilot's own aircraft moving, live from the 
 - **In cruise and Oceanic,** as Professional.
 - **The live map,** for an airport the visitor asks for, on the globe and on Mercator. The airport is framed under its card and stays drawn until hidden, even once the card is closed. Aircraft and the picked flight's path lie above it, and pressing the airport brings its card back. One airport is drawn at a time, the one nearest the middle of the view. It shows the airport only: no runway in use and no closures.
 - **MyPreflight Maps,** at maps.mypreflight.io: the map on its own, open to anyone. See below.
+- **It turns** on an airport's page, in the pinned airport drawer and on Taxi out and Taxi in, as on MyPreflight Maps: with two fingers, or by dragging sideways with Ctrl held. Names stay level, the wind's arrow turns with the runways, and a compass shows while the map is turned and brings north back up. At takeoff a turned map brings north up before the route's map takes over, which always has north up. Everywhere else north is always up.
 - There is no second, plainer airport chart. Until the airport is ready to draw, the map shows none of it. An airport without imported ground detail is drawn the same way from its runways, terminals, stands and gates; In cruise and Oceanic show only its dot and code.
 
 ## MyPreflight Maps
@@ -217,7 +218,7 @@ The map shows what the ATIS and the NOTAMs say. What the pilot's own aircraft ca
 | Runway closed by the ATIS or a NOTAM | Red, with no outline and its usual maroon ovals | Live |
 | Taxiway closed by the ATIS or a NOTAM, whole or between two points | Red, only the closed stretch | Live |
 | Runway in use | Its usual asphalt with 25% green, a green outline and green ovals | Live |
-| Direction of the traffic on a runway in use | Green chevrons in a straight line, 5 NM long: pointing in to the start of a runway used for arrivals, and out from the far end of one used for departures. A closed runway has none | Live on MyPreflight Maps |
+| Direction of the traffic on a runway in use | Green chevrons in a straight line, 5 NM long: pointing in to the start of a runway used for arrivals, and out from the far end of one used for departures. A closed runway has none. In the app they show where the map reads an ATIS: an airport's page, the pinned airport drawer, Taxi out and Taxi in. The flight's own runway keeps them when the ATIS uses it the other way, pointing the ATIS's way | Live |
 | Taxiway too narrow for the flight's aircraft, where its wingspan limit is known | Orange | Planned |
 | ILS barb to a closed runway | Red, like the runway | Planned |
 | ILS barb to an open runway the ATIS lists for arrivals | Green | Planned |
