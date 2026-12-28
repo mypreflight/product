@@ -2,7 +2,7 @@
 
 Current product decisions, grouped by area, with the reason and Oskar's examples. Everything here is decided unless marked **Open:**.
 
-Last reviewed: 2026-12-27
+Last reviewed: 2026-12-28
 
 ## SimBrief import and briefing
 
@@ -115,6 +115,7 @@ Last reviewed: 2026-12-27
 - **A flight is followed in seven views** (December 2026): Preflight, Taxi out, In cruise, Oceanic, Approach, Taxi in and Flight debrief. The flight is the navigation: the page moves to the next view by itself, once for each step, and never pulls back a pilot who opened something else. They replace the Briefing and Tracking views. See [platform rules](platform-rules.md).
 - **What a pilot acts on is on display.** A time, a countdown, a runway, a stand or a status is a large labelled figure, with a time's countdown under it, never a side note or a phrase inside a sentence.
 - **MyPreflight Map** is our own airport map for pilot navigation: taxiways with their letters, holding points, stands, gates and aprons, drawn like an airport chart. Not every map becomes one. It is for the ground: Taxi out and Taxi in draw it with the pilot's aircraft on it, and the maps of a route show an airport as a dot with its code unless the pilot asks for more. It also shows what the ATIS and the NOTAMs say: closed runways and taxiways in red within their hours, runways in use in green. Taxiways too narrow for the aircraft follow later. See [MyPreflight Map](mypreflight-map.md).
+- **Recent traffic at an airport** comes after the launch: a replay of the paths real aircraft flew in the last 10 to 20 minutes, at any airport, made when a pilot asks for it. Only the paths matter, so it reads as little as possible from the source. See [airport traffic](airport-traffic.md).
 - **MyPreflight Maps** is a site of its own at maps.mypreflight.io: any airport on MyPreflight Map, open to anyone. No account is needed for the map, and one adds the weather, the NOTAMs and what is closed. It opens on the globe, like every route map, and has no list of airports, because the list only repeated the map. An airport's icon shows its type and how many passengers it has a year, and search results are grouped the same way, busiest types first, because that is what a pilot looks for. The grade Operations give an airport's data used to decide both, and made well-known airports look minor. Gates start switched off. A button at the top right signs in with a MyPreflight account.
 - **MyPreflight Maps has free accounts** (December 2026). Signing in is built; signing up opens in January 2027, and the pilot's own flight on the map comes later:
 

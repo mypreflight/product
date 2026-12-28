@@ -25,6 +25,7 @@ Before advertising anything, check its status here. Only **Live** features go in
 | Briefing by phase | A briefing for each part of the flight, Preflight, Oceanic and Approach, opening on the one you're in. The nav log, OFP, runway analysis, NOTOC and PIL open in a side panel | Live | — |
 | OFP viewer | Read the full SimBrief OFP in the app across the briefing panel, with its release and issue time, and download SimBrief's own PDF | Live | SimBrief import |
 | Runway analysis | SimBrief's takeoff and landing report, one click from the briefing, with its issue time and SimBrief's PDF | Live | SimBrief import |
+| Traffic at the airport | Replay the paths real aircraft just flew into and out of any airport, to see what to expect. After the launch; see [airport traffic](../product/airport-traffic.md) | Planned | Tracking, maps and flight pages |
 | Loadsheets | Revisions in one sequence, one of them marked final at finish-boarding, never overwritten | Live | Passengers and cargo |
 | Fuel plan | Block, takeoff and landing fuel, endurance and how far takeoff fuel sits above the minimum; the fuel breakdown in the flight plan's order; fuel on board along the route as a chart; fuel per flight phase; on an ETOPS crossing the ETP sector fuel plan with the critical fuel at each equal-time point; the alternate airport fuel plan; and what if at other levels, cost indexes and weights | Live | SimBrief import |
 | Passenger manifest | Named passengers seated in the real cabin, with no-shows | Live | Passengers and cargo |
