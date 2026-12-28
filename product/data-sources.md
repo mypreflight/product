@@ -2,7 +2,7 @@
 
 Every dataset MyPreflight uses or plans to use, with licence and refresh method.
 
-Last reviewed: 2026-12-26
+Last reviewed: 2026-12-28
 
 ## Rules
 
@@ -42,6 +42,7 @@ Last reviewed: 2026-12-26
 | US procedures (SIDs, STARs, approaches) | Route drawing | FAA CIFP | Free, US public data | Per AIRAC cycle | Planned, raised priority |
 | Aircraft registrations | Auto-creating unknown airframes | OpenSky Network aircraft database | **Open:** check licence | {to decide} | Research |
 | Noise abatement, curfews | Briefing | National AIPs through the AIP analyzer | Per state | {to decide} | Planned after launch |
+| Recent traffic at an airport | [Airport traffic](airport-traffic.md): the paths flown in the last 10 to 20 minutes | Flightradar24 preferred, open sources otherwise | **Open:** terms and cost. Not to be built on before both are settled | On demand, as few reads as possible | Research, planned after launch |
 
 `{to decide}` marks a refresh method nobody has chosen yet, because the source is still in research or planning.
 
